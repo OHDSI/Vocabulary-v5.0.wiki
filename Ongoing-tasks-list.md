@@ -1,8 +1,7 @@
 # Ongoing tasks
 
-* ATC to RxNorm fix
-ATC WG
-* CVX Fix
+* ATC to RxNorm 
+* Add CVX groups
 * Drug vocabs refresh (dm+d, AMIS, AMT, BDPM, GRR) when an official release comes up
 * NDC Vocabulary
 a) add missing drugs
@@ -12,10 +11,8 @@ https://github.com/OHDSI/Vocabulary-v5.0/issues/81
 https://github.com/OHDSI/Vocabulary-v5.0/issues/100
 * Procedure consolidation and SNOMED mapping of ICD9Proc, ICD10PCS, CPT4, HCPCS, OPCS4
 * Smoking Hierarchy
-* Specialty Hierarchy
-https://github.com/OHDSI/Vocabulary-v5.0/issues/64
 * Historic CPT4 and HCPCS consolidation and introduction
-* Japanese Vocabulary
+* JMDC
 
 # Future tasks
 * UDI Vocabulary
