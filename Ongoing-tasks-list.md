@@ -40,6 +40,7 @@ https://github.com/OHDSI/Vocabulary-v5.0/issues/23
 https://github.com/OHDSI/Vocabulary-v5.0/issues/19
 * introduce and maintain concepts from AHRQ HCUP
 https://github.com/OHDSI/Vocabulary-v5.0/issues/123
+* create permutations for Types https://forums.ohdsi.org/t/primary-dx-vs-secondary-dx/4640
 
 # Under consideration
 * Multum
