@@ -3,6 +3,8 @@ This table reflects the vocabularies available inside ATHENA and provides some a
 
 (* means the page is not complete)
 
+| Name  | Description |
+| ------------- | ------------- |
 | [*ABMS](Vocab.-ABMS) | Provider Specialty (American Board of Medical Specialties) |
 | [AMT](Vocab.-AMT) | Australian Medicines Terminology (NEHTA) |
 | [APC](Vocab.-APC) | Ambulatory Payment Classification (CMS) |
