@@ -1,6 +1,6 @@
 # Australian Medicines Terminology (NEHTA)
 
-Overall Structure of vocabulary meets criteria described [here:](http://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:drug)
+Overall Structure of vocabulary meets criteria described [here](http://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:drug).
 
 Original AMT is presented as part of Australian SNOMED that contains only drugs with the following classes:
 | SOURCE CLASS                    | NEW CLASS           |
