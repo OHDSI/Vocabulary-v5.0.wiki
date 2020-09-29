@@ -1,2 +1,2 @@
-* [Release Notes instructions](Release-Notes)
+* [Release notes guide](Release-notes-guide)
 * [Standardized Vocabularies](Standard-Vocabularies)
