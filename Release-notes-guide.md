@@ -64,7 +64,7 @@ This page helps to understand the structure of the [Vocabulary-v5.0 Release note
 
 **Q1**: Why do we have a high count of NDC codes with a "Non-standard without mapping"?
 
-**A1**: NDC regularly publish a lot of concept, and for most of them mapping to RxNorm isn't provided. Fortunately, most of non-mapped concepts are NOT real drugs, but devices, vitamins, etc. OHDSI vocabulary team periodically improves NDC mappings on the request basis [Here is the related Github issue](https://github.com/OHDSI/Vocabulary-v5.0/issues/100) for posting the requests.
+**A1**: NDC regularly publish a lot of concept, and for most of them mapping to RxNorm isn't provided. Fortunately, most of non-mapped concepts are NOT real drugs, but devices, vitamins, etc. OHDSI vocabulary team periodically improves NDC mappings on the request basis. [Here is the related Github issue](https://github.com/OHDSI/Vocabulary-v5.0/issues/100) for posting the requests.
 
 ***
 
