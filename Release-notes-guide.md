@@ -59,3 +59,20 @@ This page helps to understand the structure of the [Vocabulary-v5.0 Release note
 * **New target Domain/Status** stands for the concept's mapping status in the current vocabulary release.
 
 ***
+
+## F.A.Q.
+
+**Q1**: Why do we have a high count of NDC codes with a "Non-standard without mapping"?
+
+**A1**: NDC regularly publish a lot of concept, and for most of them mapping to RxNorm isn't provided. Fortunately, most of non-mapped concepts are NOT real drugs, but devices, vitamins, etc. OHDSI vocabulary team periodically improves NDC mappings on the request basis [Here is the related Github issue](https://github.com/OHDSI/Vocabulary-v5.0/issues/100) for posting the requests.
+
+***
+
+**Q2**: Why do we introduce non-standard concepts into RxNorm Extension vocabulary?
+
+**A2**: Not all the concepts introduced to the RxNorm Extension vocabulary are the actual drug concepts, i.e. product/form/ingredient. RxNorm Extension also includes auxiliary concepts that support the Drug Domain. These concept classes are: Brand Name, Dose Form, Supplier.
+
+Read more about Drug Domain in wiki: 
+* [Drug Domain](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:drug)
+* [International drug vocabulary implementation process](https://www.ohdsi.org/web/wiki/doku.php?id=implementation_international_drug_vocabulary)
+* [RxNorm Extension - an OHDSI resource to represent international drugs](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:international_drugs)
