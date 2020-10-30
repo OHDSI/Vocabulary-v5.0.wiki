@@ -81,7 +81,7 @@ This table reflects the vocabularies available inside ATHENA and provides some a
 | [*NUCC](Vocab.-NUCC) | National Uniform Claim Committee Health Care Provider Taxonomy Code Set (NUCC) |
 | OMOP Extension | OMOP Extension (OHDSI) |
 | [*OPCS4](Vocab.-OPCS4) | OPCS Classification of Interventions and Procedures version 4 (NHS) |
-| [*OPS](Vocab.-OPS) | German procedure classification (Operationen- und Prozedurenschlüssel, DIMDI) |
+| [OPS](Vocab.-OPS) | German procedure classification (Operationen- und Prozedurenschlüssel, DIMDI) |
 | [*OXMIS](Vocab.-OXMIS) | Oxford Medical Information System (OCHP) |
 | [*PCORNet](Vocab.-PCORNET) | National Patient-Centered Clinical Research Network (PCORI) |
 | [PPI](Vocab.-PPI) | AllOfUs_PPI (Columbia) |
