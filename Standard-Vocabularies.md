@@ -11,7 +11,7 @@ This table reflects the vocabularies available inside ATHENA and provides some a
 | [ATC](Vocab.-ATC) | WHO Anatomic Therapeutic Chemical Classification |
 | [BDPM](Vocab.-BDPM) | Public Database of Medications (Social-Sante) |
 | [CAP](Vocab.-CAP) | CAP electronic Cancer Checklists (College of American Pathologists) |
-| [CCAM](Vocab.-CCAM) | Classification Commune des Actes Médicaux de l'Assurance Maladie France |
+| [CCAM](Vocab.-CCAM) | Classification Commune des Actes Médicaux (Assurance Maladie France) |
 | [CDT](Vocab.-CDT) | Current Dental Terminology (ADA) |
 | CGI | Cancer Genome Interpreter (Pompeu Fabra University) |
 | [*CIEL](Vocab.-CIEL) | Columbia International eHealth Laboratory (Columbia University) |
