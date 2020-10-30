@@ -1,4 +1,4 @@
-## OPS
+# OPS
 
 The German procedure classification (Operationen- und Prozedurenschlüssel - OPS) is the official classification for the encoding of operations, procedures and general medical measures. It is maintained by the [DIMDI](https://www.dimdi.de/dynamic/en/classifications/ops/) and the source material was provided under these [licensing conditions](https://www.dimdi.de/static/.downloads/deutsch/downloadbedhilfe.pdf).
 
@@ -10,5 +10,15 @@ The release however contains processed partial mappings provided by [Averbis and
 
 If you use this material in scientific publications, please cite according to these [instructions](https://www.dimdi.de/dynamic/de/faq/faq/klassifikationen-zitieren/) and do not forget to mention OHDSI and TriNetX.
 
+## Sources
+
+The material is downloaded in ClaML format from [DIMDI](https://www.dimdi.de/dynamic/de/klassifikationen/downloads/?dir=ops/) and converted to csv files using a [Python ClaML](https://pypi.org/project/python-claml/) project, extracting main codes and modifier codes separately, preserving the hierarchy within the procedure catalog provided by the "SuperClass" association.
+
 Please note:
 The creation is done using the machine-readable version of the German Institute for Medical Documentation and Information (DIMDI). („Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Deutschen Instituts für Medizinische Dokumentation und Information (DIMDI).“)
+
+## Domains
+All concepts are of the procedure domain.
+
+## Сoncept Classes
+  * Procedure
