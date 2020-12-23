@@ -1,9 +1,7 @@
 # UK Biobank
 
 ## Sources
-
-{include link to download page}
-
+[UK Biobank](https://www.ukbiobank.ac.uk/) is a large-scale biomedical database and research resource, containing in-depth genetic and health information from half a million UK participants.
 
 ### Transformation
 The procedures for transforming Concepts from the source to the OMOP Standard Vocabularies can be found [on the OHDSI GitHub](https://github.com/OHDSI/Vocabulary-v5.0/tree/master/UK_Biobank).
