@@ -20,14 +20,15 @@ For each Concept, the Domain is inferred from the SNOMED Concept it is mapped to
 
 | Domain | Notes | 
 | ----- | ----- |  
-| Condition | |
-| Measurement | |
 | Observation | |
-| Procedure | |
 
 ## Concept Classes
 
 | Class | Notes | 
 | ----- | ----- |  
-| xyz | |
-| zyx | |
+| Answer | |
+| Category | |
+| Precoordinated pair | |
+| Question | |
+| Value | |
+| Variable | |
