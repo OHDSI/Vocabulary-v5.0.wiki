@@ -23,10 +23,10 @@ Concept codes are taken from the "CVX Code".
 - If a CVX concept has a standard equivalent in “RxNorm”, it is considered to be Non-standard.
 - If a CVX concept does not have a standard equivalent in “RxNorm”, it is considered to be Standard.
 
-## Domains
+### Domains
 The majority of CVX concepts are in the “Drug” domain. Only “Tuberculin skin test”-related CVX concepts have the domain of ‘Measurement’ 
 
-## Concept Classes
+### Concept Classes
 All CVX concepts have a Concept Class of “CVX”. 
 
 ## Concept Relationships
