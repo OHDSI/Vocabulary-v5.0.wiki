@@ -5,8 +5,8 @@ The initial release has been initially created from the 2020 version. This versi
 
 Existing matching codes in ICD10 (WHO) have been used for
 
-*     applying English translation and
-*     mapping to standard concepts
+* applying English translation and
+* mapping to standard concepts
 
 Codes that were only present in CIM10 but not the International version have been auto-translated and the translation curated for manual mapping.
 
