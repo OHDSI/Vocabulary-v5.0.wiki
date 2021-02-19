@@ -1,7 +1,7 @@
 # CIM10
 
 CIM10 is the [French version of the ICD10 classification](https://www.atih.sante.fr/nomenclatures-de-recueil-de-linformation/cim). 
-The initial release has been initially created from the 2020 version. This version would therefore lack some historic, now deprecated, entries.
+The initial release has been created from only the 2020 version. This version would therefore lack some historic, now deprecated, entries.
 
 Existing matching codes in ICD10 (WHO) have been used for
 
