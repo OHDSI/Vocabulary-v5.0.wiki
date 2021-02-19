@@ -13,10 +13,10 @@ Codes that were only present in CIM10 but not the International version have bee
 For general information about the International Classification of Diseases, tenth revision, please review the [ICD10](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-ICD10) page. 
 
 ## Sources
-The source data is provided by atih (Agence technique de l'information sur l'hospitalisation) in [ClaML format](https://www.atih.sante.fr/cim-10-fr-usage-pmsi-au-format-claml).
+The source data is provided by [atih](https://www.atih.sante.fr/nomenclatures-de-recueil-de-linformation/cim) (Agence technique de l'information sur l'hospitalisation) in [ClaML format](https://www.atih.sante.fr/cim-10-fr-usage-pmsi-au-format-claml).
 
 
-The vocabulary is retrieved from the Health Insurance download page nd converted to OMOP vocabulary format, respecting the hierarchy represented in it and keeping diagnosis groups associated with each code.
+The vocabulary is retrieved from the Health Insurance download page and converted to OMOP vocabulary format, respecting the hierarchy represented in it and keeping diagnosis groups associated with each code.
 ## Domains
 * Condition
 * Measurement
