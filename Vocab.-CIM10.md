@@ -16,7 +16,7 @@ For general information about the International Classification of Diseases, tent
 The source data is provided by atih (Agence technique de l'information sur l'hospitalisation) in [ClaML format](https://www.atih.sante.fr/cim-10-fr-usage-pmsi-au-format-claml).
 
 
-The vocabulary is retrieved from the Health Insurance download page in DBF format and converted to OMOP vocabulary format, respecting the hierarchy represented in it and keeping procedure groups associated with each code.
+The vocabulary is retrieved from the Health Insurance download page nd converted to OMOP vocabulary format, respecting the hierarchy represented in it and keeping diagnosis groups associated with each code.
 ## Domains
 * Condition
 * Measurement
