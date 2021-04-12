@@ -4,26 +4,26 @@ The table below reflects the vocabularies available inside ATHENA and provides s
 
 (* means the page is not complete)
 
-| Name  | Description | Update Cycle |
-| ------------- | ------------- | ------------- |
-| [*ABMS](Vocab.-ABMS) | Provider Specialty (American Board of Medical Specialties) | on demand |
-| [AMT](Vocab.-AMT) | Australian Medicines Terminology (NEHTA) | on demand |
-| [APC](Vocab.-APC) | Ambulatory Payment Classification (CMS) | on demand |
-| [ATC](Vocab.-ATC) | WHO Anatomic Therapeutic Chemical Classification | yearly |
-| [BDPM](Vocab.-BDPM) | Public Database of Medications (Social-Sante) | on demand |
-| [CAP](Vocab.-CAP) | CAP electronic Cancer Checklists (College of American Pathologists) | on demand |
-| [CCAM](Vocab.-CCAM) | Classification Commune des Actes Médicaux (Assurance Maladie France) | on demand |
-| [CDT](Vocab.-CDT) | Current Dental Terminology (ADA) | on demand |
-| [*CGI](Vocab.-CGI) | Cancer Genome Interpreter (Pompeu Fabra University) | on demand |
-| [*CIEL](Vocab.-CIEL) | Columbia International eHealth Laboratory (Columbia University) | on demand |
-| [CIM10](Vocab.-CIM10) | International Classification of Diseases, Tenth Revision, French Edition | on demand |
-| [*CIViC](Vocab.-CIVIC) | Clinical Interpretation of Variants in Cancer (civicdb.org) | on demand |
-| [*ClinVar](Vocab.-CLINVAR) | ClinVar (NCBI) | on demand |
-| [*CMS Place of Service](Vocab.-CMS_POS) | Place of Service Codes for Professional Claims (CMS) | on demand |
+| Name  | Description | Update Cycle | Default |
+| ------------- | ------------- | ------------- | ------------- |
+| [*ABMS](Vocab.-ABMS) | Provider Specialty (American Board of Medical Specialties) | on demand | |
+| [AMT](Vocab.-AMT) | Australian Medicines Terminology (NEHTA) | on demand | |
+| [APC](Vocab.-APC) | Ambulatory Payment Classification (CMS) | on demand | |
+| [ATC](Vocab.-ATC) | WHO Anatomic Therapeutic Chemical Classification | yearly | X |
+| [BDPM](Vocab.-BDPM) | Public Database of Medications (Social-Sante) | on demand | |
+| [CAP](Vocab.-CAP) | CAP electronic Cancer Checklists (College of American Pathologists) | on demand | |
+| [CCAM](Vocab.-CCAM) | Classification Commune des Actes Médicaux (Assurance Maladie France) | on demand | |
+| [CDT](Vocab.-CDT) | Current Dental Terminology (ADA) | on demand | |
+| [*CGI](Vocab.-CGI) | Cancer Genome Interpreter (Pompeu Fabra University) | on demand | |
+| [*CIEL](Vocab.-CIEL) | Columbia International eHealth Laboratory (Columbia University) | on demand | |
+| [CIM10](Vocab.-CIM10) | International Classification of Diseases, Tenth Revision, French Edition | on demand | |
+| [*CIViC](Vocab.-CIVIC) | Clinical Interpretation of Variants in Cancer (civicdb.org) | on demand | |
+| [*ClinVar](Vocab.-CLINVAR) | ClinVar (NCBI) | on demand | |
+| [*CMS Place of Service](Vocab.-CMS_POS) | Place of Service Codes for Professional Claims (CMS) | on demand | X |
 | [*Cohort](Vocab.-COHORT) | Legacy OMOP HOI or DOI cohort | retired |
-| [CPT4](Vocab.-CPT4) | Current Procedural Terminology version 4 (AMA) | yearly |
-| [*CTD](Vocab.-CTD) | Comparative Toxicogenomic Database | on demand |
-| [Currency](Vocab.-CURRENCY) | International Currency Symbol (ISO 4217) | on demand |
+| [CPT4](Vocab.-CPT4) | Current Procedural Terminology version 4 (AMA) | yearly | X |
+| [*CTD](Vocab.-CTD) | Comparative Toxicogenomic Database | on demand | |
+| [Currency](Vocab.-CURRENCY) | International Currency Symbol (ISO 4217) | on demand | X |
 | [CVX](Vocab.-CVX) | CDC Vaccine Administered CVX (NCIRD) | on demand |
 | [*DA_France](Vocab.-DA_FRANCE) | Disease Analyzer France (IQVIA) | yearly |
 | [dm+d](Vocab.-dm+d) | Dictionary of Medicines and Devices (NHS) | twice a year |
