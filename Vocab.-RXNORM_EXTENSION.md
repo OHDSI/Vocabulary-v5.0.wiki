@@ -199,3 +199,17 @@ After RxNorm Extension Standard concept with the fullest attribute set is create
 
 | Concept Class | Defined by |
 | ----- | ----- |
+Clinical Drug Component | Ingredient-strength. Note that Clinical Components are always single-Ingredient. This is in contrast to all other Concept Classes | 
+| Branded Drug Component | Ingredient-strength(s), Brand Name | 
+| Clinical Drug Form | Ingredient(s), Dose Form | 
+| Branded Drug Form | Ingredient(s), Dose Form, Brand Name | 
+| Clinical Drug | Ingredient-strength(s), Dose Form | 
+| Branded Drug | Ingredient-strength(s), Dose Form, Brand Name | 
+| Quantified Clinical Drug | Ingredient-strength(s), Dose Form, Quantity | 
+| Quantified Branded Drug | Ingredient-strength(s), Dose Form, Brand Name, Quantity | 
+| Clinical Drug Box | Ingredient-strength(s), Dose Form, Box size | 
+| Branded Drug Box | Ingredient-strength(s), Dose Form, Brand Name, Box size | 
+| Quantified Clinical Box | Ingredient-strength(s), Dose Form, Quantity, Box size | 
+| Quantified Branded Box | Ingredient-strength(s), Dose Form, Brand Name, Quantity, Box size | 
+
+Even though all drug classes are inferred, only those will be created as concepts that have no mapping to an existing equivalent Standard Concept.
