@@ -76,7 +76,7 @@ Procedure Drugs are Standard Concepts of the domain_id = “Procedure”. Howeve
 The following CPT4 Concepts cannot be unambiguously assigned to RxNorm. The reason is that there is more than one type of Vaccine availabe to immunize against a certain infectious disease, but CPT4 does not distinguish between them. For exampe, for Botulinum Antitoxin, there are human and equine antibodies or sera against the Botulinum Toxin variants A to F, and different combinations of antitoxins are on the market against these variants.
 
 | Concept ID | CPT4 Code | Concept Name | 
-| ----- | ----- | 
+| ----- | ----- | ----- | 
 | 2213398 | 90287 | Botulinum antitoxin, equine, any route | 
 | 2213425 | 90585 | Bacillus Calmette-Guerin vaccine (BCG) for tuberculosis, live, for percutaneous use | 
 | 2213426 | 90586 | Bacillus Calmette-Guerin vaccine (BCG) for bladder cancer, live, for intravesical use | 
@@ -91,7 +91,7 @@ The following CPT4 Concepts cannot be unambiguously assigned to RxNorm. The reas
 Influenza A viruses are very volatile and each year a new product is developed by the pharmaceutical industry for use during the flu season. That means that the same CPT4 Concept will be mapped to different Drugs dependent on the year. The following table contains all Influenza virus vaccines. At a later point, a mechanism for the correct mapping could be provided that takes the administration date into account.
 
 | Concept ID | CPT4 Code | Concept Name
-| ----- | ----- | 
+| ----- | ----- | ----- | 
 | 43527980 | 90653 | Influenza vaccine, inactivated, subunit, adjuvanted, for intramuscular use
 | 42742499 | 90654 | Influenza virus vaccine, split virus, preservative-free, for intradermal use
 | 2213437 | 90655 | Influenza virus vaccine, trivalent, split virus, preservative free, when administered to children 6-35 months of age, for intramuscular use
@@ -115,11 +115,13 @@ Influenza A viruses are very volatile and each year a new product is developed b
 #### CPT4 vaccines that do not correspond to a marketed Drug Product
 
 Certain CPT4 Concepts describe vaccination using a Drug that is not or no longer approved by the FDA and marketed by a manufacturer for general use. Some of them are strictly for military use, some of them have been out of circulation before RxNorm started:
-Concept ID	CPT4 Code	Concept Name
-2213455	90692	Typhoid vaccine, heat- and phenol-inactivated (H-P), for subcutaneous or intradermal use
-2213456	90693	Typhoid vaccine, acetone-killed, dried (AKD), for subcutaneous use (U.S. military)
-2213470	90712	Poliovirus vaccine, (any type[s]) (OPV), live, for oral use
-2213495	90749	Unlisted vaccine/toxoid
+
+| Concept ID | CPT4 Code | Concept Name | 
+| ----- | ----- | ----- | 
+| 2213455 | 90692 | Typhoid vaccine, heat- and phenol-inactivated (H-P), for subcutaneous or intradermal use | 
+| 2213456 | 90693 | Typhoid vaccine, acetone-killed, dried (AKD), for subcutaneous use (U.S. military) | 
+| 2213470 | 90712 | Poliovirus vaccine, (any type[s]) (OPV), live, for oral use | 
+| 2213495 | 90749 | Unlisted vaccine/toxoid | 
 
 
 ## Instructions for ETL
