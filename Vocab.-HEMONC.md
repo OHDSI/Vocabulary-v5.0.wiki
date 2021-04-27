@@ -1,0 +1,59 @@
+# HemOnc
+
+HemOnc.org is a community-driven knowledge and reference base of medical oncology and hematology available as wiki website. An extract of the HemOnc wiki is implemented as standardized Vocabulary for the purpose of having a standard set of concepts to represent chemotherapy regimens as well as their components and qualities.
+
+HemOnc vocabulary features a complex non-linear [OWL](https://www.w3.org/OWL/) ontology which is preserved in standardized tables.
+
+## Domain
+Concepts in HemOnc vocabulary belong to one of three [Domains](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:cdm:domain) below:
+
+| Domain | Notes | 
+| ----- | ----- |  
+| Regimen | concepts represent treatment protocols as combination of antineoplastic and supporting drugs or other therapies administered in certain order. | 
+| Procedure | concepts represent medical and surgical procedures and therapies as well as their context like line of therapy or intent. | 
+| Drug | concepts represent singular components of antineoplastic regimens and their attributes. | 
+
+## Concept Classes by Domain
+| Domain | Concept Class | Meaning |
+| ----- | ----- | ----- |
+| Regimen    | Modality          | Type and modality of regimens |
+| :::    | Regimen           | Chemo-, immuno- and radiotherapy regimens. Standard concepts belonging to this domain are intended to be put in episode_concept_id field of [Episode table](https://github.com/OHDSI/OncologyWG/wiki/Episode) |
+| Procedure  | Context           | Procedures and therapy contexts like line of therapy or intent |
+| :::  | Procedure         | Medical and surgical procedures |
+| Drug       | Brand Name        | Marketed name of a drug component |
+| :::       | Component         | Generic molecule name of drug component |
+| :::       | Component Class   | Pharmaceutical group to which drug components belong |
+| :::       | Route             | Route of drug administration |
+
+### Standard status and mapping
+
+All valid Regimen domain concepts and Procedure Context concepts are Standard and map to self. Component Class concepts serve as Classification concepts.
+
+The remaining concept in HemOnc Vocabulary are non-standard and have mappings to standard concepts when available.
+
+### Hierarchy
+
+HemOnc vocabulary has hierarchical relations both internal and to external vocabularies. 
+
+Component Class subsumes standard Drug concepts from [RxNorm](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-RXNORM) and [RxNorm Extension](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-RXNORM_EXTENSION) concepts.
+
+Procedure Context, and Regimens and Component Class concepts are also organized in ontological hierarchy.
+
+Non-standard concepts have hierarchical relationships, but they do not participate in forming [CONCEPT_ANCESTOR table](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:cdm:concept_ancestor).
+
+### Relationship
+
+HemOnc vocabulary includes complex set of hierarchical and attributive relationships. Such relations show which drug components belong to regimen, which modality regimens belong to or what is the context of the performed procedure.
+
+Important relations from regimens to components:
+| Relationship | 
+| ----- | 
+| Has antineoplastic |
+| Has immunosuppressor |
+| Has local therapy |
+| Has supportive med |
+
+#### References
+
+  * [HemOnc.org website](https://hemonc.org)
+  * [Implementation poster](https://www.ohdsi.org/2019-us-symposium-showcase-11/)
