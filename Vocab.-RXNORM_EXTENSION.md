@@ -59,15 +59,15 @@ In order to achieve this, any two equivalent Concepts have to be matched through
 
 To add a Concept for which there is an existing equivalent:
 
-    It should be recorded as a non-standard (source) Concept.
-    It should be mapped through a “Maps to” relationship to its standard equivalent.
-    All other relationships are optional and for QA and convenience. The standard Concept will take its place as the official representation.
+* It should be recorded as a non-standard (source) Concept.
+* It should be mapped through a “Maps to” relationship to its standard equivalent.
+* All other relationships are optional and for QA and convenience. The standard Concept will take its place as the official representation.
 
 To add a Concept that does not have an equivalent:
 
-    It should be recorded as a standard Concept (standard_concept = 'S'), with the exception of Brand Names, which should be recorded as a non-standard Concepts.
-    It should have hierarchical and lateral relationships in the same manner as RxNorm Concepts do.
-    It should form relationship to relevant drug classes. The relationship_id of these relationship do not have to follow the RxNorm standard, as it differs for every drug class. Classes are most often defined for Ingredients, but some non-Ingredients may directly designate a Concept Class and “jump over” the Ingredient or even Drug Forms or Drug Components. They will be inferred automatically.
+* It should be recorded as a standard Concept (standard_concept = 'S'), with the exception of Brand Names, which should be recorded as a non-standard Concepts.
+* It should have hierarchical and lateral relationships in the same manner as RxNorm Concepts do.
+* It should form relationship to relevant drug classes. The relationship_id of these relationship do not have to follow the RxNorm standard, as it differs for every drug class. Classes are most often defined for Ingredients, but some non-Ingredients may directly designate a Concept Class and “jump over” the Ingredient or even Drug Forms or Drug Components. They will be inferred automatically.
 
 Units used in the strength determination are not added. They must be mapped to a Standard UCUM Concept instead. If a unit is not present in the UCUM vocabulary it has to be added.
 
