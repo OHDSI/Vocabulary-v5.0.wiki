@@ -4,6 +4,9 @@ HemOnc.org is a community-driven knowledge and reference base of medical oncolog
 
 HemOnc vocabulary features a complex non-linear [OWL](https://www.w3.org/OWL/) ontology which is preserved in standardized tables.
 
+## Sources
+* [HemOnc repository](https://dataverse.harvard.edu/dataverse/HemOnc)
+
 ## Domain
 Concepts in HemOnc vocabulary belong to one of three [Domains](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:cdm:domain) below:
 
