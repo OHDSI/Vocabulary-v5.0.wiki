@@ -11,6 +11,7 @@ The table below reflects the vocabularies available inside ATHENA and provides s
 | [APC](Vocab.-APC) | Ambulatory Payment Classification (CMS) | on demand | |
 | [ATC](Vocab.-ATC) | WHO Anatomic Therapeutic Chemical Classification | yearly | X |
 | [BDPM](Vocab.-BDPM) | Public Database of Medications (Social-Sante) | on demand | |
+| [*Cancer modifier](Vocab.-Cancer_Modifier) | Diagnostic Modifiers of Cancer (OMOP) | on demand | |
 | [CAP](Vocab.-CAP) | CAP electronic Cancer Checklists (College of American Pathologists) | on demand | |
 | [CCAM](Vocab.-CCAM) | Classification Commune des Actes Médicaux (Assurance Maladie France) | on demand | |
 | [CDT](Vocab.-CDT) | Current Dental Terminology (ADA) | on demand | |
@@ -81,6 +82,7 @@ The table below reflects the vocabularies available inside ATHENA and provides s
 | [*NFC](Vocab.-NFC) | New Form Code (EphMRA) | on demand |
 | [*NUCC](Vocab.-NUCC) | National Uniform Claim Committee Health Care Provider Taxonomy Code Set (NUCC) | on demand |
 | [*OMOP Extension](Vocab.-OMOPExt) | OMOP Extension (OHDSI) | on demand |
+| [*OncoKB](Vocab.-OncoKB) | Oncology Knowledge Base (MSK) | on demand | |
 | [*OPCS4](Vocab.-OPCS4) | OPCS Classification of Interventions and Procedures version 4 (NHS) | on demand |
 | [OPS](Vocab.-OPS) | German procedure classification (Operationen- und Prozedurenschlüssel, DIMDI) | on demand |
 | [*OXMIS](Vocab.-OXMIS) | Oxford Medical Information System (OCHP) | on demand |
