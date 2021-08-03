@@ -12,7 +12,7 @@ All NAACCR concepts form an ontology from __Schema__ over __Variable__ to __Valu
 
 Currently, as a source ontology the hierarchy is not represented in the [[documentation:cdm:concept_ancestor|CONCEPT_ANCESTOR table]], but is fully present in [[documentation:cdm:concept_relationship|CONCEPT_RELATIONSHIP table]].
 
-=== Code format ===
+#### Code format
 
 All NAACCR codes are ontological, meaning they are built by concatenating all preceding ontological levels to capture meaning. Schema codes coincide with schema names, Variables and values are numeric.
 
