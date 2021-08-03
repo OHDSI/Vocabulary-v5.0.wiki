@@ -37,7 +37,7 @@ Site-specific value code contains parent schema name (**colon**), variable code 
 | **Value level** | |
 | NAACCR Value | Concepts representing permissible values for most variables |
 | NAACCR Procedure | Medical procedures belonging to specific schemas |
-| Permisssible Range | Concepts representing allowed numeric ranges for variables. Numeric values outside specified range must be treated as specific codes or conversion artifacts. See [[https://github.com/OHDSI/OncologyWG/wiki/NAACCR-Crosswalk|"3. Populate Modifier record in Measurement for values as numbers"]] proposal for details|
+| Permisssible Range | Concepts representing allowed numeric ranges for variables. Numeric values outside specified range must be treated as specific codes or conversion artifacts. See ["3. Populate Modifier record in Measurement for values as numbers"](https://github.com/OHDSI/OncologyWG/wiki/NAACCR-Crosswalk) proposal for details|
 
 ### Domains by class
 
@@ -69,21 +69,22 @@ NAACCR concepts currently do not have active mappings to concepts from other voc
 | NAACCR Procedure | Standard concepts, always map to self |
 | Permisssible Range | Non-standard without mapping |
 
-=== External relations ===
+### External relations
 __NAACCR Schema__ concepts have specific relations to precoordinated standard ICDO Condition concepts from [[documentation:vocabulary:icdo3|ICDO3]] concepts sourced from SEER. These relations indicate relation between neoplasm diagnoses and NAACCR schemas containing variables supporting further detalization of diagnoses and treatment history. They are intended to be used in extended ETL logic.
 
-^ Source vocabulary ^ Source concept_class_id ^ relationship_id ^ Target vocabulary ^ Target concept_class_id ^
+| Source vocabulary | Source concept_class_id | relationship_id | Target vocabulary | Target concept_class_id |
+| ----- | ----- | ----- | ----- | ----- | 
 | NAACCR | NAACCR Schema | Schema to ICDO | ICDO3 | ICDO3 Condition |
 | NAACCR | NAACCR Proc Schema | Proc Schema to ICDO | ICDO3 | ICDO3 Condition |
-^ Reverse relations ^^^^^
+| _Reverse relations_ | | | | |
 | ICDO3 | ICDO Condition | ICDO to Schema | NAACCR | NAACCR Schema |
 | ICDO3 | ICDO Condition | ICDO to Proc Schema | NAACCR | NAACCR Proc Schema |
 
 === External links ===
-  * [[https://www.naaccr.org/data-standards-data-dictionary/|NAACCR]] home site
-  * [[https://staging.seer.cancer.gov/cs/software/02.05.50/|SEER API]] used to derive source tables
-  * Documentation regarding [[https://www.naaccr.org/implementation-guidelines/#ICDO3|joint NAACCR and ICDO3 implementation]]
-  * Specifications for upcoming [[https://github.com/OHDSI/OncologyWG/wiki/Episode|Episode table]], which meant to harbor some of NAACCR variable concepts
-  * [[http://datadictionary.naaccr.org/default.aspx|NAACCR dicitonary browser]]
-  * [[https://github.com/OHDSI/OncologyWG/wiki/ETL-Instructions-for-Mapping-NAACCR-Treatment-Data-into-the-OMOP-CDM|Detailed ETL instructions]] on [[projects:workgroups:oncology-sg|Oncology Workgroup]] Wiki
+  * [NAACCR](https://www.naaccr.org/data-standards-data-dictionary/) home site
+  * [SEER API](https://staging.seer.cancer.gov/cs/software/02.05.50/) used to derive source tables
+  * Documentation regarding [joint NAACCR and ICDO3 implementation](https://www.naaccr.org/implementation-guidelines/#ICDO3)
+  * Specifications for upcoming [Episode table](https://github.com/OHDSI/OncologyWG/wiki/Episode), which meant to harbor some of NAACCR variable concepts
+  * [NAACCR dicitonary browser](http://datadictionary.naaccr.org/default.aspx)
+  * [Detailed ETL instructions](https://github.com/OHDSI/OncologyWG/wiki/ETL-Instructions-for-Mapping-NAACCR-Treatment-Data-into-the-OMOP-CDM) on [[projects:workgroups:oncology-sg|Oncology Workgroup]] Wiki
   * Illustrated [[https://github.com/OHDSI/OncologyWG/wiki/NAACCR-Crosswalk|crosswalks]] for ETL process
