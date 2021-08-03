@@ -86,5 +86,5 @@ __NAACCR Schema__ concepts have specific relations to precoordinated standard IC
   * Documentation regarding [joint NAACCR and ICDO3 implementation](https://www.naaccr.org/implementation-guidelines/#ICDO3)
   * Specifications for upcoming [Episode table](https://github.com/OHDSI/OncologyWG/wiki/Episode), which meant to harbor some of NAACCR variable concepts
   * [NAACCR dicitonary browser](http://datadictionary.naaccr.org/default.aspx)
-  * [Detailed ETL instructions](https://github.com/OHDSI/OncologyWG/wiki/ETL-Instructions-for-Mapping-NAACCR-Treatment-Data-into-the-OMOP-CDM) on [[projects:workgroups:oncology-sg|Oncology Workgroup]] Wiki
-  * Illustrated [[https://github.com/OHDSI/OncologyWG/wiki/NAACCR-Crosswalk|crosswalks]] for ETL process
+  * [Detailed ETL instructions](https://github.com/OHDSI/OncologyWG/wiki/ETL-Instructions-for-Mapping-NAACCR-Treatment-Data-into-the-OMOP-CDM) on [Oncology Workgroup](https://www.ohdsi.org/web/wiki/doku.php?id=projects:workgroups:oncology-sg) Wiki
+  * Illustrated [crosswalks](https://github.com/OHDSI/OncologyWG/wiki/NAACCR-Crosswalk) for ETL process
