@@ -100,6 +100,7 @@ The table below reflects the vocabularies available inside ATHENA and provides s
 | [*Specimen Type](Vocab.-SPECIMEN) | OMOP Specimen Type | on demand |
 | [*SPL](Vocab.-SPL) | Structured Product Labeling (FDA) | on demand |
 | [*Supplier](Vocab.-SUPPLIER) | OMOP Supplier | on demand |
+| [*Type Concept](Vocab.-TYPE_CONCEPT) | OMOP Type Concept | on demand |
 | [*SUS](Vocab.-SUS) | Table of Procedures, Drugs, Orthoses, Protheses and Special Materials (Brazilian Unified Health System) | on demand |
 | [UK Biobank](Vocab.-UK_BIOBANK) | UK Biobank (UKB) | on demand |
 | [*VA Class](Vocab.-VA_CLASS) | VA National Drug File Class (VA) | on demand |
