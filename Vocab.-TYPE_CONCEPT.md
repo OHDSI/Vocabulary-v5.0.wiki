@@ -1,5 +1,5 @@
 # Type Concept
-Type concepts determine the provenance of records, for example, whether the source of a condition was an EHR system, insurance claim, registry or others. As another example, in the case of a drug exposure entry using the respective type concept, it can be captured whether this entry should be identified as prescriptions written vs. prescriptions dispensed vs. patient-reported exposure, etc.
+Type concepts determine the provenance of records, for example, whether the source of a condition was an EHR system, insurance claim, registry or others. As another example, in the case of a drug exposure entry using the respective type concept, it can be captured whether this entry should be identified as taken from a prescriptions list vs. a dispensing record vs. patient self-reported exposure, etc.
 
 When added to CDM entries in many clinical data or health economic tables, a differentiation and possible identification of original sources can be accomplished.
 
