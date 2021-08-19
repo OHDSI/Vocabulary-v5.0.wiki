@@ -1,5 +1,9 @@
 # Type Concept
-The Type Concept vocabulary replaces a couple of pre-existing vocabularies that allowed to specify the type of provenance of data but also created a lot of duplication: 
+Type concepts determine the provenance of records, for example, whether the source of a condition was an EHR system, insurance claim, registry or others. As another example, in the case of a drug exposure entry using the respective type concept, it can be captured whether this entry should be identified as prescriptions written vs. prescriptions dispensed vs. patient-reported exposure, etc.
+
+When added to CDM entries in many clinical data or health economic tables, a differentiation and possible identification of original sources can be accomplished.
+
+The current Type Concept vocabulary replaces a couple of pre-existing vocabularies that allowed to specify the type of provenance of data but also created a lot of duplication: 
 - Condition Occurrence Type
 - Cost Type
 - Death Type
@@ -16,7 +20,9 @@ The Type Concept vocabulary replaces a couple of pre-existing vocabularies that 
 
 All existing concepts in these vocabularies have been deprecated.
 
-Please review the forum post [here](https://forums.ohdsi.org/t/important-vocabulary-release-type-concept-and-condition-status/11760).
+Please review the forum post [here](https://forums.ohdsi.org/t/important-vocabulary-release-type-concept-and-condition-status/11760) for more background.
+
+Valid type concepts can be reviewed in [Athena](https://athena.ohdsi.org/search-terms/terms?domain=Type+Concept&standardConcept=Standard&page=1&pageSize=15&query=).
 
 ## Sources
 This vocabulary is an OMOP internal vocabulary and was compiled from the previous vocabularies. It will be updated and concepts added depending on community demand.
@@ -34,7 +40,7 @@ All concepts are of the domain "Type Concept"
 All concepts are of the class "Type Concept"
 
 ## Instructions
-Type Concepts are meant to be used in the respective _type_concept_id field per table during ETL and are obviously determined by the source of the data. The following tables have their own variant of this field:
+Type Concepts are meant to be added to the respective _type_concept_id field per table during ETL and are obviously determined by the source of the data. The following tables have their own specific field for this purpose:
 - Condition Occurrence
 - Cost
 - Death
