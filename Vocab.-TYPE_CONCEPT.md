@@ -14,8 +14,12 @@ The Type Concept vocabulary replaces a couple of pre-existing vocabularies that 
 - Specimen Type
 - Visit Type
 
+All existing concepts in these vocabularies have been deprecated.
+
+Please review the forum post [here](https://forums.ohdsi.org/t/important-vocabulary-release-type-concept-and-condition-status/11760).
+
 ## Sources
-This vocabulary is an OMOP internal vocabulary and was compiled from the previous vocabularies. 
+This vocabulary is an OMOP internal vocabulary and was compiled from the previous vocabularies. It will be updated and concepts added depending on community demand.
 
 ### Concept Code
 The concept codes are generated automatically.
@@ -47,7 +51,7 @@ Type Concepts are meant to be used in the respective _type_concept_id field per 
 For most of the existing Type Concepts, here are additional explanations:
 
 | Name | Description | 
-| ==== | ==== | 
+| ----- | ----- | 
 | Case Report Form | A CRF (mostly eCRF today), or a clinical trial database that is aggregated from CRFs. The content of the CRF might originate from an EHR, or directly entered from a provider or a patient | 
 | Claim | A reimbursement claim issued to a payer (government entity or insurance company). There is no difference if the claim was accepted (adjudicated claim or paid invoice) or an open claim (unadjudicated or invoiced claim) | 
 | Claim authorization |  | 
