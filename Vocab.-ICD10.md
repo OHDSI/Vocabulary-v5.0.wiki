@@ -3,6 +3,8 @@ ICD10 (often spelled "ICD-10") is a coding system developed by the WHO for the p
 
 *Note:* In some countries, ICD10 is extended by local codes. For example, in the US a derivative system called ICD10CM is in use, in Germany a similar ICD10GM. Even though many of the codes are shared, those country-specific coding systems are separate and distinct vocabularies in their own right in the OMOP Standardized Vocabularies.
 
+The last version provided by WHO is from 2019. As the main focus of WHO is now on ICD11 it is likely that there will be no more main releases but only additions to the existing version. However, most derived versions are updated yearly.
+
 ## Sources
   * [WHO ICD10 Guideline](https://icd.who.int/browse10/2019/en)
   * [Classifications Download  Area](https://apps.who.int/classifications/apps/icd/ClassificationDownloadNR/login.aspx?ReturnUrl=%2fclassifications%2fapps%2ficd%2fClassificationDownload%2fDLArea%2fDownload.aspx)
