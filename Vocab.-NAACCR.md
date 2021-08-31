@@ -10,7 +10,7 @@ Source tables used for ingestion of NAACCR into OMOP CDM are derived using the S
 
 All NAACCR concepts form an ontology from __Schema__ over __Variable__ to __Value__ level. All relationships are stated explicitly through levels, meaning that __Values__ have relations directly to __Schema__ level. Concepts on __Variable__ level are also united in kind of hierarchy indicated by relationship_id 'Has parent item' and 'Date of variable'. __Variables__ that belong to more than one __Schema__ have stated relations to all of them. Such __Variables__ also don't specify a schema name in their code.
 
-Currently, as a source ontology the hierarchy is not represented in the [[documentation:cdm:concept_ancestor|CONCEPT_ANCESTOR table]], but is fully present in [[documentation:cdm:concept_relationship|CONCEPT_RELATIONSHIP table]].
+Currently, as a source ontology the hierarchy is not represented in the [CONCEPT_ANCESTOR table](https://ohdsi.github.io/CommonDataModel/dataModelConventions.html#Concept_Ancestor), but is fully present in [CONCEPT_RELATIONSHIP table](https://ohdsi.github.io/CommonDataModel/dataModelConventions.html#Concept_Relationships).
 
 #### Code format
 
@@ -56,7 +56,7 @@ NAACCR concepts belong to different domains depending on their clinical meaning.
 
 ### Standard status and mapping, by class
 
-NAACCR concepts currently do not have active mappings to concepts from other vocabularies, excluding some NAACCR variables which are mapped to Standard concepts in [[documentation:vocabulary:episode|Episode]] vocabulary.
+NAACCR concepts currently do not have active mappings to concepts from other vocabularies, excluding some NAACCR variables which are mapped to Standard concepts in the [Episode](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-EPISODE) vocabulary.
 
 | Schema level | Description |
 | ----- | ----- | 
@@ -70,7 +70,7 @@ NAACCR concepts currently do not have active mappings to concepts from other voc
 | Permisssible Range | Non-standard without mapping |
 
 ### External relations
-__NAACCR Schema__ concepts have specific relations to precoordinated standard ICDO Condition concepts from [[documentation:vocabulary:icdo3|ICDO3]] concepts sourced from SEER. These relations indicate relation between neoplasm diagnoses and NAACCR schemas containing variables supporting further detalization of diagnoses and treatment history. They are intended to be used in extended ETL logic.
+__NAACCR Schema__ concepts have specific relations to precoordinated standard ICDO Condition concepts from [ICDO3](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-ICDO3) concepts sourced from SEER. These relations indicate relation between neoplasm diagnoses and NAACCR schemas containing variables supporting further detalization of diagnoses and treatment history. They are intended to be used in extended ETL logic.
 
 | Source vocabulary | Source concept_class_id | relationship_id | Target vocabulary | Target concept_class_id |
 | ----- | ----- | ----- | ----- | ----- | 
