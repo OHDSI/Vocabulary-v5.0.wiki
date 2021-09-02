@@ -99,7 +99,7 @@ The table below reflects the vocabularies available inside ATHENA and provides s
 | [SNOMED](Vocab.-SNOMED) | Systematic Nomenclature of Medicine - Clinical Terms (IHTSDO) | twice a year |
 | [*SNOMED Veterinary](Vocab.-SNOMED_VETERINARY) | SNOMED Veterinary | twice a year |
 | [*Specimen Type](Vocab.-SPECIMEN) | OMOP Specimen Type | on demand |
-| [*SOPT](Vocab.-SOPT) | Source of Payment Typology (NAHDO) | on demand |
+| [SOPT](Vocab.-SOPT) | Source of Payment Typology (NAHDO) | on demand |
 | [*SPL](Vocab.-SPL) | Structured Product Labeling (FDA) | on demand |
 | [*Supplier](Vocab.-SUPPLIER) | OMOP Supplier | on demand |
 | [*SUS](Vocab.-SUS) | Table of Procedures, Drugs, Orthoses, Protheses and Special Materials (Brazilian Unified Health System) | on demand |
