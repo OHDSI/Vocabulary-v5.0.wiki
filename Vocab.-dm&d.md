@@ -1,3 +1,4 @@
-placeholder page...
+# Dictionary of Medicines and Devices (NHS)
 
-source: https://isd.hscic.gov.uk/trud3/user/authenticated/group/0/pack/1/subpack/24/releases
+## Sources
+Data files are retrieved from the NHS [TRUD](https://isd.digital.nhs.uk/trud3/user/guest/group/0/home) site.
