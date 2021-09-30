@@ -16,7 +16,7 @@ The table below reflects the vocabularies available inside ATHENA and provides s
 | [CCAM](Vocab.-CCAM) | Classification Commune des Actes Médicaux (Assurance Maladie France) | on demand | |
 | [CDT](Vocab.-CDT) | Current Dental Terminology (ADA) | on demand | |
 | [*CGI](Vocab.-CGI) | Cancer Genome Interpreter (Pompeu Fabra University) | on demand | |
-| [*CIEL](Vocab.-CIEL) | Columbia International eHealth Laboratory (Columbia University) | on demand | |
+| [CIEL](Vocab.-CIEL) | Columbia International eHealth Laboratory (Columbia University) | on demand | |
 | [CIM10](Vocab.-CIM10) | International Classification of Diseases, Tenth Revision, French Edition | on demand | |
 | [*CIViC](Vocab.-CIVIC) | Clinical Interpretation of Variants in Cancer (civicdb.org) | on demand | |
 | [*ClinVar](Vocab.-CLINVAR) | ClinVar (NCBI) | on demand | |
@@ -27,7 +27,7 @@ The table below reflects the vocabularies available inside ATHENA and provides s
 | [Currency](Vocab.-CURRENCY) | International Currency Symbol (ISO 4217) | on demand | X |
 | [CVX](Vocab.-CVX) | CDC Vaccine Administered CVX (NCIRD) | on demand |
 | [*DA_France](Vocab.-DA_FRANCE) | Disease Analyzer France (IQVIA) | yearly |
-| [dm+d](Vocab.-dm+d) | Dictionary of Medicines and Devices (NHS) | twice a year |
+| [dm&d](Vocab.-dm&d) | Dictionary of Medicines and Devices (NHS) | twice a year |
 | [DPD](Vocab.-DPD) | Drug Product Database (Health Canada) | on demand |
 | [DRG](Vocab.-DRG) | Diagnosis-related group (CMS) | on demand |
 | [*EDI](Vocab.-EDI) | Korean EDI | on demand |
