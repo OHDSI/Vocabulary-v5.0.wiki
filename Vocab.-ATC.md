@@ -4,7 +4,10 @@ The Anatomical Therapeutic Chemical (ATC) Classification System is a drug classi
 
 In as much as the ATC codes are semantic identifiers, the ATC vocabulary was taken as a basis for the OMOP Drug hierarchy.
 
-As of 7 May 2020, there are 6,331 codes in ATC.
+As of 30 September 2021, there are 6497 valid codes in the ATC.
+
+## Sources
+ATC source codes are obtained from the current [WHOCC ATC/DDD Index](https://www.whocc.no/atc_ddd_index) and, in OMOP, stored in the table of https://drive.google.com/drive/folders/1DmMy4XC-hyjblIy0WSWFtnhcz22wgHDH?usp=sharing
 
 ## Domains
 
