@@ -39,23 +39,147 @@ Relationships are defined within ATC and between ATC and RxNorm, RxNorm Extensio
 
 ### ATC-specific relationships (internal)
 
-|    relationship_id   |        reverse       |   target vocabulary_id   | description |
-|:--------------------:|:--------------------:|:------------------------:|:--------------------------------:|
-| ATC - RxNorm         | RxNorm - ATC         | RxNorm, RxNorm Extension | ■ connects ATC Classes and Drug Products, but not Ingredients 
-■ technically non-hierarchical, however, semantically it resembles the 'Subsumes' relationship_id with the reverse of 'Is a'                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| ATC - RxNorm pr lat  | RxNorm - ATC pr lat  | RxNorm, RxNorm Extension | ■ ATC - RxNorm primary lateral connects: – Monocomponent ATC Classes with their full semantic equivalents in the form of main active Standard Ingredients – the 1st Active Ingredient of Multicomponent ATC Classes with Standard Ingredients 
-■ used as a Primary unambiguous link for ATC Classes with a clear and well-defined Ingredient 
-■ non-hierarchical 
-■ semantically, it is an equivalent to ‘Maps to’ relationship_id, and usually (except for exemptions) has such a pair in concept_relationship                                                                                                                                                               |
-| ATC - RxNorm sec lat | RxNorm - ATC sec lat | RxNorm, RxNorm Extension | ■ ATC - RxNorm secondary lateral connects the 2nd Active Ingredient OR any subsequent Active Ingredient of a Multicomponent ATC Class to Rx/RxN Standard Ingredient 
-■ non-hierarchical 
-■ used as a Secondary unambiguous link for ATC Classes with clear and well-defined Ingredient(s) 
-■ the presence of this link is a prerequisite for creating a ‘Maps to’ relationship_id                                                                                                                                                                                                                                                                                             |
-| ATC - RxNorm pr up   | RxNorm - ATC pr up   | RxNorm, RxNorm Extension | ■ ATC - RxNorm primary upward connects the 1st Ingredient Groups of Multicomponent ATC Classes to respective Rx/RxN Standard Ingredients 
-■ applied to Multicomponent ATC Classes, which names: – starts either from the Ingredient Group or the word of combinations – contains only one Ingredient Group, which is mentioned somewhere in the middle 
-■ hierarchical (applied at the post-processing, gives +1 level of separation) 
-■ used as Primary ambiguous link, in which ATC Class is represented with a particular group of Ingredients with a common trait 
-■ can be used for a well-defined but diverse group of ingredients (e.g. diastase, tree pollen, feather) |
-| ATC - RxNorm sec up  | RxNorm - ATC sec up  | RxNorm, RxNorm Extension | ■ ATC - RxNorm secondary upward connects the 2nd Ingredient Group OR any subsequent Ingredient Group OR NOT mentioned and unspecified list of Ingredients, which can be in combination with Primary lateral or Primary upward ATC Classes, to respective Rx/RxN Ingredients 
-■ hierarchical (applied at the post-processing, gives +1 level of separation) 
-■ refers to the Secondary ambiguous link for Multicomponent ATC Classes                                                                                                                                                                                                                                          |
+<table>
+  <tr>
+   <td><strong>relationship_id</strong>
+   </td>
+   <td><strong>reverse</strong>
+   </td>
+   <td><strong>target</strong>
+<p>
+<strong>vocabulary_id</strong>
+   </td>
+   <td><strong>description</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>ATC - RxNorm
+   </td>
+   <td>RxNorm - ATC
+   </td>
+   <td>RxNorm, RxNorm Extension
+   </td>
+   <td>■ connects ATC Classes and Drug Products, but not Ingredients
+<p>
+■ technically non-hierarchical, however, semantically it resembles the 'Subsumes' relationship_id with the reverse of 'Is a'
+   </td>
+  </tr>
+  <tr>
+   <td>ATC - RxNorm pr lat
+   </td>
+   <td>RxNorm - ATC pr lat
+   </td>
+   <td>RxNorm, RxNorm Extension
+   </td>
+   <td>■ <em>ATC - RxNorm primary lateral</em> connects:
+<p>
+– Monocomponent ATC Classes with their full semantic equivalents in the form of main active Standard Ingredients
+<p>
+– the 1st Active Ingredient of Multicomponent ATC Classes with Standard Ingredients
+<p>
+■ used as a Primary unambiguous link for ATC Classes with a clear and well-defined Ingredient
+<p>
+■ non-hierarchical
+<p>
+■ semantically, it is an equivalent to ‘Maps to’ relationship_id, and usually (except for exemptions) has such a pair in concept_relationship
+   </td>
+  </tr>
+  <tr>
+   <td>ATC - RxNorm sec lat
+   </td>
+   <td>RxNorm - ATC sec lat
+   </td>
+   <td>RxNorm, RxNorm Extension
+   </td>
+   <td>■ <em>ATC - RxNorm secondary lateral</em> connects the 2nd Active Ingredient OR any subsequent Active Ingredient of a Multicomponent ATC Class to Rx/RxN Standard Ingredient
+<p>
+■ non-hierarchical
+<p>
+■ used as a Secondary unambiguous link for ATC Classes with clear and well-defined Ingredient(s)
+<p>
+■ the presence of this link is a prerequisite for creating a ‘Maps to’ relationship_id
+   </td>
+  </tr>
+  <tr>
+   <td>ATC - RxNorm pr up
+   </td>
+   <td>RxNorm - ATC pr up
+   </td>
+   <td>RxNorm, RxNorm Extension
+   </td>
+   <td>■ <em>ATC - RxNorm primary upward</em> connects the 1st Ingredient Groups of Multicomponent ATC Classes to respective Rx/RxN Standard Ingredients
+<p>
+■ applied to Multicomponent ATC Classes, which names:
+<p>
+– starts either from the Ingredient Group or the word of combinations
+<p>
+– contains only one Ingredient Group, which is mentioned somewhere in the middle
+<p>
+■ hierarchical (applied at the post-processing, gives +1 level of separation)
+<p>
+■ used as Primary ambiguous link, in which ATC Class is represented with a particular group of Ingredients with a common trait
+<p>
+■ can be used for a well-defined but diverse group of ingredients (e.g. diastase, tree pollen, feather)
+   </td>
+  </tr>
+  <tr>
+   <td>ATC - RxNorm sec up
+   </td>
+   <td>RxNorm - ATC sec up
+   </td>
+   <td>RxNorm, RxNorm Extension
+   </td>
+   <td>■ <em>ATC - RxNorm secondary upward</em> connects the 2nd Ingredient Group OR any subsequent Ingredient Group OR NOT mentioned and unspecified list of Ingredients, which can be in combination with Primary lateral or Primary upward ATC Classes, to respective Rx/RxN Ingredients
+<p>
+■ hierarchical (applied at the post-processing, gives +1 level of separation)
+<p>
+■ refers to the Secondary ambiguous link for Multicomponent ATC Classes
+   </td>
+  </tr>
+</table>
+
+
+
+#### **Possible combinations of ATC-specific relationships used at the Ingredient level**
+
+
+
+1. ATC - RxNorm pr lat + ATC - RxNorm sec lat \
+
+2. ATC - RxNorm pr lat + ATC - RxNorm sec up \
+
+3. ATC - RxNorm pr up + ATC - RxNorm sec up \
+
+4. ATC - RxNorm pr up + ATC - RxNorm sec lat \
+
+
+
+### **Hierarchy**
+
+The ATC vocabulary is the hierarchical terminology, in which “the lowest” 5th ATC Drug Classes, reflecting real Drug Products, are connected to “higher” ATC Classes (from the 4th to 1st) via the _one-step_ ancestry. In OMOP, the original ATC hierarchy is extended by Standard Drug Products of RxNorm and RxNorm Extension vocabularies, which are assigned to be descendants of the 5th ATC Classes.
+
+
+### **The OMOP conversion of ATC Administration Routes**
+|    ATC Adm. Route   |       OMOP Adm. Route      |
+|:--------------:|:---------------------:|
+| implant        | implant               |
+| Inhal          | inhalant              |
+| Inhal. powder  |                       |
+| Inhal.aerosol  |                       |
+| Inhal.powder   |                       |
+| Inhal.solution |                       |
+| Instill.sol.   | instillation solution |
+| intravesical   | intravesical          |
+| N              | nasal                 |
+| O              | local oral*           |
+| O              | oral                  |
+| O, P           | systemic              |
+| Opht           | ophthalmic            |
+| oral aerosol   | local oral            |
+| P              | parenteral            |
+| R              | rectal                |
+| s.c. implant   | implant               |
+| SL             | sublingual            |
+| T              | topical               |
+| TD patch       | transdermal           |
+| V              | vaginal               |
