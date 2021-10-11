@@ -13,6 +13,16 @@ ATC source codes are obtained from the current [WHOCC ATC/DDD Index](https://www
 
 All ATC concepts belong to the “Drug” domain, however, they may be hierarchically connected to the Device or Observation (concept_class_id = ‘Substance’) domains. 
 
+## Concept Names
+
+1. ATC codes of 1st-3rd Classes are written in UPPERCASE.
+2. ATC codes of 4th Class are written in Initcap.
+3. ATC codes of 5th Class are written in lowercase and contain the information about Active Ingredient(s) or Ingredient Group(s) together with the route of administration. The latter is separated from the Ingredient-related information by semicolon “;”. Different routes of one Drug Product are separated by a comma “,”.
+4. OMOPized names of ATC Classes, containing information about the route of administration, are assigned by the vocabulary team through the concept_manual table. Details of 'ATC Administration Route to OMOP' conversion are described below.
+5. Some 5th ATC Classes, which have name duplicates in other hierarchical axes, can get additional characteristics inherited from the higher ATC Class in brackets. Note that brackets given by the source are placed before the semicolon while OMOP-provided brackets go after it.
+6. Row ATC names as well as ATC names concatenated with DDD information are stored in class_drugs_scraper and concept_synonym_manual.
+7. Either updated or deprecated ATC codes are marked with '[U]' or '[D]' at the beginning of the concept_name respectively.
+
 ## Concept Codes
 
 ATC codes are alphanumeriс entities of different length, which reflects their Class.
@@ -29,7 +39,8 @@ ATC codes are alphanumeriс entities of different length, which reflects their C
 ### Concept Status (Standardness)
 
 Valid ATC codes are Classifications, invalid ATC codes are Non-standard ones.
-Deprecation
+
+*Deprecation*
 
 The source usually supplies replacement ATC codes for those which have been deprecated. However, there are several ATC Classes without replacement (they seem to be semantically wrong or being erroneously placed into the ATC hierarchy).
 
