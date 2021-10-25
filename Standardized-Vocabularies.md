@@ -106,4 +106,4 @@ The table below reflects the vocabularies available inside ATHENA and provides s
 | [*Type Concept](Vocab.-TYPE_CONCEPT) | OMOP Type Concept | on demand |
 | [UK Biobank](Vocab.-UK_BIOBANK) | UK Biobank (UKB) | on demand |
 | [*VA Class](Vocab.-VA_CLASS) | VA National Drug File Class (VA) | on demand |
-| [*VA Product](Vocab.-VA_PRODUCT) | VA National Drug File Product (VA) | on demand |
+| [VANDF](Vocab.-VANDF) | VA National Drug File Product (VA) | on demand |
