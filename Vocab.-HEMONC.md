@@ -51,10 +51,20 @@ HemOnc vocabulary includes complex set of hierarchical and attributive relations
 Important relations from regimens to components:
 | Relationship | 
 | ----- | 
-| Has antineoplastic |
-| Has immunosuppressor |
-| Has local therapy |
-| Has supportive med |
+Has cytotox chemo Rx
+Has support med Rx
+Has targeted tx Rx
+Has local therap Rx
+Has immunosuppr Rx
+Has endocrine tx Rx
+Has immunotherapy Rx
+Has antineopl Rx
+Has AB-drug cjgt Rx
+Has radiocjgt Rx
+Has radiotherapy Rx
+Has pept-drg cjg Rx
+
+Please consult CONCEPT_RELATIONSHIP table for full list of relations.
 
 #### References
 
