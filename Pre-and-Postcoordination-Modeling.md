@@ -18,7 +18,10 @@ Tha systemic(CDM based) ways to postcoordinate are: [FACT_RELATIONSHIP](https://
 # Examples of the Modeling approach
 Most frequent issues may be stored in different ways described in the tables below. These include the laboratory finding representation, the coverage of historical facts, and independent simultaneous fact representation.
 
-### Laboratory Finding Example
+### Example 1 - Laboratory Finding 
+Laboratory tests are usually specified as a combination of the sample, analyte, and its status. The status in different ontologies may be reflected as either part of precoordinated entity or a dependent answer for the test.
+
+Table 1 - Laboratory Finding
 |Source|concept_id|concept_code|concept_name|concept_class_id|standard_concept|invalid_reason|domain_id|vocabulary_id|modeling type|entity type|depedency type
 | -----------| ----------- | ----------- |-----------| ----------- |----------- |----------- |----------- |----------- |----------- |----------- |-------
 CRP elevated|46234770|76485-2|C reactive protein [Moles/volume] in Serum or Plasma|Lab Test|Standard|Valid|Measurement|LOINC|postcoordination|fact#1|Q
@@ -26,7 +29,10 @@ CRP elevated|1620380|LA32146-5|Elevated|Answer|Standard|Valid|Meas Value|LOINC|p
 ||||||||||||
 CRP elevated|37108742|119971000119104|Elevated C-reactive protein|Clinical Finding|Standard|Valid|Condition|SNOMED|precoordination
 
-###  Histroical Context Example
+###  Example 2 - Historical Context 
+Historical findings, elements that exhibit details about previously diagnosed conditions, facts about family history, and usually dated only by the visit date. In case of the absence of precoordinated entities in standard OMOP vocabularies the possible solution is to postcoordinate as question (Q) and answer(A)
+
+Table 2 - Historical Context 
 |Source|concept_id|concept_code|concept_name|concept_class_id|standard_concept|invalid_reason|domain_id|vocabulary_id|modeling type|entity type|depedency type
 | -----------| ----------- | ----------- |-----------| ----------- |----------- |----------- |----------- |----------- |----------- |----------- |-------
 h\/o of MI|4214956|417662000|History of clinical finding in subject|Context-dependent|Standard|Valid|Observation|SNOMED|postcoordination|fact#1|Q
@@ -34,7 +40,10 @@ h\/oof MI|4329847|22298006|Myocardial infarction|Clinical Finding|Standard|Valid
 ||||||||||||
 h\/o of MI|4163874|399211009|History of myocardial infarction|Context-dependent|Standard|Valid|Observation|SNOMED|precoordination
 
-### Complex Facts Example
+### Example 3 - Complex Facts 
+The composition af several facts is a common scenario mentioned as postcoordiantion for primary multiaxial source entities.
+
+Table 3 - Multiaxial concepts representation
 |Source|concept_id|concept_code|concept_name|concept_class_id|standard_concept|invalid_reason|domain_id|vocabulary_id|modeling type|entity type|depedency type
 | -----------| ----------- | ----------- |-----------| ----------- |----------- |----------- |----------- |----------- |----------- |----------- |-------
 Chronic r. iliac DVT|35615125|16026431000119101|Chronic venous thrombosis|Clinical Finding|Standard|Valid|Condition|SNOMED|postcoordination|fact#1|
