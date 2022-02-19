@@ -15,6 +15,7 @@ The precoordiantion is a prerogative of vocabularies enrichment, while the postc
 Classical CDM tables allowing the dependent facts to be stored in are Measurement and Observation. 
 Tha systemic(CDM based) ways to postcoordinate are: [FACT_RELATIONSHIP](https://ohdsi.github.io/CommonDataModel/cdm54.html#FACT_RELATIONSHIP) table population,modifier_of_event_id ([measurement_event_id](https://ohdsi.github.io/CommonDataModel/cdm54.html#:~:text=measurement_event_id) and [observation_event_id](https://ohdsi.github.io/CommonDataModel/cdm54.html#:~:text=observation_event_id)) with mandatory population of mofifier_of_field_concept_id ( [meas_event_field_concept_id](https://ohdsi.github.io/CommonDataModel/cdm54.html#:~:text=meas_event_field_concept_id) , [obs_event_field_concept_id](https://ohdsi.github.io/CommonDataModel/cdm54.html#:~:text=obs_event_field_concept_id)).
 
+# Examples of Modeling approach
 Most frequent issues may be stored in different ways described in table below:
 
 |example|concept_id|concept_code|concept_name|concept_class_id|standard_concept|invalid_reason|domain_id|vocabulary_id|modeling type|entity type|depedency type
