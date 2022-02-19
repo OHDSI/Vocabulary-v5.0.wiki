@@ -23,6 +23,7 @@ Most frequent issues may be stored in different ways described in the tables bel
 | -----------| ----------- | ----------- |-----------| ----------- |----------- |----------- |----------- |----------- |----------- |----------- |-------
 CRP elevated|46234770|76485-2|C reactive protein [Moles/volume] in Serum or Plasma|Lab Test|Standard|Valid|Measurement|LOINC|postcoordination|fact#1|Q
 CRP elevated|1620380|LA32146-5|Elevated|Answer|Standard|Valid|Meas Value|LOINC|postcoordination|fact#1.1|A
+||||||||||||
 CRP elevated|37108742|119971000119104|Elevated C-reactive protein|Clinical Finding|Standard|Valid|Condition|SNOMED|precoordination
 
 ###  Histroical Context Example
@@ -30,6 +31,7 @@ CRP elevated|37108742|119971000119104|Elevated C-reactive protein|Clinical Findi
 | -----------| ----------- | ----------- |-----------| ----------- |----------- |----------- |----------- |----------- |----------- |----------- |-------
 h\/o of MI|4214956|417662000|History of clinical finding in subject|Context-dependent|Standard|Valid|Observation|SNOMED|postcoordination|fact#1|Q
 h\/oof MI|4329847|22298006|Myocardial infarction|Clinical Finding|Standard|Valid|Condition|SNOMED|postcoordination|fact#1.1|A
+||||||||||||
 h\/o of MI|4163874|399211009|History of myocardial infarction|Context-dependent|Standard|Valid|Observation|SNOMED|precoordination
 
 ### Complex Facts Example
@@ -37,6 +39,7 @@ h\/o of MI|4163874|399211009|History of myocardial infarction|Context-dependent|
 | -----------| ----------- | ----------- |-----------| ----------- |----------- |----------- |----------- |----------- |----------- |----------- |-------
 Chronic r. iliac DVT|35615125|16026431000119101|Chronic venous thrombosis|Clinical Finding|Standard|Valid|Condition|SNOMED|postcoordination|fact#1|
 Chronic r. iliac DVT|35615062|15972501000119101|Thrombosis of right iliac artery|Clinical Finding|Standard|Valid|Condition|SNOMED|postcoordination|fact#2|
+||||||||||||
 Chronic r. iliac DVT|35616025|293451000119102|Chronic deep vein thrombosis of right iliac vein|Clinical Finding|Standard|Valid|Condition|SNOMED|precoordination
 
 
