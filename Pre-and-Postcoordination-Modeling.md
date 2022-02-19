@@ -23,7 +23,6 @@ Histroical Context|4214956|417662000|History of clinical finding in subject|Cont
 Histroical Context|4329847|22298006|Myocardial infarction|Clinical Finding|Standard|Valid|Condition|SNOMED|postcoordination|fact#1.1|A
 Histroical Context|4163874|399211009|History of myocardial infarction|Context-dependent|Standard|Valid|Observation|SNOMED|precoordination
 |||||||||||||
-|example|concept_id|concept_code|concept_name|concept_class_id|standard_concept|invalid_reason|domain_id|vocabulary_id|
 Complex Facts|35615125|16026431000119101|Chronic venous thrombosis|Clinical Finding|Standard|Valid|Condition|SNOMED|postcoordination|fact#1|
 Complex Facts|35615062|15972501000119101|Thrombosis of right iliac artery|Clinical Finding|Standard|Valid|Condition|SNOMED|postcoordination|fact#2|
 Complex Facts|35616025|293451000119102|Chronic deep vein thrombosis of right iliac vein|Clinical Finding|Standard|Valid|Condition|SNOMED|precoordination
