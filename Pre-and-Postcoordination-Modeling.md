@@ -15,8 +15,8 @@ The precoordiantion is a prerogative of vocabularies enrichment, while the postc
 Classical CDM tables allowing the dependent facts to be stored in are Measurement and Observation. 
 Tha systemic(CDM based) ways to postcoordinate are: [FACT_RELATIONSHIP](https://ohdsi.github.io/CommonDataModel/cdm54.html#FACT_RELATIONSHIP) table population,modifier_of_event_id ([measurement_event_id](https://ohdsi.github.io/CommonDataModel/cdm54.html#:~:text=measurement_event_id) and [observation_event_id](https://ohdsi.github.io/CommonDataModel/cdm54.html#:~:text=observation_event_id)) with mandatory population of mofifier_of_field_concept_id ( [meas_event_field_concept_id](https://ohdsi.github.io/CommonDataModel/cdm54.html#:~:text=meas_event_field_concept_id) , [obs_event_field_concept_id](https://ohdsi.github.io/CommonDataModel/cdm54.html#:~:text=obs_event_field_concept_id)).
 
-# Examples of Modeling approach
-Most frequent issues may be stored in different ways described in table below:
+# Examples of the Modeling approach
+Most frequent issues may be stored in different ways described in the tables below. These include the laboratory finding representation, the coverage of historical facts, and independent simultaneous fact representation.
 
 ### Laboratory Finding Example
 |Source|concept_id|concept_code|concept_name|concept_class_id|standard_concept|invalid_reason|domain_id|vocabulary_id|modeling type|entity type|depedency type
@@ -32,7 +32,7 @@ h\/o of MI|4214956|417662000|History of clinical finding in subject|Context-depe
 h\/oof MI|4329847|22298006|Myocardial infarction|Clinical Finding|Standard|Valid|Condition|SNOMED|postcoordination|fact#1.1|A
 h\/o of MI|4163874|399211009|History of myocardial infarction|Context-dependent|Standard|Valid|Observation|SNOMED|precoordination
 
-## Complex Facts Example
+### Complex Facts Example
 |Source|concept_id|concept_code|concept_name|concept_class_id|standard_concept|invalid_reason|domain_id|vocabulary_id|modeling type|entity type|depedency type
 | -----------| ----------- | ----------- |-----------| ----------- |----------- |----------- |----------- |----------- |----------- |----------- |-------
 Chronic r. iliac DVT|35615125|16026431000119101|Chronic venous thrombosis|Clinical Finding|Standard|Valid|Condition|SNOMED|postcoordination|fact#1|
