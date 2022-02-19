@@ -20,7 +20,8 @@ Most frequent issues may be stored in different ways described in table below:
 
 ### Laboratory Finding Example
 |Source|concept_id|concept_code|concept_name|concept_class_id|standard_concept|invalid_reason|domain_id|vocabulary_id|modeling type|entity type|depedency type
-| -----------| ----------- | ----------- |-----------| ----------- |----------- |----------- |----------- |----------- |----------- |----------- |-------CRP elevated|46234770|76485-2|C reactive protein [Moles/volume] in Serum or Plasma|Lab Test|Standard|Valid|Measurement|LOINC|postcoordination|fact#1|Q
+| -----------| ----------- | ----------- |-----------| ----------- |----------- |----------- |----------- |----------- |----------- |----------- |-------
+CRP elevated|46234770|76485-2|C reactive protein [Moles/volume] in Serum or Plasma|Lab Test|Standard|Valid|Measurement|LOINC|postcoordination|fact#1|Q
 CRP elevated|1620380|LA32146-5|Elevated|Answer|Standard|Valid|Meas Value|LOINC|postcoordination|fact#1.1|A
 CRP elevated|37108742|119971000119104|Elevated C-reactive protein|Clinical Finding|Standard|Valid|Condition|SNOMED|precoordination
 
