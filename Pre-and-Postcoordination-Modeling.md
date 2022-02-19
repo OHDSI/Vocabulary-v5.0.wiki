@@ -11,7 +11,11 @@ The approach allows coding the complex terms as a combination of several facts/c
 
 # OMOP CDM prospectives 
 Both modeling methods are widely used in OMOP CDM and permit the end-user to define the phenotypes of interest in the most relevant ways.
-To compare the practices see the table below:
+The precoordiantion is a prerogative of vocabularies enrichment, while the postcoordination is a modality available due to CDM Structure and ETL rules application.
+Classical CDM tables allowing the dependent facts to be stored in are Measurement and Observation. 
+Tha systemic(CDM based) ways to postcoordinate are: fact_relationship table population,modifier_of_event_id, mofifier_of_field_concept_id.
+
+Most frequent issues may be stored in different ways described in table below:
 
 |example|concept_id|concept_code|concept_name|concept_class_id|standard_concept|invalid_reason|domain_id|vocabulary_id|modeling type|entity type|depedency type
 | -----------| ----------- | ----------- |-----------| ----------- |----------- |----------- |----------- |----------- |----------- |----------- |----------- |
