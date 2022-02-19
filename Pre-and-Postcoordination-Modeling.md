@@ -2,27 +2,30 @@
 The variety of available data standards/sources exhibits the entities' semantics in different manners. The most common types of semantics reflexion utilized by ontologies are _Precoordination_  and _Postcoordination_.
 
 # Precoordination  
-The approach allows to code the complex multiaxial terms as 1 and the only explicit concept. The approach is widely used by SNOMED:
-
-|example|concept_id|concept_code|concept_name|concept_class_id|standard_concept|invalid_reason|domain_id|vocabulary_id|
-| -----------| ----------- | ----------- |-----------| ----------- |----------- |----------- |----------- |----------- |
-ALK+NSCLC|3654352|830151004|Anaplastic lymphoma kinase fusion oncogene positive non-small cell lung cancer|Clinical Finding|Standard|Valid|Condition|SNOMED
-CRP elevation|37108742|119971000119104|Elevated C-reactive protein|Clinical Finding|Standard|Valid|Condition|SNOMED
-Heritable PAH BMPR2-mutated |44783619|697899000|Heritable pulmonary arterial hypertension due to BMPR2 mutation|Clinical Finding|Standard|Valid|Condition|SNOMED
+The approach allows coding the complex multiaxial terms as 1 and the only explicit concept. Naturally not all the events that occurred in the real world may be reflected this way. 
 
 # Postcordiantion
 The approach allows coding the complex terms as a combination of several facts/concepts. The approach may have several representations: 
 * a) the creation of pairs of originally independent facts, which occur at the same timepoint 
 * b) the creation of dependent pairs such as questions and answers (for laboratory test results, questionnaires). 
 
-|example|concept_id|concept_code|concept_name|concept_class_id|standard_concept|invalid_reason|domain_id|vocabulary_id|entity type|depedency type
-| -----------| ----------- | ----------- |-----------| ----------- |----------- |----------- |----------- |----------- |----------- |----------- |
-ALK+NSCLC|4115276|254637007|Non-small cell lung cancer|Clinical Finding|Standard|Valid|Condition|SNOMED|fact#1|
-ALK+NSCLC|35976974|OMOP4997539|EML4-ALK Gene Fusion measurement|DNA Variant|Standard|Valid|Measurement|OMOP Genomic|fact#2|Q
-ALK+NSCLC|4126681|260373001|Detected|Qualifier Value|Standard|Valid|Meas Value|SNOMED|fact#2.1|A
-CRP elevation|46234770|76485-2|C reactive protein [Moles/volume] in Serum or Plasma|Lab Test|Standard|Valid|Measurement|LOINC|fact#1|Q
-CRP elevation|1620380|LA32146-5|Elevated|Answer|Standard|Valid|Meas Value|LOINC|fact#2.1|A
-Heritable PAH BMPR2-mutated |44783618|697897003|Heritable pulmonary arterial hypertension|Clinical Finding|Standard|Valid|Condition|SNOMED|fact#1|
-Heritable PAH BMPR2-mutated |35948163|1078|BMPR2 (bone morphogenetic protein receptor type 2) gene variant measurement|Genetic Variation|Standard|Valid|Measurement|OMOP Genomic|fact#2|Q
-Heritable PAH BMPR2-mutated |4205432|55446002|Genetic mutation|Clinical Finding|Standard|Valid|Condition|SNOMED|fact#2.1|A
+# OMOP CDM prospectives 
+Both modeling methods are widely used in OMOP CDM and permit the end-user to define the phenotypes of interest in the most relevant ways.
+To compare the practices see the table below:
+
+|example|concept_id|concept_code|concept_name|concept_class_id|standard_concept|invalid_reason|domain_id|vocabulary_id|modeling type|entity type|depedency type
+| -----------| ----------- | ----------- |-----------| ----------- |----------- |----------- |----------- |----------- |----------- |----------- |----------- |
+Laboratory Finding|46234770|76485-2|C reactive protein [Moles/volume] in Serum or Plasma|Lab Test|Standard|Valid|Measurement|LOINC|postcoordination|fact#1|Q
+Laboratory Finding|1620380|LA32146-5|Elevated|Answer|Standard|Valid|Meas Value|LOINC|postcoordination|fact#1.1|A
+Laboratory Finding|37108742|119971000119104|Elevated C-reactive protein|Clinical Finding|Standard|Valid|Condition|SNOMED|precoordination
+|||||||||||||
+Histroical Context|4214956|417662000|History of clinical finding in subject|Context-dependent|Standard|Valid|Observation|SNOMED|postcoordination|fact#1|Q
+Histroical Context|4329847|22298006|Myocardial infarction|Clinical Finding|Standard|Valid|Condition|SNOMED|postcoordination|fact#1.1|A
+Histroical Context|4163874|399211009|History of myocardial infarction|Context-dependent|Standard|Valid|Observation|SNOMED|precoordination
+|||||||||||||
+|example|concept_id|concept_code|concept_name|concept_class_id|standard_concept|invalid_reason|domain_id|vocabulary_id|
+Complex Facts|35615125|16026431000119101|Chronic venous thrombosis|Clinical Finding|Standard|Valid|Condition|SNOMED|postcoordination|fact#1|
+Complex Facts|35615062|15972501000119101|Thrombosis of right iliac artery|Clinical Finding|Standard|Valid|Condition|SNOMED|postcoordination|fact#2|
+Complex Facts|35616025|293451000119102|Chronic deep vein thrombosis of right iliac vein|Clinical Finding|Standard|Valid|Condition|SNOMED|precoordination
+
 
