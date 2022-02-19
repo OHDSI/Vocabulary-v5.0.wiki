@@ -9,7 +9,7 @@ The approach allows coding the complex terms as a combination of several facts/c
 * a) the creation of pairs of originally independent facts, which occur at the same timepoint 
 * b) the creation of dependent pairs such as questions and answers (for laboratory test results, questionnaires). 
 
-# OMOP CDM prospectives 
+# OMOP CDM Perspective
 Both modeling methods are widely used in OMOP CDM and permit the end-user to define the phenotypes of interest in the most relevant ways.
 The precoordiantion is a prerogative of vocabularies enrichment, while the postcoordination is a modality available due to CDM Structure and ETL rules application.
 Classical CDM tables allowing the dependent facts to be stored in are Measurement and Observation. 
