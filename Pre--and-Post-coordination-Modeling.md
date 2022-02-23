@@ -4,7 +4,7 @@ The variety of available data standards/sources exhibits the entities' semantics
 # Pre-coordination  
 The approach allows coding the complex multiaxial terms as 1 and the only explicit concept. Naturally not all the events that occurred in the real world may be reflected this way. 
 
-# Post-cordiantion
+# Post-coordiantion
 The approach allows coding the complex terms as a combination of several facts/concepts. The approach may have several representations: 
 * a) the creation of pairs of originally independent facts, which occur at the same timepoint 
 * b) the creation of dependent pairs such as questions and answers (for laboratory test results, questionnaires). 
