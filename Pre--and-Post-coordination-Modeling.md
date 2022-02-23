@@ -41,7 +41,7 @@ h\/oof MI|4329847|22298006|Myocardial infarction|Clinical Finding|Standard|Valid
 h\/o of MI|4163874|399211009|History of myocardial infarction|Context-dependent|Standard|Valid|Observation|SNOMED|pre-coordination
 
 ### Example 3 - Complex Facts 
-The composition of several facts is a common scenario mentioned as post-coordination for primary multiaxial source entities.
+The composition of several facts is a common scenario mentioned as post-coordination for primary multiaxial source expressions.
 
 Table 3 - Multiaxial concepts representation
 |Source|concept_id|concept_code|concept_name|concept_class_id|standard_concept|invalid_reason|domain_id|vocabulary_id|modeling type|entity type|depedency type
