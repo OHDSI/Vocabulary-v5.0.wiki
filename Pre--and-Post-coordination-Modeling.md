@@ -2,12 +2,13 @@
 The variety of available data standards/sources exhibits the entities' semantics in different manners. The most common types of semantics reflexion utilized by ontologies are _Pre-coordination_  and _Post-coordination_.
 
 # Pre-coordination  
-The approach allows coding the complex multiaxial terms as 1 and the only explicit concept. Naturally not all the events that occurred in the real world may be reflected this way. 
+When complex clinical expressions representing two or more concepts or a concept and modifiers occur commonly in clinical settings, it becomes more efficient to create one code that represents both concepts. The approach allows coding the complex multiaxial terms as 1 and the only explicit concept. Naturally not all the events that occurred in the real world may be reflected this way: the challenge of pre-coordination is a “terminology explosion” as additional codes are created from core concept and modifier codes to create long lists of concepts.
 
 # Post-coordiantion
-The approach allows coding the complex terms as a combination of several facts/concepts. The approach may have several representations: 
+The approach allows coding the complex terms as a combination of several facts/concepts. The codes that were “post-coordinated” to create a single clinical expression demonstrate significantly greater value than when only the base concept is used. The approach may have several representations: 
 * a) the creation of pairs of originally independent facts, which occur at the same timepoint 
 * b) the creation of dependent pairs such as questions and answers (for laboratory test results, questionnaires). 
+
 
 # OMOP CDM Perspective
 Both modeling methods are widely used in OMOP CDM and permit the end-user to define the phenotypes of interest in the most relevant ways.
