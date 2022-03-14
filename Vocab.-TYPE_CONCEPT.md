@@ -54,15 +54,15 @@ Type Concepts are meant to be added to the respective _type_concept_id field per
 - Specimen
 - Visit Occurrence and Visit Detail
 
-For most of the existing Type Concepts, here are additional explanations:
+The individual Type Concepts are defined as following:
 
 | Name | Description | 
 | ----- | ----- | 
 | Case Report Form | A CRF (mostly eCRF today), or a clinical trial database that is aggregated from CRFs. The content of the CRF might originate from an EHR, or directly entered from a provider or a patient | 
 | Claim | A reimbursement claim issued to a payer (government entity or insurance company). There is no difference if the claim was accepted (adjudicated claim or paid invoice) or an open claim (unadjudicated or invoiced claim) | 
-| Claim authorization |  | 
+| Claim authorization | A record of authorization for treatment in the US health insurance system. Many treatments have to undergo an authorization process by the payer prior to begin of the treatment. | 
 | Claim discharge record |  | 
-| Claim enrolment record |  | 
+| Claim enrolment record | The record of enrolment into a payer (insurance, government) plan for each patient. In the USA, membership in a plan typically lasts one year, and enrolments begin and end in late fall, unless special circumstances apply. | 
 | Cost record | A record indicating cost. This could be to the institution (cost of providing service) or to an external payer (price of providing the service) | 
 | Death Certificate | An official death certificate | 
 | Dental claim | A reimbursement claim from institutions providing dental service | 
@@ -90,22 +90,22 @@ For most of the existing Type Concepts, here are additional explanations:
 | EHR prescription | Prescription record for a patient (Medication or Device) | 
 | EHR prescription issue record | Record describing the issuing of a prescription to a patient | 
 | EHR problem list | List of patient problems as well as confirmed patient conditions (e.g. Shortness of Breath & Congestive Heart Failure) | 
-| EHR radiology report | Radiology Department Report based on findings derived from the analyis of imaging modalities | 
+| EHR radiology report | Radiology Department Report based on findings derived from the analysis of imaging modalities | 
 | EHR referral record | Record containing information about a patient's referral from one healthcare institution to another | 
 | External CDM instance | External CDM instance such as an i2b2-instance or another clinical data warehouse, normally a Non-OMOP CDM. | 
 | Facility claim | Inpatient claim for providing general care, such as bed, nutrition, cleaning etc. | 
-| Facility claim detail |  | 
-| Facility claim header |  | 
-| Geographic isolation record | Information pertaining to a certain geographic area, e.g. for adding socioeconomic determinants. | 
+| Facility claim detail | Part of the claim in the US insurance system that contains more detail and the charge | 
+| Facility claim header | Part of the claim in the US insurance system that summarizes the most essential information in the claim, including patient information, physician, facility, primary diagnosis inpatient procedure, DRG, overall charge | 
+| Geographic isolation record | Information pertaining to a certain geographic area, e.g. for adding socioeconomic determinants | 
 | Government report |  | 
 | Health Information Exchange record | Record originally coming from a Health Information Exchange (HIE) network | 
 | Health Risk Assessment | A health questionnaire, used to provide individuals with an evaluation of their health risks and quality of life. Often provides a risk score and respective advice | 
 | Healthcare professional filled survey | Survey data for a patient created by a healthcare professional. Has similarities with a Case Report Form | 
 | Hospital cost | A record of accumulated treatment costs incurred to the hospital | 
-| Inpatient claim |  | 
-| Inpatient claim detail |  | 
-| Inpatient claim header |  | 
-| Lab | Laboratory results, ranging from regular blood investigations to Microbiology results. | 
+| Inpatient claim | Claim from a inpatient facility like a hospital | 
+| Inpatient claim detail | Part of the claim in the US insurance system that contains more detail, such as secondary diagnoses, date of each service, procedure and corresponding diagnosis, NDC, attending physician, charge for the service | 
+| Inpatient claim header | Part of the claim in the US insurance system that summarizes the most essential information in the claim, including patient information, physician, facility, primary diagnosis inpatient procedure, DRG, overall charge | 
+| Lab | Laboratory results, ranging from regular blood investigations to Microbiology results | 
 | Mail order record | A prescription dispensing record filled by an online or mail order pharmacy | 
 | NLP | Information derived by Natural Language Processing | 
 | Outpatient claim |  | 
