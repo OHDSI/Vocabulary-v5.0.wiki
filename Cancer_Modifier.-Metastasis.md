@@ -13,7 +13,7 @@ The Class is designed to be utilized as an obvious trigger of **Metastatic Disea
 * The first time a Metastasis occurs the **Metastatic Disease Episode** could be initiated
 * Every new distinct concept_id from the class could trigger the **Progression Episode** as the majority of widely used clinical protocols interpret new cancerous lesions as Progression. 
 
-* The concepts are designed as **comprehensive and self-sufficient facts**. However, if **tracking of the Metastasis dynamics** (and episodes) is desired we suggest storing the distinct value_as_concept_id for the same Metastasis concept (measurement_concept_id) to reflect the time course of the metastasis in its origin site. For the very first occcurece of each Metastasis you shild put the Present as value_as_concept_id.
+* The concepts are designed as **comprehensive and self-sufficient facts**. However, if **tracking of the Metastasis dynamics** (and episodes) is desired we suggest storing the distinct value_as_concept_id for the same Metastasis concept (measurement_concept_id) to reflect the time course of the metastasis in its origin site. In this respect,for the very first occurrence of each Metastasis you should put the 'Present' as value_as_concept_id, the subsequent occurrences of the metastasis shiold have relevant and logic value.
 
 Values appropriate to explain the dynamics are in the table below:
 
@@ -129,4 +129,4 @@ _This is inherited in CONCEPT_ANCESTOR_
 
 # Finding site signature
 
-The concepts are also linked to special anatomical sites according to the metastasis location. These links are built to be used to non trivial querying depending on special research scenarios as they provide access to the major Standard OMOP terminology - SNOMED. 
+The concepts are also linked to special anatomical sites according to the metastasis location. These links are built to be used for easy querying depending on special research scenarios as they provide access to the major Standard OMOP terminology - SNOMED. 
