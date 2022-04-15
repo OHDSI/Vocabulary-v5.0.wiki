@@ -771,7 +771,7 @@ All internal “Is a” and “Panel contains” relationships participate in th
 3. Multi-axial matching of sharable attributes in different combinations for Standard LOINC and SNOMED Measurements (see Figure 1).
 </p>
 <p>
-<img src="images/1.jpg" width="" alt="alt_text" title="image_tooltip">
+<img src="../images/1.jpg" width="50%" alt="alt_text" title="image_tooltip">
 </p>
 <p>
 Figure 1. The methodology of an automated hierarchical crosswalk between LOINC Laboratory tests and SNOMED CT Measurements.
@@ -780,13 +780,13 @@ Figure 1. The methodology of an automated hierarchical crosswalk between LOINC L
 The SQL script for the crosswalk creation is available in the OHDSI GitHub Repository as the part of the LOINC load stage (<a href="https://github.com/OHDSI/Vocabulary-v5.0/blob/55bc0bc13e7df2e7335a4e127d59c2563b1fc0d1/LOINC/load_stage.sql#L938">steps 17-22</a>). As a result, there are 16,5K hierarchical links between LOINC Laboratory Tests and SNOMED Measurements.They are represented by “Is a” relationships (with reverse of “Subsumes”) which semantically embed LOINC Laboratory tests, as a descendant, “under” SNOMED Measurements in the OMOP Hierarchy of Measurements (see tables 1 and 2).
 </p>
 <p>
-<img src="images/2.png" width="" alt="alt_text" title="image_tooltip">
+<img src="../images/2.png" width="" alt="alt_text" title="image_tooltip">
 </p>
 <p>
 Table 1. The extract from the hierarchical crosswalk for more granular LOINC Laboratory tests, which are connected to a generic SNOMED Measurement through the “Is a” relationship. 
 </p>
 <p>
-<img src="images/3.png" width="" alt="alt_text" title="image_tooltip">
+<img src="../images/3.png" width="" alt="alt_text" title="image_tooltip">
 </p>
 <p>
 Table 2. The extract from the hierarchical crosswalk for the generic SNOMED Measurement, which is connected to more granular LOINC Laboratory tests through a “Subsumes” relationship.
