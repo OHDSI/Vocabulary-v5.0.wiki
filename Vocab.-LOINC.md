@@ -771,7 +771,7 @@ All internal “Is a” and “Panel contains” relationships participate in th
 3. Multi-axial matching of sharable attributes in different combinations for Standard LOINC and SNOMED Measurements (see Figure 1).
 </p>
 <p>
-<img src="images/1.jpg" width="50%" alt="alt_text" title="image_tooltip">
+<img src="images/1.jpg" width="70%" alt="alt_text" title="image_tooltip">
 </p>
 <p>
 Figure 1. The methodology of an automated hierarchical crosswalk between LOINC Laboratory tests and SNOMED CT Measurements.
