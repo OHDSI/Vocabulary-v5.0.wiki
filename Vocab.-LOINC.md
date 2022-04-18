@@ -1,7 +1,8 @@
+# LOINC
 <p>
 <strong>Logical Observation Identifiers Names and Codes (LOINC)</strong> is a standardized coding system for laboratory and clinical tests, procedures, observations, surveys, and corresponding results.
 </p>
-<h3><strong>Sources</strong></h3>
+<h2><strong>Sources</strong></h2>
 
 
 <p>
@@ -45,7 +46,7 @@ All LOINC source information is obtained from the following:
 <li>Manual table of LOINC Classes
 </li>
 </ul>
-<h3><strong>Concept Names</strong></h3>
+<h2><strong>Concept Names</strong></h2>
 
 
 <ul>
@@ -55,7 +56,7 @@ All LOINC source information is obtained from the following:
 <li>Values of “<strong>consumer_name</strong>”, “<strong>shortname</strong>” and “<strong>relatednames2</strong>” fields reside in the CONCEPT_SYNONYM table as synonyms.
 </li>
 </ul>
-<h3><strong>Standard Concepts</strong></h3>
+<h2><strong>Standard Concepts</strong></h2>
 
 
 
@@ -111,7 +112,7 @@ All LOINC source information is obtained from the following:
 </table>
 
 
-<h3><strong>Domains and Concept Classes</strong></h3>
+<h2><strong>Domains and Concept Classes</strong></h2>
 
 
 <p>
@@ -408,13 +409,13 @@ At the same time a “<strong>code_text</strong>” field value does not contain
 </table>
 
 
-<h3><strong>Relationships</strong></h3>
+<h2><strong>Relationships</strong></h2>
 
 
 <p>
 Relationships are defined within LOINC and between LOINC and CPT, and LOINC and SNOMED:
 </p>
-<h4><strong>I. Internal LOINC relationships</strong></h4>
+<h3><strong>I. Internal LOINC relationships</strong></h3>
 
 
 <p>
@@ -621,7 +622,7 @@ A purpose of Internal LOINC relationships is to build a LOINC Hierarchy, which m
 </table>
 
 
-<h4><strong>II. External LOINC relationships</strong></h4>
+<h3><strong>II. External LOINC relationships</strong></h3>
 
 
 <p>
@@ -752,7 +753,7 @@ The purpose of External LOINC relationships is the following: to simplify a cros
 </table>
 
 
-<h4><strong>III. Hierarchy</strong></h4>
+<h3><strong>III. Hierarchy</strong></h3>
 
 
 <p>
@@ -779,6 +780,7 @@ Figure 1. The methodology of an automated hierarchical crosswalk between LOINC L
 <p>
 The SQL script for the crosswalk creation is available in the OHDSI GitHub Repository as the part of the LOINC load stage (<a href="https://github.com/OHDSI/Vocabulary-v5.0/blob/55bc0bc13e7df2e7335a4e127d59c2563b1fc0d1/LOINC/load_stage.sql#L938">steps 17-22</a>). As a result, there are 16,5K hierarchical links between LOINC Laboratory Tests and SNOMED Measurements.They are represented by “Is a” relationships (with reverse of “Subsumes”) which semantically embed LOINC Laboratory tests, as a descendant, “under” SNOMED Measurements in the OMOP Hierarchy of Measurements (see tables 1 and 2).
 </p>
+Table 1. The extract from the hierarchical crosswalk for more granular LOINC Laboratory tests, which are connected to a generic SNOMED Measurement through the “Is a” relationship. 
 <table>
   <tr>
    <td><strong>loinc_code</strong>
@@ -974,9 +976,7 @@ The SQL script for the crosswalk creation is available in the OHDSI GitHub Repos
   </tr>
 </table>
 
-Table 1. The extract from the hierarchical crosswalk for more granular LOINC Laboratory tests, which are connected to a generic SNOMED Measurement through the “Is a” relationship. 
-
-
+Table 2. The extract from the hierarchical crosswalk for the generic SNOMED Measurement, which is connected to more granular LOINC Laboratory tests through a “Subsumes” relationship.
 </p>
 <table>
   <tr>
@@ -1173,12 +1173,8 @@ Table 1. The extract from the hierarchical crosswalk for more granular LOINC Lab
   </tr>
 </table>
 
-Table 2. The extract from the hierarchical crosswalk for the generic SNOMED Measurement, which is connected to more granular LOINC Laboratory tests through a “Subsumes” relationship.
-
 </p>
-<p>
-<strong>Future plans</strong>
-</p>
+<h3>Future plans</h3>
 <p>
 As far SNOMED and LOINC put on hold the collaborative work, the hierarchy can be extended through the creation of hierarchical mappings for those LOINC Parts and SNOMED Attributes which do not exist yet, which can be incorporated into existing SQL-script. However, this approach looks time-consuming. Thus, we plan to review the status of Classification concepts of LOINC Hierarchy, which, becoming standard and being integrated into the LOINC-SNOMED Hierarchy as descendants of generic SNOMED concepts, can bring along all related Standard Measurements.
 </p>
