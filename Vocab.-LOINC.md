@@ -779,17 +779,402 @@ Figure 1. The methodology of an automated hierarchical crosswalk between LOINC L
 <p>
 The SQL script for the crosswalk creation is available in the OHDSI GitHub Repository as the part of the LOINC load stage (<a href="https://github.com/OHDSI/Vocabulary-v5.0/blob/55bc0bc13e7df2e7335a4e127d59c2563b1fc0d1/LOINC/load_stage.sql#L938">steps 17-22</a>). As a result, there are 16,5K hierarchical links between LOINC Laboratory Tests and SNOMED Measurements.They are represented by “Is a” relationships (with reverse of “Subsumes”) which semantically embed LOINC Laboratory tests, as a descendant, “under” SNOMED Measurements in the OMOP Hierarchy of Measurements (see tables 1 and 2).
 </p>
-<p>
-<img src="images/2.png" width="" alt="alt_text" title="image_tooltip">
-</p>
-<p>
+<table>
+  <tr>
+   <td><strong>loinc_code</strong>
+   </td>
+   <td><strong>loinc_name</strong>
+   </td>
+   <td><strong>relationship_id</strong>
+   </td>
+   <td><strong>snomed_code</strong>
+   </td>
+   <td><strong>snomed _name</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>69941-3
+   </td>
+   <td>Glucose [Moles/volume] in Serum or Plasma --20 minutes post dose lactose PO
+   </td>
+   <td>Is a
+   </td>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+  </tr>
+  <tr>
+   <td>69942-1
+   </td>
+   <td>Glucose [Moles/volume] in Serum or Plasma --40 minutes post dose lactose PO
+   </td>
+   <td>Is a
+   </td>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+  </tr>
+  <tr>
+   <td>69943-9
+   </td>
+   <td>Glucose [Moles/volume] in Serum or Plasma --20 minutes post 50 g lactose PO
+   </td>
+   <td>Is a
+   </td>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+  </tr>
+  <tr>
+   <td>69944-7
+   </td>
+   <td>Glucose [Moles/volume] in Serum or Plasma --40 minutes post 50 g lactose PO
+   </td>
+   <td>Is a
+   </td>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+  </tr>
+  <tr>
+   <td>70208-4
+   </td>
+   <td>Glucose [Moles/volume] in Serum or Plasma --pre 100 g glucose PO
+   </td>
+   <td>Is a
+   </td>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+  </tr>
+  <tr>
+   <td>72895-6
+   </td>
+   <td>Glucose [Moles/volume] in Serum or Plasma --2.5 hours post dose lactose PO
+   </td>
+   <td>Is a
+   </td>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+  </tr>
+  <tr>
+   <td>72896-4
+   </td>
+   <td>Glucose [Moles/volume] in Serum or Plasma --15 minutes post dose lactose PO
+   </td>
+   <td>Is a
+   </td>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+  </tr>
+  <tr>
+   <td>74084-5
+   </td>
+   <td>Glucose [Moles/volume] in Serum or Plasma --15 minutes post 50 g lactose PO
+   </td>
+   <td>Is a
+   </td>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+  </tr>
+  <tr>
+   <td>74774-1
+   </td>
+   <td>Glucose [Mass/volume] in Serum, Plasma or Blood
+   </td>
+   <td>Is a
+   </td>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+  </tr>
+  <tr>
+   <td>75405-1
+   </td>
+   <td>Glucose [Moles/volume] in Serum or Plasma --1.5 hours post dose triple bolus
+   </td>
+   <td>Is a
+   </td>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+  </tr>
+  <tr>
+   <td>75637-9
+   </td>
+   <td>Glucose [Moles/volume] in Serum or Plasma --45 minutes post 50 g lactose PO
+   </td>
+   <td>Is a
+   </td>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+  </tr>
+  <tr>
+   <td>77677-3
+   </td>
+   <td>Glucose [Moles/volume] in Serum, Plasma or Blood --2 hours post meal
+   </td>
+   <td>Is a
+   </td>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+  </tr>
+  <tr>
+   <td>77681-5
+   </td>
+   <td>Glucose [Moles/volume] in Serum or Plasma --11 hour post XXX challenge
+   </td>
+   <td>Is a
+   </td>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+  </tr>
+  <tr>
+   <td>77135-2
+   </td>
+   <td>Glucose [Moles/volume] in Serum, Plasma or Blood
+   </td>
+   <td>Is a
+   </td>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+  </tr>
+  <tr>
+   <td>93791-2
+   </td>
+   <td>Glucose [Mass/volume] mean in Serum or Plasma
+   </td>
+   <td>Is a
+   </td>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+  </tr>
+</table>
+
 Table 1. The extract from the hierarchical crosswalk for more granular LOINC Laboratory tests, which are connected to a generic SNOMED Measurement through the “Is a” relationship. 
+
+
 </p>
-<p>
-<img src="images/3.png" width="" alt="alt_text" title="image_tooltip">
-</p>
-<p>
+<table>
+  <tr>
+   <td><strong>snomed_code</strong>
+   </td>
+   <td><strong>snomed _name</strong>
+   </td>
+   <td><strong>relationship_id</strong>
+   </td>
+   <td><strong>loinc_code</strong>
+   </td>
+   <td><strong>loinc_name</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+   <td>Subsumes
+   </td>
+   <td>93791-2
+   </td>
+   <td>Glucose [Mass/volume] mean in Serum or Plasma
+   </td>
+  </tr>
+  <tr>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+   <td>Subsumes
+   </td>
+   <td>96799-2
+   </td>
+   <td>Glucose [Mass/volume] in Serum or Plasma --30 minutes post dose arginine
+   </td>
+  </tr>
+  <tr>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+   <td>Subsumes
+   </td>
+   <td>96800-8
+   </td>
+   <td>Glucose [Mass/volume] in Serum or Plasma --1 hour post dose arginine
+   </td>
+  </tr>
+  <tr>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+   <td>Subsumes
+   </td>
+   <td>96802-4
+   </td>
+   <td>Glucose [Mass/volume] in Serum or Plasma --1.5 hours post dose arginine
+   </td>
+  </tr>
+  <tr>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+   <td>Subsumes
+   </td>
+   <td>6762-9
+   </td>
+   <td>Glucose [Mass/volume] in Serum or Plasma --1.5 hours post 50 g lactose PO
+   </td>
+  </tr>
+  <tr>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+   <td>Subsumes
+   </td>
+   <td>2339-0
+   </td>
+   <td>Glucose [Mass/volume] in Blood
+   </td>
+  </tr>
+  <tr>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+   <td>Subsumes
+   </td>
+   <td>13865-1
+   </td>
+   <td>Glucose [Mass/volume] in Serum or Plasma --2.5 hours post 50 g lactose PO
+   </td>
+  </tr>
+  <tr>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+   <td>Subsumes
+   </td>
+   <td>6756-1
+   </td>
+   <td>Glucose [Mass/volume] in Serum or Plasma --4.5 hours post 75 g glucose PO
+   </td>
+  </tr>
+  <tr>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+   <td>Subsumes
+   </td>
+   <td>12610-2
+   </td>
+   <td>Glucose [Mass/volume] in Serum or Plasma --2 hours post XXX challenge
+   </td>
+  </tr>
+  <tr>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+   <td>Subsumes
+   </td>
+   <td>27432-4
+   </td>
+   <td>Glucose [Mass/volume] in Serum or Plasma --8th specimen post XXX challenge
+   </td>
+  </tr>
+  <tr>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+   <td>Subsumes
+   </td>
+   <td>1539-6
+   </td>
+   <td>Glucose [Mass/volume] in Serum or Plasma --4 hours post 75 g glucose PO
+   </td>
+  </tr>
+  <tr>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+   <td>Subsumes
+   </td>
+   <td>25669-3
+   </td>
+   <td>Glucose [Moles/volume] in Serum or Plasma --3.5 hours post dose glucose
+   </td>
+  </tr>
+  <tr>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+   <td>Subsumes
+   </td>
+   <td>32359-2
+   </td>
+   <td>Glucose [Moles/volume] in Serum or Plasma --10 minutes post dose glucose
+   </td>
+  </tr>
+  <tr>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+   <td>Subsumes
+   </td>
+   <td>14743-9
+   </td>
+   <td>Glucose [Moles/volume] in Capillary blood by Glucometer
+   </td>
+  </tr>
+  <tr>
+   <td>33747003
+   </td>
+   <td>Glucose measurement, blood
+   </td>
+   <td>Subsumes
+   </td>
+   <td>1548-7
+   </td>
+   <td>Glucose [Mass/volume] in Serum or Plasma --pre 0.5 g/kg glucose IV
+   </td>
+  </tr>
+</table>
+
 Table 2. The extract from the hierarchical crosswalk for the generic SNOMED Measurement, which is connected to more granular LOINC Laboratory tests through a “Subsumes” relationship.
+
 </p>
 <p>
 <strong>Future plans</strong>
