@@ -547,12 +547,7 @@ Current external MedDRA relationships:
 
 
 
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="https://docs.google.com/document/d/1qGZEXNRHP6u7QnRN2JanYs8ALQUht2c-PDXGUcsq9sw/edit?usp=sharing">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
-
-![alt_text](images/image1.png "image_tooltip")
-
-<img src="https://drive.google.com/file/d/1N1MLSIRetPG3z0oxqg50NemWb4f97VvJ/view?usp=sharing" alt="alt text" title="MedDRA structure and relationship to SNOMED " />
 
 ## **Instructions for ETL**
 
