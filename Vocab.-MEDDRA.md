@@ -529,7 +529,7 @@ Current external MedDRA relationships:
   <tr>
    <td>MedDRA-SNOMED eq
    </td>
-   <td>18005
+   <td>585
    </td>
   </tr>
   <tr>
