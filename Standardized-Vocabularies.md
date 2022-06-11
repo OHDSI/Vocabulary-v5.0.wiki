@@ -82,7 +82,7 @@ The table below reflects the vocabularies available inside ATHENA and provides s
 | [*NFC](Vocab.-NFC) | New Form Code (EphMRA) | on demand |
 | [*NUCC](Vocab.-NUCC) | National Uniform Claim Committee Health Care Provider Taxonomy Code Set (NUCC) | on demand |
 | [*OMOP Extension](Vocab.-OMOPExt) | OMOP Extension (OHDSI) | on demand |
-| [OMOP Invest Drug](Vocab.-OMOPInv) | OMOP Investigational Drugs (OHDSI) | on demand |
+| [OMOP Invest Drug](Vocab.-OMOPInvDr) | OMOP Investigational Drugs (OHDSI) | on demand |
 | [*OncoKB](Vocab.-OncoKB) | Oncology Knowledge Base (MSK) | on demand | |
 | [*OncoTree](Vocab.-ONCOTREE) | OncoTree (MSK) | on demand | |
 | [*OPCS4](Vocab.-OPCS4) | OPCS Classification of Interventions and Procedures version 4 (NHS) | on demand |
