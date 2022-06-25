@@ -4,7 +4,7 @@
 
 ## **Overview**
 
-This vocabulary is based on the drug concepts taken from the INXIGHT, concepts belonging to antineoplastics is taken from NCIt.
+This vocabulary is based on drug concepts taken from the [NCATS Inxight](https://drugs.ncats.io/) drugs collection as well as concepts belonging to antineoplastics taken from from the NCI Thesaurus (NCIt).
 
 
 ### **Sources**
@@ -16,7 +16,7 @@ Supplemental information on [Antineoplastic agents](https://evs.nci.nih.gov/ftp1
 
 ### **Transformation**
 
-The procedures for transforming Concepts from the source to the OMOP Standard Vocabularies can be found[ on the OHDSI GitHub](https://github.com/OHDSI/Vocabulary-v5.0/tree/master/OMOP%20Invest%20Drug).
+The procedures for transforming Concepts from the source to the OMOP Standard Vocabularies can be found on the [OHDSI GitHub](https://github.com/OHDSI/Vocabulary-v5.0/tree/master/OMOP%20Invest%20Drug).
 
 OMOP Invest Drug concepts are based on Inxight concepts. In the future other sources such as Drug Bank and NCIt can be added.
 
@@ -28,14 +28,14 @@ When display_name = 'true' then the INXIGHT name is a concept_name, otherwise it
 
 ### **Concept Code**
 
-FDA UNII codes are used as concept codes
+FDA UNII codes are used as concept codes (the GSRS approvalID).
 
 
 ### **Standard Concepts**
 
 
 
-* OMOP Invest Drug concepts are always non-standard and mapped to existing RxNorm or RxNorm Extension, or to a newly created RxNorm Extension concepts based on these Investigational drugs
+* OMOP Invest Drug concepts are always non-standard and mapped to existing RxNorm or RxNorm Extension or to a newly created RxNorm Extension concept based on the respective Investigational drug
 
 
 ### **Domains**
@@ -72,4 +72,4 @@ If newly created RxNorm Extension concepts belong to antineoplastics, they acqui
 
 If you have patient data containing Investigational drugs, please use CONCEPT_SYNONYM OR CONCEPT table to match source descriptions with synonym_names OR concept_names to encode your source drugs as OMOP Invest Drug concepts. 
 
-Note, investigational codes are also stored as synonym_names or concept_names; concept_names and synonym_names are written in uppercase. OMOP Invest Drug concepts are mapped to standard concepts then through ‘Maps to’ relationship.
+Note, investigational codes (e.g. early working manufacturer codes) are also stored as synonym_names or concept_names; concept_names and synonym_names are written in uppercase. OMOP Invest Drug concepts are mapped to standard concepts then through ‘Maps to’ relationship.
