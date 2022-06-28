@@ -8,17 +8,15 @@
 
 The Metastasis Concept Class as part of Cancer Modifier Vocabulary is developed to capture facts of distant metastatic spread. 
 
-The Class is designed to be utilized as an obvious trigger of ** Metastatic Disease Episode **and in some cases as a trigger of **Progression Episode, **from Disease Extent and Disease Dynamic Episode domain classes respectively. 
+The Class is designed to be utilized as an obvious trigger of **Metastatic Disease Episode**a and in some cases as a trigger of **Progression Episode** from Disease Extent and Disease Dynamic Episode domain classes respectively. 
 
 
-
-* The first time a Metastasis occurs the **Metastatic Disease Episode** could be initiated
-* Every new distinct concept_id from the class could trigger the **Progression Episode**as the majority of widely used clinical protocols interpret new cancerous lesions as Progression. 
-    * **_The exception_** for Progression Episode triggering  may be considered for Parent - Children Metastasis concepts according**_ to the Investigator’s  request.
-    * Additionally, **combination of Metastasis concept_id and value_concept_id** may **trigger the episodes change**
+* The first time a Metastasis occurs the **Metastatic Disease Episode** have to be initiated.
+* Once metastatic - always metastatic.
+* Every new distinct concept_id from the class could trigger the **Progression Episode** as the majority of widely used clinical protocols interpret new cancerous lesions as Progression. 
 * The concepts are designed as **comprehensive and self-sufficient facts**, thus **there is NO need to use value_as_concept_id**. 
 
-    * If **tracking of the Metastasis dynamics**  is desired then the facts should be stored as postcoordinated pairs (event and value). In this case, we suggest storing the distinct value_as_concept_id for the same Metastasis concept (measurement_concept_id) to reflect the time course of the metastasis in its origin site. For value examples see the table below:
+    *  If **tracking of the Metastasis dynamics**  is desired then the facts may be stored as postcoordinated pairs (event and value). In this case, we suggest storing the distinct value_as_concept_id for the same Metastasis concept (measurement_concept_id) to reflect the time course of the metastasis in its origin site. For value examples see the table below:
 
 <table>
   <tr>
