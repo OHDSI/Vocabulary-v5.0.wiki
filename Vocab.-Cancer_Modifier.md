@@ -221,9 +221,165 @@ The majority of Cancer Modifier concepts are in the “Measurement” domain.
 
 ### **Concept Classes**
 
-**TODO **
 
-Table with with explanation of concept classes 
+<table>
+  <tr>
+   <td rowspan="2" >Status
+   </td>
+   <td rowspan="2" >Concept Class
+   </td>
+   <td colspan="3" >Modeling parameters
+   </td>
+   <td colspan="3" >Concept niche
+   </td>
+  </tr>
+  <tr>
+   <td>Hierarchical
+   </td>
+   <td>Atrributive
+   </td>
+   <td>Precoordianted (self sufficient by default)
+   </td>
+   <td>Episode triggering
+   </td>
+   <td>Phemotyping of complex biological structures
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="3" >proceeded
+   </td>
+   <td>Dimension
+   </td>
+   <td>✓
+   </td>
+   <td>✓
+   </td>
+   <td>X
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Metastasis
+   </td>
+   <td>✓
+   </td>
+   <td>
+   </td>
+   <td>✓
+   </td>
+   <td>✓
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Staging/Grading 
+   </td>
+   <td>✓
+   </td>
+   <td>
+   </td>
+   <td>✓
+   </td>
+   <td>✓
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="5" >Non-proceeded (sorted by priority decline)
+   </td>
+   <td>Nodes
+   </td>
+   <td>✓
+   </td>
+   <td>
+   </td>
+   <td>✓
+   </td>
+   <td>✓
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Histopattern
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>✓
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Margin
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Extension/Invasion  
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Topography
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+   <td>
+   </td>
+  </tr>
+</table>
 
 
 ## **Concept Relationships**
