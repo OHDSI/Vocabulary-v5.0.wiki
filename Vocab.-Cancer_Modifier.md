@@ -230,7 +230,7 @@ The majority of Cancer Modifier concepts are in the “Measurement” domain.
    </td>
    <td colspan="3" >Modeling parameters
    </td>
-   <td colspan="3" >Concept niche
+   <td colspan="2" >Concept niche
    </td>
   </tr>
   <tr>
@@ -244,8 +244,6 @@ The majority of Cancer Modifier concepts are in the “Measurement” domain.
    </td>
    <td>Phemotyping of complex biological structures
    </td>
-   <td>
-   </td>
   </tr>
   <tr>
    <td rowspan="3" >proceeded
@@ -257,8 +255,6 @@ The majority of Cancer Modifier concepts are in the “Measurement” domain.
    <td>✓
    </td>
    <td>X
-   </td>
-   <td>
    </td>
    <td>
    </td>
@@ -278,8 +274,6 @@ The majority of Cancer Modifier concepts are in the “Measurement” domain.
    </td>
    <td>
    </td>
-   <td>
-   </td>
   </tr>
   <tr>
    <td>Staging/Grading 
@@ -291,8 +285,6 @@ The majority of Cancer Modifier concepts are in the “Measurement” domain.
    <td>✓
    </td>
    <td>✓
-   </td>
-   <td>
    </td>
    <td>
    </td>
@@ -312,8 +304,6 @@ The majority of Cancer Modifier concepts are in the “Measurement” domain.
    </td>
    <td>
    </td>
-   <td>
-   </td>
   </tr>
   <tr>
    <td>Histopattern
@@ -328,13 +318,9 @@ The majority of Cancer Modifier concepts are in the “Measurement” domain.
    </td>
    <td>✓
    </td>
-   <td>
-   </td>
   </tr>
   <tr>
    <td>Margin
-   </td>
-   <td>
    </td>
    <td>
    </td>
@@ -360,13 +346,9 @@ The majority of Cancer Modifier concepts are in the “Measurement” domain.
    </td>
    <td>
    </td>
-   <td>
-   </td>
   </tr>
   <tr>
    <td>Topography
-   </td>
-   <td>
    </td>
    <td>
    </td>
