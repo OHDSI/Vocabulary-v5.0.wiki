@@ -236,7 +236,7 @@ The majority of Cancer Modifier concepts are in the “Measurement” domain.
   <tr>
    <td>Hierarchical
    </td>
-   <td>Atrributive
+   <td>Attributive
    </td>
    <td>Precoordianted (self sufficient by default)
    </td>
