@@ -164,8 +164,7 @@ In general, they atomic attributes of ocnept codes are concatenated by ‘-’ s
 
 ### **Standard Concepts**
 
-
-    Mostly all of the concepts within the concept class  are standard and valid entities.
+Mostly all of the concepts within the concept class  are standard and valid entities.
 
 
 ### **Domains**
