@@ -87,11 +87,11 @@ Being an de novo created OMOP Vocabulary the bigger part  of concepts has OMOP-g
    </td>
    <td><strong>Attribute2</strong>
    </td>
-   <td><strong>Attribute2</strong>
-   </td>
    <td><strong>Attribute3</strong>
    </td>
    <td><strong>Attribute4</strong>
+   </td>
+   <td><strong>Attribute5</strong>
    </td>
   </tr>
   <tr>
