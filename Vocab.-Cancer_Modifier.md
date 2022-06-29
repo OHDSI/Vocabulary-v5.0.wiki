@@ -15,8 +15,8 @@ The source data is provided by
 
 
 
-1. NAACCR &lt;https://www.naaccr.org/data-standards-data-dictionary/> in XML format.
-2. NCIt &lt;[http://evs.nci.nih.gov/ftp1/NCI_Thesaurus](http://evs.nci.nih.gov/ftp1/NCI_Thesaurus)> in FLAT format.
+1. [NAACCR](https://www.naaccr.org/data-standards-data-dictionary) in XML format.
+2. [NCIt](http://evs.nci.nih.gov/ftp1/NCI_Thesaurus) in FLAT format.
 
 
 ### **Transformation**
