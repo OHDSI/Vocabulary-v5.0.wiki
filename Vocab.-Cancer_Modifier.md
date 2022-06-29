@@ -36,11 +36,11 @@ The majority of concept names inherits the name of the exact attribute from conc
    </td>
    <td><strong>Attribute2</strong>
    </td>
-   <td><strong>Attribute2</strong>
-   </td>
    <td><strong>Attribute3</strong>
    </td>
    <td><strong>Attribute4</strong>
+   </td>
+   <td><strong>Attribute5</strong>
    </td>
   </tr>
   <tr>
