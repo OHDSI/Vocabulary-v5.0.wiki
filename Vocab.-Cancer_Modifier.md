@@ -242,7 +242,7 @@ The majority of Cancer Modifier concepts are in the “Measurement” domain.
    </td>
    <td>Episode triggering
    </td>
-   <td>Phemotyping of complex biological structures
+   <td>Phenotyping of complex biological structures
    </td>
   </tr>
   <tr>
