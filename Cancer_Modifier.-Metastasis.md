@@ -121,6 +121,6 @@ _See the example of a branch_
 
 Metastasis to ethmoid bone  **Is a ->**	Metastasis to bone of skull  **Is a ->**	Metastasis to bone  **Is a ->**    Metastasis 
 
-### Finding site signature
+####  Finding site signature
 
 The concepts are also linked to special anatomical sites according to the metastasis location. These links are built to be used to non trivial querying depending on special research scenarios as they provide access to the major Standard OMOP terminology - SNOMED. 
