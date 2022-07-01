@@ -1,33 +1,86 @@
-# Cancer Modifier
+# **Cancer Modifier Metastasis vocabulary**
 
 
-## Metastasis 
+## **Overview**
+
+Being a part of the Cancer Modifier Vocabulary, the Metastasis Concept Class is developed to capture facts of distant metastatic spread.
 
 
-### Rationale
-
-The Metastasis Concept Class as part of Cancer Modifier Vocabulary is developed to capture facts of distant metastatic spread. 
-
-The Class is designed to be utilized as an obvious trigger of **Metastatic Disease Episode**a and in some cases as a trigger of **Progression Episode** from Disease Extent and Disease Dynamic Episode domain classes respectively. 
+## **Concept Relationships**
 
 
-* The first time a Metastasis occurs the **Metastatic Disease Episode** have to be initiated.
-* Once metastatic - always metastatic.
-* Every new distinct concept_id from the class could trigger the **Progression Episode** as the majority of widely used clinical protocols interpret new cancerous lesions as Progression. 
-* The concepts are designed as **comprehensive and self-sufficient facts**, thus **there is NO need to use value_as_concept_id**. 
+### **Hierarchy**
 
-    *  If **tracking of the Metastasis dynamics**  is desired then the facts may be stored as postcoordinated pairs (event and value). In this case, we suggest storing the distinct value_as_concept_id for the same Metastasis concept (measurement_concept_id) to reflect the time course of the metastasis in its origin site. For value examples see the table below:
+The concepts in the Class are organized in internal hierarchical relationships to ease phenotyping and querying.
+
+
+<table>
+  <tr>
+   <td>Root Concept
+   </td>
+   <td><a href="https://athena.ohdsi.org/search-terms/terms/36769180">Metastasis </a>
+   </td>
+  </tr>
+  <tr>
+   <td colspan="2" >↓Subsumes
+   </td>
+  </tr>
+  <tr>
+   <td>Concept-1
+   </td>
+   <td><a href="https://athena.ohdsi.org/search-terms/terms/36769301">Metastasis to bone</a>
+   </td>
+  </tr>
+  <tr>
+   <td colspan="2" >↓Subsumes
+   </td>
+  </tr>
+  <tr>
+   <td>Concept-2
+   </td>
+   <td><a href="https://athena.ohdsi.org/search-terms/terms/35226077">Metastasis to bone of skull</a>
+   </td>
+  </tr>
+  <tr>
+   <td colspan="2" >↓Subsumes
+   </td>
+  </tr>
+  <tr>
+   <td>Concept-3
+   </td>
+   <td><a href="https://athena.ohdsi.org/search-terms/terms/35226137">Metastasis to ethmoid bone</a>
+   </td>
+  </tr>
+</table>
+
+
+
+### **Finding site signature**
+
+The concepts are also linked to special anatomical sites according to the metastasis location. These links are built to be used to provide access to the major Standard OMOP terminology - SNOMED.
+
+
+## **Instructions for ETL**
+
+The concept class is designed to be used as a trigger for [Metastatic Disease](https://athena.ohdsi.org/search-terms/terms/32944) Episode and in some cases as a trigger of [Progression Episode](https://athena.ohdsi.org/search-terms/terms/32949) from Disease Extent and Disease Dynamic [Episode ](https://github.com/OHDSI/OncologyWG/wiki/EPISODE)classes respectively.
+
+
+
+* The first time a Metastasis occurs -  the Metastatic Disease Episode has to be initiated. Once metastatic - always metastatic.
+* Every new distinct concept_id from the class could trigger the Progression Episode as the majority of widely used clinical protocols interpret new cancerous lesions as Progression.
+* The concepts are designed as comprehensive and self-sufficient facts, thus there is NO need to use value_as_concept_id.
+    * If tracking of Metastatic disease dynamics is desired, then the facts may be stored as postcoordinated pairs (event and value). In this case, we suggest storing the distinct value_as_concept_id for the same Metastasis concept (measurement_concept_id) to reflect the time course of the metastasis development. For value examples see the table below.
 
 <table>
   <tr>
    <td>
-<strong>value_concept_id</strong>
+value_concept_id
    </td>
-   <td><strong>value_concept_name</strong>
+   <td>value_concept_name
    </td>
-   <td><strong>value_concept_class_id</strong>
+   <td>value_concept_class_id
    </td>
-   <td><strong>value_vocabulary_id</strong>
+   <td>value_vocabulary_id
    </td>
   </tr>
   <tr>
@@ -71,56 +124,12 @@ The Class is designed to be utilized as an obvious trigger of **Metastatic Disea
    </td>
   </tr>
   <tr>
-   <td colspan="4" ><p style="text-align: right">
-… etc</p>
-
+   <td colspan="4" >… etc
    </td>
   </tr>
 </table>
 
 
 
-### Source structure
 
-The Class encompasses about half a thousand concepts primarily designed to capture the fact of distant metastatic spread. The majority of concepts are standard. The concept class was developed de novo as a part of the Oncology OMOP CDM initiative.
-
-
-<table>
-  <tr>
-   <td>Concept Standertness 
-   </td>
-   <td>Number of concepts
-   </td>
-  </tr>
-  <tr>
-   <td>Standard
-   </td>
-   <td>529
-   </td>
-  </tr>
-  <tr>
-   <td>Non-Standard*
-   </td>
-   <td>50
-   </td>
-  </tr>
-</table>
-
-
-*The existence of Non-Standard concepts is attributed to nature of development process of ontology
-
-
-### Relationships
-
-
-#### Hierarchy
-
-The concepts in the Class are structurized in internal hierarchical relationships to ease the phenotyping and querying.
-
-_See the example of a branch_
-
-Metastasis to ethmoid bone  **Is a ->**	Metastasis to bone of skull  **Is a ->**	Metastasis to bone  **Is a ->**    Metastasis 
-
-####  Finding site signature
-
-The concepts are also linked to special anatomical sites according to the metastasis location. These links are built to be used to non trivial querying depending on special research scenarios as they provide access to the major Standard OMOP terminology - SNOMED. 
+* To denote the Lymph Node involvement, please use the Nodes concept class concept irrespective of pattern of lymphonodular spread(regional=local and metastatic=distant). The potential target for (distant) ‘Metastasis to lymph nodes’ is[ Distant Lymph Nodes](https://athena.ohdsi.org/search-terms/terms/36769243) concept. Potential structure of Nodes concept class and it’s interaction with Metastasis class is discussed in [Issue](https://github.com/OHDSI/Vocabulary-v5.0/issues/645). 
