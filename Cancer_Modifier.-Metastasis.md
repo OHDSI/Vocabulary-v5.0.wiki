@@ -3,7 +3,7 @@
 
 ## **Overview**
 
-Being a part of the Cancer Modifier Vocabulary, the Metastasis Concept Class is developed to capture facts of distant metastatic spread.
+Being a part of the Cancer Modifier Vocabulary, the Metastasis Concept Class is developed to capture facts of **distant$ **metastatic spread.
 
 
 ## **Concept Relationships**
@@ -132,4 +132,4 @@ value_concept_id
 
 
 
-* To denote the Lymph Node involvement, please use the Nodes concept class concept irrespective of pattern of lymphonodular spread(regional=local and metastatic=distant). The potential target for (distant) ‘Metastasis to lymph nodes’ is[ Distant Lymph Nodes](https://athena.ohdsi.org/search-terms/terms/36769243) concept. Potential structure of Nodes concept class and it’s interaction with Metastasis class is discussed in [Issue](https://github.com/OHDSI/Vocabulary-v5.0/issues/645). 
+* $To denote the Lymph Node involvement, please use the Nodes concept class concept irrespective of pattern of lymphonodular spread(regional=local and metastatic=distant). The potential target for (distant) ‘Metastasis to lymph nodes’ is[ Distant Lymph Nodes](https://athena.ohdsi.org/search-terms/terms/36769243) concept. Potential structure of Nodes concept class and it’s interaction with Metastasis class is discussed in [Issue](https://github.com/OHDSI/Vocabulary-v5.0/issues/645). 
