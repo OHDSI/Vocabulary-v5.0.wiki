@@ -3,7 +3,7 @@
 
 ## **Overview**
 
-Being a part of the Cancer Modifier Vocabulary, the Metastasis Concept Class is developed to capture facts of **distant **metastatic spread.
+Being a part of the Cancer Modifier Vocabulary, the Metastasis Concept Class is developed to capture facts of **distant** metastatic spread.
 
 
 ## **Concept Relationships**
