@@ -536,7 +536,8 @@ Current external MedDRA relationships:
   </tr>
 </table>
 <p>
-<img src="images/image1.png" width="" alt="alt_text" title="image_tooltip">
+<img width="890" alt="MedDRA classification" src="https://user-images.githubusercontent.com/87034017/177256592-4e43e1be-f517-47bc-aef0-2e850e36ca28.png">
+
 </p>
 <h3><strong>Instructions for ETL</strong></h3>
 <p>
