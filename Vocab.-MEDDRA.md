@@ -79,25 +79,25 @@ The majority of MedDRA concepts are in the “Condition” domain (counts: 07/20
   <tr>
    <td>Condition
    </td>
-   <td>55626
+   <td>86011
    </td>
   </tr>
   <tr>
    <td>Measurement
    </td>
-   <td>11676
+   <td>11685
    </td>
   </tr>
   <tr>
    <td>Procedure
    </td>
-   <td>8299
+   <td>8307
    </td>
   </tr>
   <tr>
    <td>Observation
    </td>
-   <td>2287
+   <td>2298
    </td>
   </tr>
 </table>
@@ -124,7 +124,7 @@ The MedDRA concepts are composed from the following Concept Classes.
   <tr>
    <td>HLGT
    </td>
-   <td>337
+   <td>352
    </td>
    <td>High-Level Group Terms
    </td>
@@ -132,7 +132,7 @@ The MedDRA concepts are composed from the following Concept Classes.
   <tr>
    <td>HLT
    </td>
-   <td>1737
+   <td>1810
    </td>
    <td>High-Level Terms
    </td>
@@ -140,7 +140,7 @@ The MedDRA concepts are composed from the following Concept Classes.
   <tr>
    <td>PT
    </td>
-   <td>25412
+   <td>25433
    </td>
    <td>Preferred Terms
    </td>
@@ -148,7 +148,7 @@ The MedDRA concepts are composed from the following Concept Classes.
   <tr>
    <td>LLT
    </td>
-   <td>50375
+   <td>80679
    </td>
    <td>Lowest Level Terms
    </td>
