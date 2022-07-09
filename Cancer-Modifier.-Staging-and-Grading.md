@@ -19,14 +19,14 @@ The examples are listed below
    <td><strong>Concept Name </strong>
    </td>
    <td><strong>Attribute1 
-(staging system</strong>
+(staging system)</strong>
    </td>
    <td><strong>Attribute2 (system version)</strong>
    </td>
    <td><strong>Attribute3 (prefix)</strong>
    </td>
    <td><strong>Attribute4 
-(suffix∓postfix)</strong>
+(suffix)</strong>
    </td>
    <td><strong>Attribute5 (staging parameter)</strong>
    </td>
@@ -89,16 +89,16 @@ In general, the atomic attributes of conсept codes are concatenated by ‘-’.
    <td><strong>Concept Code</strong>
    </td>
    <td><strong>Attribute1 
-(staging system</strong>
+(staging system)</strong>
    </td>
    <td><strong>Attribute2 (system version)</strong>
    </td>
-   <td><strong>Attribute2 (prefix)</strong>
-   </td>
-   <td><strong>Attribute3 
-(aka suffix∓postfix)</strong>
+   <td><strong>Attribute3 (prefix)</strong>
    </td>
    <td><strong>Attribute4 
+(suffix)</strong>
+   </td>
+   <td><strong>Attribute5 
 (staging parameter)</strong>
    </td>
   </tr>
@@ -165,16 +165,16 @@ Cancer Modifier Staging/Grading Concepts are aligned in hierarchical structure a
    <td><strong>Concept Name </strong>
    </td>
    <td><strong>Attribute1 
-(staging system</strong>
+(staging system)</strong>
    </td>
    <td><strong>Attribute2 (system version)</strong>
    </td>
-   <td><strong>Attribute2 (prefix)</strong>
-   </td>
-   <td><strong>Attribute3 
-( suffix)</strong>
+   <td><strong>Attribute3 (prefix)</strong>
    </td>
    <td><strong>Attribute4 
+( suffix)</strong>
+   </td>
+   <td><strong>Attribute5 
 (staging parameter)</strong>
    </td>
   </tr>
