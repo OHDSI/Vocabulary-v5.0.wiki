@@ -5,9 +5,9 @@
 
 ## **Overview**
 
-The vocabulary is designed to represent major cancer related attributes such as staging and grading parameters, spread of disease characteristics (lymph nodes and metastasis), additional histological and molecular characteristics of the tumor.
+The vocabulary is designed to represent major cancer-related attributes such as staging and grading parameters, spread of disease characteristics (lymph nodes and metastasis), and additional histological and molecular characteristics of the tumor.
 
-The attributes were derived from variety of cancer specific ontologies (NAACCR, NCIt etc).
+The attributes were derived from a variety of cancer-specific ontologies (NAACCR, NCIt etc).
 
 
 ### **Sources**
@@ -18,6 +18,8 @@ The source data is provided by
 
 1. [NAACCR](https://www.naaccr.org/data-standards-data-dictionary) in XML format.
 2. [NCIt](http://evs.nci.nih.gov/ftp1/NCI_Thesaurus) in FLAT format.
+2. [SNOMED](https://www.nlm.nih.gov/research/umls/licensedcontent/umlsknowledgesources.html).
+
 
 
 ### **Transformation**
