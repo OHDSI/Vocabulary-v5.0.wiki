@@ -1,6 +1,3 @@
-### [Cancer Modifier. Metastasis fact coverage](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Cancer_Modifier.-Metastasis)
-### [Cancer Modifier. Staging and Grading fact coverage](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Cancer-Modifier.-Staging-and-Grading)
-
 # **Cancer Modifier vocabulary**
 
 ## **Overview**
@@ -117,7 +114,7 @@ Being an de novo created OMOP Vocabulary the bigger part  of concepts has OMOP-g
 
 ### **Distribution of valid Standard/Non-standard Concepts**
 
-Mostly all of the concepts within the Cancer Modifier vocabulary are standard and valid entities.
+Most of the concepts within the Cancer Modifier vocabulary are standard and valid entities.
 
 
 <table>
@@ -213,9 +210,6 @@ Mostly all of the concepts within the Cancer Modifier vocabulary are standard an
 
 
 
-### 
-
-
 ### **Domains**
 
 The majority of Cancer Modifier concepts are in the “Measurement” domain. 
@@ -240,7 +234,7 @@ The majority of Cancer Modifier concepts are in the “Measurement” domain.
    </td>
    <td>Attributive
    </td>
-   <td>Precoordianted (self sufficient by default)
+   <td>Precoordinated (self sufficient by default)
    </td>
    <td>Episode triggering
    </td>
@@ -379,3 +373,9 @@ Some concept classes have internal hierarchy to represent relationships between 
 ## **Instructions for ETL**
 
 The Cancer Modifier are meant to be target concepts during most cancer-specific ETL conversions.
+
+
+## Additional documentation:
+
+### [Cancer Modifier. Metastasis fact coverage](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Cancer_Modifier.-Metastasis)
+### [Cancer Modifier. Staging and Grading fact coverage](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Cancer-Modifier.-Staging-and-Grading)
