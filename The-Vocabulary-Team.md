@@ -10,7 +10,7 @@ Vlad Korsik | [vladkorsik](https://github.com/vladkorsik) | Vlad is the master o
 Mikita Salavei | [MSalavei](https://github.com/MSalavei) | Mikita has special expertise in the MedDRA classifications and their connections to SNOMED.
 Irina Zherko | [irinazherko](https://github.com/irinazherko) | Irina has picked the conditions as her main field and is maintaining the ICD family of classifications.
 Maria Rogozhkina | [MariaRohozhkina ](https://github.com/MariaRohozhkina) | Maria chose the measurements and is an expert in LOINC now, but also helps maintaining the vaccines.
-Varvara Savitskaya | Varya  | Varya has taken over large parts of the genomic vocabularies processing.
+Varvara Savitskaya | [varvarenius](https://github.com/varvarenius)  | Varya has taken over large parts of the genomic vocabularies processing.
 Michael (Mik) Kallfelz | [mik-ohdsi](https://github.com/mik-ohdsi) | Mik is the manager of the Vocabulary team and leads the Vocabulary Working Group.
 Christian Reich | [cgreich](https://github.com/cgreich) | Christian is the god-father of all OHDSI Vocabularies (and yes, that Mob-reference is still lingering in the air).
 
