@@ -1,5 +1,5 @@
 <p>
-Obsolete (by the source) concepts are usually represented in OMOP vocabularies as deprecated (invalid_reason = ‘D’) and non-standard (standard_concept = NULL. But there are cases when obsolete concepts that cannot be consistently mapped to Standard equivalents still widely persist in the clinical data tables. Since users may need to query them in their studies , there’s a workaround approach applied in OMOP vocabulary system: the concepts turned into Standard and valid, but with the validity end date defined in the past.
+Obsolete (by the source) concepts are usually represented in OMOP vocabularies as deprecated (invalid_reason = ‘D’) and non-standard (standard_concept = NULL). But there are cases when obsolete concepts that cannot be consistently mapped to Standard equivalents still widely persist in the clinical data tables. Since users may need to query them in their studies , there’s a workaround approach applied in OMOP vocabulary system: the concepts turned into Standard and valid, but with the validity end date defined in the past.
 </p>
 <p>
 Concept properties are look like: 
