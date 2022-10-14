@@ -6,6 +6,9 @@ This is to be treated as a forecast and is subject to changes. The timeline can 
 
 Please provide requests for improvement of this page to the vocabulary team as a github issue.
 
+## Roadmap 2022 Q4:
+![Roadmap 2022 Q4](https://github.com/OHDSI/Vocabulary-v5.0/blob/master/roadmap_imgs/OHDSI-Vocabs-roadmap2022Q4.png)
+
 ## Roadmap 2022 Q3:
 ![Roadmap 2022 Q3](https://github.com/OHDSI/Vocabulary-v5.0/blob/master/roadmap_imgs/OHDSI-Vocabs-roadmap2022Q3.png)
 
