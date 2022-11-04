@@ -7,7 +7,7 @@ The solution is the standardization of the data and a standardization of the rep
 
 The OMOP Standardized Vocabularies were initially constructed together with the OMOP Common Data Model for the conduct of the OMOP Experiments. Therefore, their design is very simple and facilitates the minimum functionality necessary to conduct these experiments, while at the same time allowing for a large resource like this to be maintained and developed using the very restricted resources of an Open Source Project. After OMOP ended in November 2013, the OMOP Standardized Vocabularies are now supported by OHDSI and maintained as well as hosted by [Odysseus Inc.](http://odysseusinc.com/).
 
-##Principles
+## Principles
 
 The Standardized Vocabularies are constructed with a few principles in mind. Not every principle has been executed to perfection, but it represents a general motivation and direction of the ongoing improvement and development process:
 1. **Standardization**: Multiple Vocabularies used in observational data are consolidated into a common format. This relieves the researchers from having to understand and handle multiple different formats and life cycle conventions of the originating Vocabularies.
@@ -40,3 +40,21 @@ Device |   |   | mostly |   |   |  
 Unit | x | x | x | x |   |  
 
 The Life Cycle is implemented for all Concepts, and its rules are described in the [CONCEPT table](https://ohdsi.github.io/CommonDataModel/cdm54.html#CONCEPT) and in the discussion of the [individual vocabularies](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Standardized-Vocabularies) (if there are specific rules, but this is rare).
+
+## Definitions and Terms
+
+For purposes of the OMOP Common Data Model (CDM), the following terms are used:
+
+Term | Description
+-- | --
+Standardized Vocabularies | Contains  a system of Vocabularies, Classifications, Domains and Concepts all  consolidated into a common format and stored in a set of CDM tables.
+Vocabulary | A set of codes or  concepts, including if available relationships amongst them, including  if available a hierarchy, ontology or taxonomy of the concepts. Many  vocabularies are adopted from national or international organizations,  such as ICD-9-CM, SNOMED-CT, RxNorm, Read.
+Terminology | Similar to vocabulary and often used synonymously, but not used in this document.
+Coding scheme | Similar to vocabulary and often used synonymously, but not used in this document.
+Classification | A hierarchical  system of concepts and concept relationships that defines semantically  useful classes, like chemical structures for drugs.
+Domain | A clinical semantic category, like Drug, Condition, Procedure defined for all Concepts in the Standardized Vocabularies.
+Concept | Basic unit of information defined in each Vocabulary.
+Concept Class | An attribute of a  concept characterizing it's classification within a Vocabulary. The  difference to the Classification is that a Concept Class is a single  attribute without any hierarchical structure.
+
+![Vocab intro](https://github.com/OHDSI/Vocabulary-v5.0/blob/master/wiki_imgs/cdm_vocab_intro.png)
+
