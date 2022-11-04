@@ -11,7 +11,7 @@ The table below reflects the vocabularies available inside ATHENA and provides s
 | [APC](Vocab.-APC) | Ambulatory Payment Classification (CMS) | on demand | |
 | [ATC](Vocab.-ATC) | WHO Anatomic Therapeutic Chemical Classification | yearly | X |
 | [BDPM](Vocab.-BDPM) | Public Database of Medications (Social-Sante) | on demand | |
-| [*Cancer modifier](Vocab.-Cancer_Modifier) | Diagnostic Modifiers of Cancer (OMOP) | on demand | |
+| [*Cancer Modifier](Vocab.-Cancer_Modifier) | Diagnostic Modifiers of Cancer (OMOP) | on demand | |
 | [CAP](Vocab.-CAP) | CAP electronic Cancer Checklists (College of American Pathologists) | on demand | |
 | [CCAM](Vocab.-CCAM) | Classification Commune des Actes Médicaux (Assurance Maladie France) | on demand | |
 | [CDT](Vocab.-CDT) | Current Dental Terminology (ADA) | on demand | |
