@@ -4,12 +4,12 @@ The table below reflects the vocabularies available inside ATHENA and provides s
 
 (* means the page is not complete)
 
-| Name  | Description | Update Cycle | Default |
+| Name  | Description (Source)| Update Cycle | Default |
 | ------------- | ------------- | ------------- | ------------- |
 | [*ABMS](Vocab.-ABMS) | Provider Specialty (American Board of Medical Specialties) | on demand | |
 | [AMT](Vocab.-AMT) | Australian Medicines Terminology (NEHTA) | on demand | |
 | [APC](Vocab.-APC) | Ambulatory Payment Classification (CMS) | on demand | |
-| [ATC](Vocab.-ATC) | WHO Anatomic Therapeutic Chemical Classification | yearly | X |
+| [ATC](Vocab.-ATC) | Anatomic Therapeutic Chemical Classification (WHO) | yearly | X |
 | [BDPM](Vocab.-BDPM) | Public Database of Medications (Social-Sante) | on demand | |
 | [*Cancer Modifier](Vocab.-Cancer_Modifier) | Diagnostic Modifiers of Cancer (OMOP) | on demand | |
 | [CAP](Vocab.-CAP) | CAP electronic Cancer Checklists (College of American Pathologists) | on demand | |
@@ -21,9 +21,9 @@ The table below reflects the vocabularies available inside ATHENA and provides s
 | [*CIViC](Vocab.-CIVIC) | Clinical Interpretation of Variants in Cancer (civicdb.org) | on demand | |
 | [*ClinVar](Vocab.-CLINVAR) | ClinVar (NCBI) | on demand | |
 | [*CMS Place of Service](Vocab.-CMS_POS) | Place of Service Codes for Professional Claims (CMS) | on demand | X |
-| [*Cohort](Vocab.-COHORT) | Legacy OMOP HOI or DOI cohort | retired |
+| [*Cohort](Vocab.-COHORT) | Legacy OMOP HOI or DOI cohort (OMOP) | retired |
 | [CPT4](Vocab.-CPT4) | Current Procedural Terminology version 4 (AMA) | yearly | X |
-| [*CTD](Vocab.-CTD) | Comparative Toxicogenomic Database | on demand | |
+| [*CTD](Vocab.-CTD) | Comparative Toxicogenomic Database (ADA) | on demand | |
 | [Currency](Vocab.-CURRENCY) | International Currency Symbol (ISO 4217) | on demand | X |
 | [CVX](Vocab.-CVX) | CDC Vaccine Administered CVX (NCIRD) | on demand |
 | [*DA_France](Vocab.-DA_FRANCE) | Disease Analyzer France (IQVIA) | yearly |
@@ -32,7 +32,7 @@ The table below reflects the vocabularies available inside ATHENA and provides s
 | [DRG](Vocab.-DRG) | Diagnosis-related group (CMS) | on demand |
 | [*EDI](Vocab.-EDI) | Korean EDI | on demand |
 | [*EphMRA ATC](Vocab.-EPHMRA_ATC) | Anatomical Classification of Pharmaceutical Products (EphMRA) | on demand |
-| [*Episode](Vocab.-EPISODE) | OMOP Episode Type | on demand |
+| [*Episode](Vocab.-EPISODE) | OMOP Episode Type (OMOP) | retired |
 | [*ETC](Vocab.-ETC) | Enhanced Therapeutic Classification (FDB) | on demand |
 | [Ethnicity](Vocab.-ETHNICITY) | OMOP Ethnicity | on demand |
 | [*GCN_SEQNO](Vocab.-GCN_SEQNO) | Clinical Formulation ID (FDB) | on demand |
@@ -99,12 +99,12 @@ The table below reflects the vocabularies available inside ATHENA and provides s
 | [*SMQ](Vocab.-SMQ) | Standardised MedDRA Queries (MSSO) | on demand |
 | [SNOMED](Vocab.-SNOMED) | Systematic Nomenclature of Medicine - Clinical Terms (IHTSDO) | twice a year |
 | [*SNOMED Veterinary](Vocab.-SNOMED_VETERINARY) | SNOMED Veterinary | twice a year |
-| [*Specimen Type](Vocab.-SPECIMEN) | OMOP Specimen Type | on demand |
+| [*Specimen Type](Vocab.-SPECIMEN) | OMOP Specimen Type (OMOP) | retired |
 | [SOPT](Vocab.-SOPT) | Source of Payment Typology (NAHDO) | on demand |
 | [*SPL](Vocab.-SPL) | Structured Product Labeling (FDA) | on demand |
 | [*Supplier](Vocab.-SUPPLIER) | OMOP Supplier | on demand |
 | [*SUS](Vocab.-SUS) | Table of Procedures, Drugs, Orthoses, Protheses and Special Materials (Brazilian Unified Health System) | on demand |
-| [*Type Concept](Vocab.-TYPE_CONCEPT) | OMOP Type Concept | on demand |
+| [*Type Concept](Vocab.-TYPE_CONCEPT) | OMOP Type Concept (OMOP) | on demand |
 | [UK Biobank](Vocab.-UK_BIOBANK) | UK Biobank (UKB) | on demand |
 | [*VA Class](Vocab.-VA_CLASS) | VA National Drug File Class (VA) | on demand |
 | [VANDF](Vocab.-VANDF) | VA National Drug File Product (VA) | on demand |
