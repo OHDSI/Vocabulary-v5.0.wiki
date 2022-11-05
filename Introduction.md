@@ -10,15 +10,15 @@ The OMOP Standardized Vocabularies were initially constructed together with the 
 ## Principles
 
 The Standardized Vocabularies are constructed with a few principles in mind. Not every principle has been executed to perfection, but it represents a general motivation and direction of the ongoing improvement and development process:
-1. **Standardization**: Multiple Vocabularies used in observational data are consolidated into a common format. This relieves the researchers from having to understand and handle multiple different formats and life cycle conventions of the originating Vocabularies.
-1. **Unique Standard Concepts**:  For each Clinical Entity there is only one Concept representing it, called the Standard Concept. Other equivalent or similar Concepts are designated non-Standard and mapped to the Standard ones.
-1. **Domains**: Each Concept is assigned a Domain. “Dirty” Non-Standard Concepts can also belong to more than one Domain. This also defines in which CDM table a clinical entity should be placed into or looked up in at query time.
-1. **Comprehensive coverage**: Every event that is relevant to the patient's healthcare experience (e.g. Conditions, Procedures, Exposures to Drug, etc.) and some of the administrative artifacts of the healthcare system (e.g. Visits, Care Sites, etc.) are covered by the Concepts of a Domain.
-1. **Hierarchy**: Within a Domain all Concepts are organized in a hierarchical structure. This allows to query for all Concepts (e.g. drug products) that are hierarchically subsumed under a higher level Concept (e.g. a drug class). This entails addressing two separate problems:
-	* Each Concepts should have one or more classifications (bottom up).
-	* Each Classification should contain all the relevant Concepts (top down).
-1. **Relationships** between Concepts within and across Vocabularies and **Mappings** from non-Standard to Standard Concepts.
-1. **Life cycle** keeping data representation up to date but supporting the processing of deprecated and upgraded Concepts.
+1. **Standardization**: Different vocabularies used in observational data are consolidated into a common format. Their entries or codes are called "concepts". All vocabularies and their concepts are stored in one single data table, CONCEPT. This relieves the researchers from having to understand and handle multiple different formats and life cycle conventions of the originating Vocabularies.
+1. **Unique Standard Concepts**:  For each Clinical Entity there is only one concept representing it, called the Standard Concept. Other equivalent or similar concepts are designated non-Standard and mapped to the Standard ones.
+1. **Domains**: Each concept is assigned one of a list of predefined domains. “Dirty”, i.e. not well defined concepts, which are mostly non-Standard, can also belong to more than one domain. This also defines in which CDM table a clinical entity should be placed into or looked up in at query time.
+1. **Comprehensive coverage**: Every event in a patient's healthcare experience (e.g. Conditions, Procedures, Exposures to Drug, etc.) and some of the administrative artifacts of the healthcare system (e.g. Visits, Care Sites, etc.) are covered within the domain.
+1. **Hierarchy**: Within a domain all concepts are organized in a hierarchical structure. This allows to query for all concepts (e.g. drug products) that are hierarchically subsumed under a higher level concept (e.g. a drug class). This entails addressing two separate problems:
+	* Each concept should have one or more classifications (bottom up).
+	* Each classification should contain all the relevant concepts (top down).
+1. **Relationships** between concepts within and across vocabularies and **Mappings** from non-Standard to Standard Concepts.
+1. **Life cycle** keeping data representation up to date but supporting the processing of deprecated and upgraded concepts and relationships.
 
 It is important to note that these critera have the purpose to serve observational research. In that regard the Standardized Vocabularies 
 differ from large collections with equivalence mappings of concepts such as the [UMLS](http://www.nlm.nih.gov/research/umls), which supports indexing and searching of the entire biomedical literature. UMLS resources have been used heavily as a basis for constructing many of the Standardized Vocabulary components, but significant additional efforts have been made to adjust the framework:
