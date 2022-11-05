@@ -10,11 +10,11 @@ Patient-level data available in OMOP CDM explicitly require the representation o
 
 ### [Introduction](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Introduction)
 
-### [General Structure and Use](https://github.com/OHDSI/Vocabulary-v5.0/wiki/General)
+### [General Structure and use](https://github.com/OHDSI/Vocabulary-v5.0/wiki/General)
 
-### [Individual Standardized Vocabularies Documentation](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Standardized-Vocabularies)
+### [Vocabulary documentation](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Standardized-Vocabularies)
 
-### [Glossary and Terminology around OHDSI Vocabularies](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Glossary-and-Terminology-around-OHDSI-Vocabularies)
+### [Glossary and terminology](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Glossary-and-Terminology-around-OHDSI-Vocabularies)
 
 ### [Release notes guide](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Release-notes-guide)
 
