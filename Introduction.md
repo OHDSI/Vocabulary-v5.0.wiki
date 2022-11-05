@@ -9,7 +9,7 @@ The OMOP Standardized Vocabularies were initially constructed together with the 
 
 ## Definitions and Terms
 
-For purposes of the OMOP Common Data Model (CDM), the following terms are used:
+For purposes of this document, the following terms are used:
 
 Term | Description
 -- | --
@@ -18,9 +18,9 @@ Vocabulary | A set of codes or  concepts, including if available relationships a
 Terminology | Similar to vocabulary and often used synonymously, but not used in this document.
 Coding scheme | Similar to vocabulary and often used synonymously, but not used in this document.
 Classification | A hierarchical  system of concepts and concept relationships that defines semantically  useful classes, like chemical structures for drugs.
-Domain | A clinical semantic category, like Drug, Condition, Procedure defined for all Concepts in the Standardized Vocabularies.
 Concept | Basic unit of information defined in each Vocabulary.
-Concept Class | An attribute of a  concept characterizing it's classification within a Vocabulary. The  difference to the Classification is that a Concept Class is a single  attribute without any hierarchical structure.
+Domain | A clinical semantic category, like Drug, Condition, Procedure defined for all Concepts in the Standardized Vocabularies.
+Concept Class | An attribute of a  concept characterizing it's classification within a Vocabulary. The  difference to the classification is that a concept class is a single attribute without any hierarchical structure.
 
 ![Vocab intro](https://github.com/OHDSI/Vocabulary-v5.0/blob/master/wiki_imgs/cdm_vocab_intro.png)
 
