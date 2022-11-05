@@ -20,10 +20,10 @@ The Standardized Vocabularies are constructed with a few principles in mind. Not
 1. **Relationships** between concepts within and across vocabularies and **Mappings** from non-Standard to Standard Concepts.
 1. **Life cycle** keeping data representation up to date but supporting the processing of deprecated and upgraded concepts and relationships.
 
-It is important to note that these critera have the purpose to serve observational research. In that regard the Standardized Vocabularies 
-differ from large collections with equivalence mappings of concepts such as the [UMLS](http://www.nlm.nih.gov/research/umls), which supports indexing and searching of the entire biomedical literature. UMLS resources have been used heavily as a basis for constructing many of the Standardized Vocabulary components, but significant additional efforts have been made to adjust the framework:
-Additional Vocabularies, mostly for metadata purposes, are established.
-Mappings and relationships are being added to achieve comprehensive coverage. If equivalence cannot be achieved, “uphill” relationships from more granular non-standard to higher level Standard Concepts are created.
+It is important to note that these criteria have the purpose to serve observational research. In that regard the Standardized Vocabularies 
+differ from large collections with equivalence mappings of concepts such as the [UMLS](http://www.nlm.nih.gov/research/umls), which supports indexing and searching of the biomedical literature. UMLS resources have been used heavily as a basis for constructing many of the Standardized Vocabulary components, but significant additional efforts have been made to adjust the framework:
+* Additional Vocabularies, mostly for metadata purposes, are established.
+* Mappings and relationships are being added to achieve comprehensive coverage. If equivalence cannot be achieved, “uphill” relationships from more granular non-standard to higher level Standard Concepts are created.
 
 A comprehensive domain structure is established and each Concepts was assigned a Domain (or combination of Domains).
 A hierarchical tree within Domains was built representing classifications used in medical science and clinical practice.
