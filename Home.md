@@ -1,5 +1,5 @@
 # ![OHDSI logo](https://ohdsi.github.io/CommonDataModel/ohdsi40x40.png)  OMOP Standardized Vocabularies
-Welcome to the wiki for the OMOP Standardized Vocabularies which you can find for browsing and download in the [ATHENA tool](https://athena.ohdsi.org/).
+Welcome to the wiki for the OMOP Standardized Vocabularies.
 
 The Standardized Vocabularies contain all of the code sets, terminologies, vocabularies, nomenclatures, lexicons, thesauri, ontologies, taxonomies, classifications, abstractions, and other such data that are needed for:
 * Generation of the transformed (i.e., standardized) data from the raw source dataset into the OMOP CDM,
