@@ -1,3 +1,5 @@
+# ![OHDSI logo](https://ohdsi.github.io/CommonDataModel/ohdsi40x40.png)  Standardized Vocabularies
+
 == this page is currently under construction ==
 
 The table below reflects the vocabularies available inside ATHENA and provides some additional information for each of them:
