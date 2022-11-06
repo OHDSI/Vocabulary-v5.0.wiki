@@ -8,7 +8,7 @@ Standardized Vocabularies are an integral part of the OMOP CDM. This asset is av
 
 ### [Introduction](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Introduction)
 
-### [General structure and use](https://github.com/OHDSI/Vocabulary-v5.0/wiki/General)
+### [General structure and use](https://github.com/OHDSI/Vocabulary-v5.0/wiki/General-Structure-and-Use)
 
 ### [Vocabularies](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Standardized-Vocabularies)
 
