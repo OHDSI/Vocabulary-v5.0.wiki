@@ -1,5 +1,3 @@
-# General Structure and Use
-
 The OMOP Standardized Vocabularies combine a number of different vocabularies that are used for different aspects of recording healthcare information. These different purposes cause the vocabularies to come with different formats, quality, comprehensiveness and coverage, and life cycle. In order to bring some order into this variability, a number of structural elements were introduced and exposed to the vocabularies, which are described in the following.
 
 Note: Even though the content of the vocabularies are left intact, the new format and structural elements will result in a different representation of each vocabulary when compared to its native form. If you need a vocabulary in its native form, **do not use the OMOP Standardized Vocabularies**. They are explicitly meant to be used for building an OMOP CDM and in many cases (such as for SNOMED) their use is restricted for use in an OMOP CDM. 
