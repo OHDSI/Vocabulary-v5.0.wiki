@@ -4,15 +4,15 @@ The Standardized Vocabularies contain all of the code sets, terminologies, vocab
 * Searching, querying and extraction of the transformed data, and browsing and navigating the hierarchies of classes and abstractions inherent in the transformed data, and 
 * Interpreting the meanings of the data.
 
-Patient-level data available in OMOP CDM explicitly require the representation of all facts, events and information using concepts from the Standardized Vocabularies. With few exceptions, there are no verbatim pieces of information in the CDM tables. As such, the Standardized Vocabularies are an integral part of the OMOP CDM. This asset is available for free to anyone and can be downloaded from the [download](https://athena.ohdsi.org/vocabulary/list) page. Unless otherwise specified for a few commercial vocabularies, vocabularies and their concepts are Open Source. Please see [Apache License V2.0](http://www.apache.org/licenses/LICENSE-2.0) for details.
+Standardized Vocabularies are an integral part of the OMOP CDM. This asset is available for free to anyone and can be downloaded from the [download](https://athena.ohdsi.org/vocabulary/list) page. Unless otherwise specified for a few commercial vocabularies, vocabularies and their concepts are Open Source. Please see [Apache License V2.0](http://www.apache.org/licenses/LICENSE-2.0) for details.
 
 ### [Introduction](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Introduction)
 
-### [General Structure and use](https://github.com/OHDSI/Vocabulary-v5.0/wiki/General)
+### [General structure and use](https://github.com/OHDSI/Vocabulary-v5.0/wiki/General)
 
-### [Vocabulary documentation](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Standardized-Vocabularies)
+### [Vocabularies](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Standardized-Vocabularies)
 
-### [Glossary and terminology](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Glossary-and-Terminology-around-OHDSI-Vocabularies)
+### [Glossary](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Glossary-and-Terminology-around-OHDSI-Vocabularies)
 
 ### [Release notes guide](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Release-notes-guide)
 
