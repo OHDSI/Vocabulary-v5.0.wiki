@@ -3,26 +3,9 @@ The availability of very large-scale clinical databases in electronic form has o
 
 Because of the collection purpose for primary use, the format and representation of the data follows that primary use. It also introduces artifacts and bias into the data. In addition, all source datasets differ from each other in format and content representation. Since healthcare systems differ between countries, the problem becomes even harder for research carried out internationally. All this makes robust, reproducible and automated research a significant challenge.
 
-The solution is the standardization of the data model (syntax) and a standardization of the representation (coding). This allows methods and tools to operate on data of disparate origin, freeing the analyst from having to dissect the idiosyncrasies of a particular dataset and manipulating the data to make it fit for research. It also allows to develop analytical methods on one dataset, and applying it an any other dataset.
+The solution is the standardization of the data model (syntax) and a standardization of the representation (coding). This allows methods and tools to operate on data of disparate origin, freeing the analyst from having to dissect the idiosyncrasies of a particular dataset and manipulating the data to make it fit for research. It also allows to develop analytical methods on one dataset, and applying it an any other dataset. Which means, patient-level data available in OMOP CDM explicitly require the representation of all facts, events and information using concepts from the Standardized Vocabularies. With few exceptions, there are no verbatim pieces of information in the CDM tables.
 
-The OMOP Standardized Vocabularies were initially constructed together with the OMOP Common Data Model for the conduct of the OMOP Experiments. Their design is very simple and facilitates the minimum functionality necessary to conduct these experiments, while at the same time allowing for this large resource to be maintained using the very restricted resources of an Open Source Project. After OMOP ended in November 2013, the OMOP Standardized Vocabularies are now supported by OHDSI.
-
-## Definitions and Terms
-
-For purposes of this document, the following terms are used:
-
-Term | Description
--- | --
-Standardized Vocabularies | Contains  a system of Vocabularies, Classifications, Domains and Concepts all  consolidated into a common format and stored in a set of CDM tables.
-Vocabulary | A set of codes or  concepts, including if available relationships amongst them, including  if available a hierarchy, ontology or taxonomy of the concepts. Many  vocabularies are adopted from national or international organizations,  such as ICD-9-CM, SNOMED-CT, RxNorm, Read.
-Terminology | Similar to vocabulary and often used synonymously, but not used in this document.
-Coding scheme | Similar to vocabulary and often used synonymously, but not used in this document.
-Classification | A hierarchical  system of concepts and concept relationships that defines semantically  useful classes, like chemical structures for drugs.
-Concept | Basic unit of information defined in each Vocabulary.
-Domain | A clinical semantic category, like Drug, Condition, Procedure defined for all Concepts in the Standardized Vocabularies.
-Concept Class | An attribute of a  concept characterizing it's classification within a Vocabulary. The  difference to the classification is that a concept class is a single attribute without any hierarchical structure.
-
-![Vocab intro](https://github.com/OHDSI/Vocabulary-v5.0/blob/master/wiki_imgs/cdm_vocab_intro.png)
+Initially, the Standardized Vocabularies were constructed together with the Common Data Model during the OMOP Partnership for the conduct of the OMOP experiments. That use case called for a very simple design, facilitating the minimum functionality necessary to conduct observational outcome studies. After OMOP ended in November 2013, the OMOP Standardized Vocabularies are now supported by OHDSI. The simplicity and pragmatism while allows to maintain this resource in an Open Source Project and its limited resources.
 
 ## Principles
 
