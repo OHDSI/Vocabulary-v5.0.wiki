@@ -16,9 +16,11 @@ Standardized Vocabularies are an integral part of the OMOP CDM. This asset is av
 
 ### [Release Planning](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Release-planning---quarterly-updated)
 
-### [Quality Assurance](https://github.com/OHDSI/Vocabulary-v5.0/wiki/QA)
+### [Quality Assurance](https://github.com/OHDSI/Vocabulary-v5.0/wiki/quality_assurance)
 
-### [Glossary](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Glossary-and-Terminology-around-OHDSI-Vocabularies)
+### [Maintain your vocabulary](https://github.com/OHDSI/Vocabulary-v5.0/wiki/maintain_your_vocabulary)
+
+### [Glossary](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Glossary)
 
 ### [COVID-19 Vocabulary/ETL Instructions](https://github.com/OHDSI/Covid-19/wiki/Release)
 
