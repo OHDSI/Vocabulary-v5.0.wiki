@@ -5,14 +5,9 @@
 
 NDC (National Drug Codes) is a coding system used for drugs commercially available in the US. NDC consist of three components:
 
-
-
-1. manufacturer number (up to 5 digits) \
-
-2. product code (up to 4 digits) \
-
-3. packaging information (up to 2 digits) \
-
+1. manufacturer number (up to 5 digits)
+2. product code (up to 4 digits)
+3. packaging information (up to 2 digits)
 
 The FDA assigns the manufacturer number to each manufacturer. Manufacturers can be organizations that actually manufacture the drug, resellers or distributors. Each manufacturer is responsible for encoding the product and packaging information. This system is not strictly enforced, which means that NDC codes with the same manufacturer number and product code do not always designate the same product. It also means that NDC codes can be repeated over time designating different products, though this happens very rarely (also dubbed code re-use).
 
@@ -23,8 +18,7 @@ NDCs are also reported in different format variants. Where possible OHDSI adopts
 
 There is not one comprehensive repository of all NDC codes available. Instead, the FDA, the NLM and a number of commercial providers distribute NDC code lists. OHDSI is trying to create a list as complete as possible by combining sources from the official FDA NDC code distribution web site and the files that can be retrieved for SPL (Standard Product Labeling) concepts, as well as occasionally adding NDC codes found in observational databases manually. If NDC codes are missing from the CONCEPT table, please report those to the [OHDSI forum](https://forums.ohdsi.org/c/vocabulary-users/). 
 
-This however creates some limitations around accuracy and completeness of the NDC vocabulary in OHDS that cannot be easily overcome. More recently we are also trying to tap into RxNorm provided sources to mitigate some of the limitations.
-
+This however creates some limitations around accuracy and completeness of the NDC vocabulary that cannot be easily overcome. In addition, many NDC concepts lack a mapping to a Standard RxNorm Drug concept. These are available for those NDCs that come with a RxNorm release, or for which a heuristic can be establish to create the mapping indirectly. Fortunately, most of these non-mapped concepts are not real drugs, but devices and all sorts of medical supplies. 
 
 ### **Transformation**
 
@@ -40,19 +34,14 @@ All Concepts are assigned the Full Source Name.
 
 Concept codes are the 9 or 11 digit NDC codes without dashes.
 
-
 ### **Standard Concepts**
-
-
 
 * All Drug domain concepts are non-standard.
 * All Devices are designated as standard concepts.
 
-
 ### **Domains**
 
 The majority of NDC concepts are in the “Drug” domain. 
-
 
 <table>
   <tr>
@@ -75,12 +64,9 @@ The majority of NDC concepts are in the “Drug” domain.
   </tr>
 </table>
 
-
-
 ### **Concept Classes**
 
 The NDC concepts are composed from the following Concept Classes:
-
 
 <table>
   <tr>
@@ -109,10 +95,7 @@ The NDC concepts are composed from the following Concept Classes:
   </tr>
 </table>
 
-
-
 ## **Concept Relationships**
-
 
 ### **Hierarchy**
 
