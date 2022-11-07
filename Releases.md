@@ -1,6 +1,6 @@
 The OMOP Standardized Vocabularies change over time. To manage the change of content, but to allow users to use and refer to a defined set of vocabularies, the whole resource is issued in [releases](https://github.com/OHDSI/Vocabulary-v5.0/releases). Releases do not (yet) happen in a standard frequency, but usually within one or two months. Twice a year, a major release is issued, which differs from the rest by having a larger number of issues fixed and vocabularies updated. These happen usually in summer and winter.
 
-Between any two releases the content is **fixed**. Releases define the content, not the structure. Therefore, they are independent of the releases of the OMOP CDM. Instead of the major.minor release scheme, the releases of the Standardized Vocabularies are tagged with the **release date**.
+Between any two releases the content is **fixed**. Releases define the content, not the structure. Therefore, they are independent of the versions of the OMOP CDM. Instead of their major.minor version scheme, the releases of the Standardized Vocabularies are tagged with the **release date**.
 
 # Release notes
 
