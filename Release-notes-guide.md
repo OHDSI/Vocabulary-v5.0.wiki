@@ -1,6 +1,6 @@
 # Vocabulary-v5.0 Release notes guide
 
-This page helps to understand the structure of the [Vocabulary-v5.0 Release notes](https://github.com/OHDSI/Vocabulary-v5.0/releases).
+This page helps to understand the structure of the [Release notes](https://github.com/OHDSI/Vocabulary-v5.0/releases) issued with every release of the OMOP Standardized Vocabularies.
 
 ***
 
