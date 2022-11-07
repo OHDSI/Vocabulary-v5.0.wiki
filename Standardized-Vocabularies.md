@@ -59,7 +59,6 @@ The table below reflects the vocabularies available inside ATHENA and provides s
 | [HCPCS](Vocab.-HCPCS) | Healthcare Common Procedure Coding System (CMS) | on demand |
 | [HemOnc](Vocab.-HemOnc) | HemOnc (hemonc.org) | on demand |
 | [*HES Specialty](Vocab.-HES_Specialty) | Hospital Episode Statistics Specialty (NHS) | on demand |
-| [*HGNC](Vocab.-HGNC) | | on demand |
 | [ICD10](Vocab.-ICD10) | International Classification of Diseases, Tenth Revision (WHO) | on demand |
 | [ICD10CM](Vocab.-ICD10CM) | International Classification of Diseases, Tenth Revision, Clinical Modification (NCHS) | yearly |
 | [ICD10CN](Vocab.-ICD10CN) | International Classification of Diseases, Tenth Revision, Chinese Edition (CAMS) | on demand |
