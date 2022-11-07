@@ -14,39 +14,39 @@ The table below reflects the vocabularies available inside ATHENA and provides s
 | [BDPM](Vocab.-BDPM) | Public Database of Medications (Social-Sante) | on demand |
 | [*Cancer Modifier](Vocab.-Cancer_Modifier) | Diagnostic Modifiers of Cancer (OMOP) | on demand |
 | [CAP](Vocab.-CAP) | CAP electronic Cancer Checklists (College of American Pathologists) | on demand |
-| [CCAM](Vocab.-CCAM) | Common Classification of Medical Acts | on demand |
+| [CCAM](Vocab.-CCAM) | Common Classification of Medical Acts (CEAP) | on demand |
 | [*CCS](Vocab.-CCS) | Clinical Classifications Software for ICD-9-CM (HCUP) | on demand |
 | [*CDM](Vocab.-CDM) | OMOP Common DataModel | on demand |
 | [CDT](Vocab.-CDT) | Current Dental Terminology (ADA) | on demand |
 | [*CGI](Vocab.-CGI) | Cancer Genome Interpreter (Pompeu Fabra University) | on demand |
 | [CIEL](Vocab.-CIEL) | Columbia International eHealth Laboratory (Columbia University) | on demand |
-| [CIM10](Vocab.-CIM10) | International Classification of Diseases, Tenth Revision, French Edition | on demand |
+| [CIM10](Vocab.-CIM10) | International Classification of Diseases, Tenth Revision, French Edition (atih) | on demand |
 | [*CIViC](Vocab.-CIViC) | Clinical Interpretation of Variants in Cancer (civicdb.org) | on demand |
 | [*ClinVar](Vocab.-ClinVar) | ClinVar (NCBI) | on demand |
 | [*CMS Place of Service](Vocab.-CMS_Place_of_Service) | Place of Service Codes for Professional Claims (CMS) | on demand |
 | [*Cohort](Vocab.-Cohort) | Legacy OMOP HOI or DOI cohort | on demand |
-| [*Cohort Type](Vocab.-Cohort_Type) | OMOP Cohort Type | on demand |
+| [*Cohort Type](Vocab.-Cohort_Type) | OMOP Cohort Type | retired |
 | [*Concept Class](Vocab.-Concept_Class) | OMOP Concept Class | on demand |
 | [*Condition Status](Vocab.-Condition_Status) | OMOP Condition Status | on demand |
-| [*Condition Type](Vocab.-Condition_Type) | OMOP Condition Occurrence Type | on demand |
+| [*Condition Type](Vocab.-Condition_Type) | OMOP Condition Occurrence Type | retired |
 | [*Cost](Vocab.-Cost) | OMOP Cost | on demand |
-| [*Cost Type](Vocab.-Cost_Type) | OMOP Cost Type | on demand |
+| [*Cost Type](Vocab.-Cost_Type) | OMOP Cost Type | retired |
 | [CPT4](Vocab.-CPT4) | Current Procedural Terminology version 4 (AMA) | on demand |
-| [*CTD](Vocab.-CTD) | Comparative Toxicogenomic Database | on demand |
+| [*CTD](Vocab.-CTD) | Comparative Toxicogenomic Database (NCSU) | on demand |
 | [Currency](Vocab.-Currency) | International Currency Symbol (ISO 4217) | on demand |
 | [CVX](Vocab.-CVX) | CDC Vaccine Administered CVX (NCIRD) | on demand |
 | [*DA_France](Vocab.-DA_France) | Disease Analyzer France (IQVIA) | on demand |
-| [*Death Type](Vocab.-Death_Type) | OMOP Death Type | on demand |
-| [*Device Type](Vocab.-Device_Type) | OMOP Device Type | on demand |
+| [*Death Type](Vocab.-Death_Type) | OMOP Death Type | retired |
+| [*Device Type](Vocab.-Device_Type) | OMOP Device Type | retired |
 | [dm&d](Vocab.-dm&d) | Dictionary of Medicines and Devices (NHS) | on demand |
 | [*Domain](Vocab.-Domain) | OMOP Domain | on demand |
 | [DPD](Vocab.-DPD) | Drug Product Database (Health Canada) | on demand |
 | [DRG](Vocab.-DRG) | Diagnosis-related group (CMS) | on demand |
-| [*Drug Type](Vocab.-Drug_Type) | OMOP Drug Exposure Type | on demand |
-| [*EDI](Vocab.-EDI) | Korean EDI | on demand |
+| [*Drug Type](Vocab.-Drug_Type) | OMOP Drug Exposure Type | retired |
+| [*EDI](Vocab.-EDI) | Korean Electronic Data Interchange code system (HIRA) | on demand |
 | [*EphMRA ATC](Vocab.-EphMRA_ATC) | Anatomical Classification of Pharmaceutical Products (EphMRA) | on demand |
 | [*Episode](Vocab.-Episode) | OMOP Episode | on demand |
-| [*Episode Type](Vocab.-Episode_Type) | OMOP Episode Type | on demand |
+| [*Episode Type](Vocab.-Episode_Type) | OMOP Episode Type | retired |
 | [*ETC](Vocab.-ETC) | Enhanced Therapeutic Classification (FDB) | on demand |
 | [Ethnicity](Vocab.-Ethnicity) | OMOP Ethnicity | on demand |
 | [*EU Product](Vocab.-EU_Product) | Community Register of Medicinal Products for Human Use (European Commission) | on demand |
@@ -57,27 +57,27 @@ The table below reflects the vocabularies available inside ATHENA and provides s
 | [*GPI](Vocab.-GPI) | Medi-Span Generic Product Identifier (Wolters Kluwer Health) | on demand |
 | [*GRR](Vocab.-GRR) | Global Reference Repository (IQVIA) | on demand |
 | [HCPCS](Vocab.-HCPCS) | Healthcare Common Procedure Coding System (CMS) | on demand |
-| [HemOnc](Vocab.-HemOnc) | HemOnc | on demand |
+| [HemOnc](Vocab.-HemOnc) | HemOnc (hemonc.org) | on demand |
 | [*HES Specialty](Vocab.-HES_Specialty) | Hospital Episode Statistics Specialty (NHS) | on demand |
-| [*HGNC](Vocab.-HGNC) |  | on demand |
+| [*HGNC](Vocab.-HGNC) | | on demand |
 | [ICD10](Vocab.-ICD10) | International Classification of Diseases, Tenth Revision (WHO) | on demand |
 | [ICD10CM](Vocab.-ICD10CM) | International Classification of Diseases, Tenth Revision, Clinical Modification (NCHS) | yearly |
-| [ICD10CN](Vocab.-ICD10CN) | International Classification of Diseases, Tenth Revision, Chinese Edition | on demand |
+| [ICD10CN](Vocab.-ICD10CN) | International Classification of Diseases, Tenth Revision, Chinese Edition (CAMS) | on demand |
 | [ICD10GM](Vocab.-ICD10GM) | International Classification of Diseases, Tenth Revision, German Edition | on demand |
 | [ICD10PCS](Vocab.-ICD10PCS) | ICD-10 Procedure Coding System (CMS) | on demand |
 | [ICD9CM](Vocab.-ICD9CM) | International Classification of Diseases, Ninth Revision, Clinical Modification, Volume 1 and 2 (NCHS) | on demand |
 | [ICD9Proc](Vocab.-ICD9Proc) | International Classification of Diseases, Ninth Revision, Clinical Modification, Volume 3 (NCHS) | on demand |
-| [ICD9ProcCN](Vocab.-ICD9ProcCN) | International Classification of Diseases, Ninth Revision, Chinese Edition, Procedures | on demand |
+| [ICD9ProcCN](Vocab.-ICD9ProcCN) | International Classification of Diseases, Ninth Revision, Chinese Edition, Procedures (CAMS) | on demand |
 | [ICDO3](Vocab.-ICDO3) | International Classification of Diseases for Oncology, Third Edition (WHO) | on demand |
 | [*Indication](Vocab.-Indication) | Indications and Contraindications (FDB) | on demand |
 | [*ISBT](Vocab.-ISBT) | Information Standard for Blood and Transplant 128 Product (ICCBBA) | on demand |
 | [*ISBT Attribute](Vocab.-ISBT_Attribute) | Information Standard for Blood and Transplant 128 Product Attribute (ICCBBA) | on demand |
 | [*JAX](Vocab.-JAX) | The Clinical Knowledgebase (The Jackson Laboratory) | on demand |
 | [*JMDC](Vocab.-JMDC) | Japan Medical Data Center Drug Code (JMDC) | on demand |
-| [*KCD7](Vocab.-KCD7) | Korean Classification of Diseases, 7th Revision | on demand |
+| [*KCD7](Vocab.-KCD7) | Korean Standard Classfication of Diseases and Causes of Death, 7th Revision (STATISTICS KOREA) | on demand |
 | [*KDC](Vocab.-KDC) | Korean Drug Code (HIRA) | on demand |
-| [*KNHIS](Vocab.-KNHIS) | Korean National Health Information System | on demand |
-| [*Korean Revenue Code](Vocab.-Korean_Revenue_Code) | Korean Revenue Code | on demand |
+| [*KNHIS](Vocab.-KNHIS) | Korean Payer (KNHIS) | on demand |
+| [*Korean Revenue Code](Vocab.-Korean_Revenue_Code) | Korean Revenue Code (KNHIS) | on demand |
 | [*Language](Vocab.-Language) | Language (OMOP) | on demand |
 | [LOINC](Vocab.-LOINC) | Logical Observation Identifiers Names and Codes (Regenstrief Institute) | on demand |
 | [*LPD_Australia](Vocab.-LPD_Australia) | Longitudinal Patient Data Australia (IQVIA) | on demand |
@@ -87,22 +87,22 @@ The table below reflects the vocabularies available inside ATHENA and provides s
 | [*Medicare Specialty](Vocab.-Medicare_Specialty) | Medical Dictionary for Regulatory Activities (MSSO) | on demand |
 | [*MEDRT](Vocab.-MEDRT) | Medicare provider/supplier specialty codes (CMS) | on demand |
 | [MeSH](Vocab.-MeSH) | Medical Subject Headings (NLM) | on demand |
-| [*Metadata](Vocab.-Metadata) | Metadata | on demand |
+| [*Metadata](Vocab.-Metadata) | OMOP Metadata | on demand |
 | [*MMI](Vocab.-MMI) | Modernizing Medicine (MMI) | on demand |
 | [*Multilex](Vocab.-Multilex) | Multilex (FDB) | on demand |
 | [*Multum](Vocab.-Multum) | Cerner Multum (Cerner) | on demand |
 | [NAACCR](Vocab.-NAACCR) | Data Standards & Data Dictionary Volume II (NAACCR) | on demand |
-| [NCCD](Vocab.-NCCD) | Normalized Chinese Clinical Drug | on demand |
-| [*NCIt](Vocab.-NCIt) | NCI Thesaurus (National Cancer Institute) | on demand |
+| [NCCD](Vocab.-NCCD) | Normalized Chinese Clinical Drug knowledge base (UTHealth) | on demand |
+| [*NCIt](Vocab.-NCIt) | NCI Thesaurus (NCI) | on demand |
 | [NDC](Vocab.-NDC) | National Drug Code (FDA and manufacturers) | on demand |
 | [*NDFRT](Vocab.-NDFRT) | National Drug File - Reference Terminology (VA) | on demand |
-| [*Nebraska Lexicon](Vocab.-Nebraska_Lexicon) | Nebraska Lexicon | on demand |
+| [*Nebraska Lexicon](Vocab.-Nebraska_Lexicon) | Nebraska Lexicon (UNMC) | on demand |
 | [*NFC](Vocab.-NFC) | New Form Code (EphMRA) | on demand |
 | [*None](Vocab.-None) | OMOP Standardized Vocabularies | on demand |
-| [*Note Type](Vocab.-Note_Type) | OMOP Note Type | on demand |
+| [*Note Type](Vocab.-Note_Type) | OMOP Note Type | retired |
 | [*NUCC](Vocab.-NUCC) | National Uniform Claim Committee Health Care Provider Taxonomy Code Set (NUCC) | on demand |
-| [*Observation Type](Vocab.-Observation_Type) | OMOP Observation Type | on demand |
-| [*Obs Period Type](Vocab.-Obs_Period_Type) | OMOP Observation Period Type | on demand |
+| [*Observation Type](Vocab.-Observation_Type) | OMOP Observation Type | retired |
+| [*Obs Period Type](Vocab.-Obs_Period_Type) | OMOP Observation Period Type | retired |
 | [*OMOP Extension](Vocab.-OMOP_Extension) | OMOP Extension (OHDSI) | on demand |
 | [*OMOP Genomic](Vocab.-OMOP_Genomic) | OMOP Genomic vocabulary | on demand |
 | [OMOP Invest Drug](Vocab.-OMOP_Invest_Drug) | OMOP Investigational Drugs | on demand |
@@ -110,25 +110,25 @@ The table below reflects the vocabularies available inside ATHENA and provides s
 | [*OncoTree](Vocab.-OncoTree) | OncoTree (MSK) | on demand |
 | [*OPCS4](Vocab.-OPCS4) | OPCS Classification of Interventions and Procedures version 4 (NHS) | on demand |
 | [OPS](Vocab.-OPS) | Operations and Procedures Classification (OPS) | on demand |
-| [*OSM](Vocab.-OSM) | OpenStreetMap | on demand |
+| [*OSM](Vocab.-OSM) | OpenStreetMap (OSMF) | on demand |
 | [*OXMIS](Vocab.-OXMIS) | Oxford Medical Information System (OCHP) | on demand |
 | [*PCORNet](Vocab.-PCORNet) | National Patient-Centered Clinical Research Network (PCORI) | on demand |
 | [*Plan](Vocab.-Plan) | Health Plan - contract to administer healthcare transactions by the payer, facilitated by the sponsor | on demand |
 | [*Plan Stop Reason](Vocab.-Plan_Stop_Reason) | Plan Stop Reason - Reason for termination of the Health Plan | on demand |
 | [PPI](Vocab.-PPI) | AllOfUs_PPI (Columbia) | on demand |
-| [*Procedure Type](Vocab.-Procedure_Type) | OMOP Procedure Occurrence Type | on demand |
+| [*Procedure Type](Vocab.-Procedure_Type) | OMOP Procedure Occurrence Type | retired |
 | [*Provider](Vocab.-Provider) | OMOP Provider | on demand |
 | [*Race](Vocab.-Race) | Race and Ethnicity Code Set (USBC) | on demand |
 | [*Read](Vocab.-Read) | NHS UK Read Codes Version 2 (HSCIC) | on demand |
 | [*Relationship](Vocab.-Relationship) | OMOP Relationship | on demand |
 | [Revenue Code](Vocab.-Revenue_Code) | UB04/CMS1450 Revenue Codes (CMS) | on demand |
 | [RxNorm](Vocab.-RxNorm) | RxNorm (NLM) | on demand |
-| [*RxNorm Extension](Vocab.-RxNorm_Extension) | RxNorm Extension (OHDSI) | on demand |
-| [*SMQ](Vocab.-SMQ) | Standardised MedDRA Queries (MSSO) | on demand |
+| [*RxNorm Extension](Vocab.-RxNorm_Extension) | RxNorm Extension (OMOP) | on demand |
+| [*SMQ](Vocab.-SMQ) | Standardised MedDRA Queries (MSSO) | retired |
 | [SNOMED](Vocab.-SNOMED) | Systematic Nomenclature of Medicine - Clinical Terms (IHTSDO) | on demand |
-| [*SNOMED Veterinary](Vocab.-SNOMED_Veterinary) | SNOMED Veterinary | on demand |
-| [*Specimen Type](Vocab.-Specimen_Type) | Source of Payment Typology (PHDSC) | on demand |
-| [SOPT](Vocab.-SOPT) | OMOP Specimen Type | on demand |
+| [*SNOMED Veterinary](Vocab.-SNOMED_Veterinary) | SNOMED Veterinary (VTSL) | on demand |
+| [*Specimen Type](Vocab.-Specimen_Type) | OMOP Specimen Type | on demand |
+| [SOPT](Vocab.-SOPT) | Source of Payment Typology (PHDSC) | on demand |
 | [*SPL](Vocab.-SPL) | Structured Product Labeling (FDA) | on demand |
 | [*Sponsor](Vocab.-Sponsor) | Sponsor - institution or individual financing healthcare transactions | on demand |
 | [*Supplier](Vocab.-Supplier) | OMOP Supplier | on demand |
@@ -140,9 +140,10 @@ The table below reflects the vocabularies available inside ATHENA and provides s
 | [*UB04 Typ bill](Vocab.-UB04_Typ_bill) | UB04 Type of Bill - Institutional (USHIK) | on demand |
 | [*UCUM](Vocab.-UCUM) | Unified Code for Units of Measure (Regenstrief Institute) | on demand |
 | [UK Biobank](Vocab.-UK_Biobank) | UK Biobank | on demand |
-| [*US Census](Vocab.-US_Census) | United States Census Bureau | on demand |
+| [*US Census](Vocab.-US_Census) | Census regions of the United States (USCB) | on demand |
 | [*VA Class](Vocab.-VA_Class) | VA National Drug File Class (VA) | on demand |
-| [VANDF](Vocab.-VANDF) | Veterans Health Administration National Drug File | on demand |
+| [VANDF](Vocab.-VANDF) | Veterans Health Administration National Drug File (VA) | on demand |
 | [*Visit](Vocab.-Visit) | OMOP Visit | on demand |
-| [*Visit Type](Vocab.-Visit_Type) | OMOP Visit Type | on demand |
+| [*Visit Type](Vocab.-Visit_Type) | OMOP Visit Type | retired |
 | [*Vocabulary](Vocab.-Vocabulary) | OMOP Vocabulary | on demand |
+
