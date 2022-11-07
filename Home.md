@@ -14,7 +14,7 @@ Standardized Vocabularies are an integral part of the OMOP CDM. This asset is av
 
 ### [Releases](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Releases)
 
-### Quality Assurance
+### [Quality Assurance](https://github.com/OHDSI/Vocabulary-v5.0/wiki/QA)
 
 ### [Glossary](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Glossary-and-Terminology-around-OHDSI-Vocabularies)
 
