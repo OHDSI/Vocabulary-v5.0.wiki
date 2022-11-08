@@ -7,12 +7,8 @@ Concept properties are look like:
 <p>
 
         standard_concept = ‘S’, 
-</p>
-<p>
 
-        valid_end_date &lt; current_date,
-</p>
-<p>
+        valid_end_date < current_date,
 
         invalid_reason IS NULL
 </p>
@@ -103,7 +99,7 @@ Examples are provided below:
  
 </p>
 <p>
-As at <a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20220829_1661776786">29 Aug 2022</a> the number of standard but deprecated (by the source) concepts is following:
+As at the <a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20220829_1661776786">v20220909</a> release the number of standard but deprecated (by the source) concepts is following:
 </p>
 
 <table>
