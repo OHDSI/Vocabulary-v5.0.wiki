@@ -5,3 +5,4 @@ Quick access:
 * [Maintain your vocabulary](https://github.com/OHDSI/Vocabulary-v5.0/wiki/maintain_your_vocabulary)
 * [Glossary](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Glossary)
 * [The Vocabulary Team](The-Vocabulary-Team)
+* [Vocabulary Statistics](Vocabulary-Statistics)
