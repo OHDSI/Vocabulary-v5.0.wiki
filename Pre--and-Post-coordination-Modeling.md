@@ -15,6 +15,8 @@ However, this can also create problems for analysis as described [here](https://
 
 Therefore knowing about these pitfalls is very important to achieve accurate results.
 
+Source codes with attributes combined as OR statements almost always end up either as being mapped to less specific codes, becoming standard themselves (e.g. CPT) or being mapped to precoordinated concepts.
+
 # OMOP CDM Perspective
 Both modeling methods are widely used in OMOP CDM and permit the end-user to define the phenotypes of interest in the most relevant ways.
 The pre-coordination is a prerogative of vocabularies enrichment, while the post-coordination is a modality available due to CDM Structure and ETL rules application.
