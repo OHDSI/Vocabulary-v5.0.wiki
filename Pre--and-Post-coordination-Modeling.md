@@ -54,8 +54,8 @@ The composition of several facts is a common scenario mentioned as post-coordina
 Table 3 - Multiaxial concepts representation
 |Source|concept_id|concept_code|concept_name|concept_class_id|standard_concept|invalid_reason|domain_id|vocabulary_id|modeling type|entity type|dependency type
 | -----------| ----------- | ----------- |-----------| ----------- |----------- |----------- |----------- |----------- |----------- |----------- |-------
-Chronic r. iliac DVT|35615125|16026431000119101|Chronic venous thrombosis|Clinical Finding|Standard|Valid|Condition|SNOMED|post-coordination|fact#1|
-Chronic r. iliac DVT|35615062|15972501000119101|Thrombosis of right iliac artery|Clinical Finding|Standard|Valid|Condition|SNOMED|post-coordination|fact#2|
+Chronic r. iliac DVT|762256003|16026431000119101|Thrombosis of iliac vein|Clinical Finding|Standard|Valid|Condition|SNOMED|post-coordination|fact#1|
+Chronic r. iliac DVT|762422|350341000119102|Chronic deep venous thrombosis of right lower extremity|Clinical Finding|Standard|Valid|Condition|SNOMED|post-coordination|fact#2|
 ||||||||||||
 Chronic r. iliac DVT|35616025|293451000119102|Chronic deep vein thrombosis of right iliac vein|Clinical Finding|Standard|Valid|Condition|SNOMED|pre-coordination
 
