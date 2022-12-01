@@ -4,6 +4,7 @@ Quick access:
 * [General structure and use](General-Structure-and-Use)
 * [Vocabularies](Standardized-Vocabularies)
 * [Releases](Releases)
+* [Vocabulary Statistics](Vocabulary-Statistics)
 * [Release Planning](Release-planning---quarterly-updated)
 * [Quality Assurance](Quality_assurance)
 * [Maintain your vocabulary](Maintain-your-vocabulary)
