@@ -82,7 +82,7 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [*LPD_Australia](Vocab.-LPD_Australia) | Longitudinal Patient Data Australia (IQVIA) | on demand |
 | [*LPD_Belgium](Vocab.-LPD_Belgium) | Longitudinal Patient Data Belgium (IQVIA) | on demand |
 | [*MDC](Vocab.-MDC) | Major Diagnostic Categories (CMS) | on demand |
-| [MedDRA](Vocab.-MedDRA) | OMOP Measurement Type | on demand |
+| [MedDRA](Vocab.-MedDRA) | Medical Dictionary for Regulatory Activities (MSSO) | on demand |
 | [*Medicare Specialty](Vocab.-Medicare_Specialty) | Medical Dictionary for Regulatory Activities (MSSO) | on demand |
 | [*MEDRT](Vocab.-MEDRT) | Medicare provider/supplier specialty codes (CMS) | on demand |
 | [MeSH](Vocab.-MeSH) | Medical Subject Headings (NLM) | on demand |
