@@ -83,8 +83,8 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [*LPD_Belgium](Vocab.-LPD_Belgium) | Longitudinal Patient Data Belgium (IQVIA) | on demand |
 | [*MDC](Vocab.-MDC) | Major Diagnostic Categories (CMS) | on demand |
 | [MedDRA](Vocab.-MedDRA) | Medical Dictionary for Regulatory Activities (MSSO) | on demand |
-| [*Medicare Specialty](Vocab.-Medicare_Specialty) | Medical Dictionary for Regulatory Activities (MSSO) | on demand |
-| [*MEDRT](Vocab.-MEDRT) | Medicare provider/supplier specialty codes (CMS) | on demand |
+| [*Medicare Specialty](Vocab.-Medicare_Specialty) | Medicare provider/supplier specialty codes (CMS) | on demand |
+| [*MED-RT](Vocab.-MEDRT) | Medication Reference Terminology (VHA) | on demand |
 | [MeSH](Vocab.-MeSH) | Medical Subject Headings (NLM) | on demand |
 | [*Metadata](Vocab.-Metadata) | OMOP Metadata | on demand |
 | [*MMI](Vocab.-MMI) | Modernizing Medicine (MMI) | on demand |
