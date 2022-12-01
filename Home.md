@@ -14,6 +14,8 @@ Standardized Vocabularies are an integral part of the OMOP CDM. This asset is av
 
 ### [Releases](Releases)
 
+### [Vocabulary Statistics](Vocabulary-Statistics)
+
 ### [Release Planning](Release-planning---quarterly-updated)
 
 ### [Quality Assurance](Quality_assurance)
