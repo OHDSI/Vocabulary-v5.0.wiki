@@ -12,7 +12,7 @@ Standardized Vocabularies are an integral part of the OMOP CDM. This asset is av
 
 ### [Vocabularies](wiki/Standardized-Vocabularies)
 
-### [Releases](releases)
+### [Releases](wiki/Releases)
 
 ### [Vocabulary Statistics](wiki/Vocabulary-Statistics)
 
