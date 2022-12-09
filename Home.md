@@ -6,26 +6,26 @@ The Standardized Vocabularies contain all of the code sets, terminologies, vocab
 
 Standardized Vocabularies are an integral part of the OMOP CDM. This asset is available for free to anyone and can be downloaded from the [download](https://athena.ohdsi.org/vocabulary/list) page. Unless otherwise specified for a few commercial vocabularies, vocabularies and their concepts are Open Source. Please see [Apache License V2.0](http://www.apache.org/licenses/LICENSE-2.0) for details.
 
-### [Introduction](Introduction)
+### [Introduction](wiki/Introduction)
 
-### [General structure and use](General-Structure-and-Use)
+### [General structure and use](wiki/General-Structure-and-Use)
 
-### [Vocabularies](Standardized-Vocabularies)
+### [Vocabularies](wiki/Standardized-Vocabularies)
 
 ### [Releases](Releases)
 
-### [Vocabulary Statistics](Vocabulary-Statistics)
+### [Vocabulary Statistics](wiki/Vocabulary-Statistics)
 
-### [Release Planning](Release-planning---quarterly-updated)
+### [Release Planning](wiki/Release-planning---quarterly-updated)
 
-### [Quality Assurance](Quality_assurance)
+### [Quality Assurance](wiki/Quality_assurance)
 
-### [Maintain your vocabulary](Maintain-your-vocabulary)
+### [Maintain your vocabulary](wiki/Maintain-your-vocabulary)
 
-### [Glossary](Glossary)
+### [Glossary](wiki/Glossary)
 
-### [Articles](Articles)
+### [Articles](wiki/Articles)
 
 ### [COVID-19 Vocabulary/ETL Instructions](https://github.com/OHDSI/Covid-19/wiki/Release)
 
-### [The Vocabulary Team](The-Vocabulary-Team)
+### [The Vocabulary Team](wiki/The-Vocabulary-Team)
