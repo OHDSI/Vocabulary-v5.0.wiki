@@ -30,8 +30,8 @@ But some Homeopathic drugs don't have packaging info and don't have a CIP7 code 
 and "VACCIN RABIQUE INACTIVE MERIEUX", drug_code = '60253264' also doesn't have packaging info but anyway we put it to all our tables using drug_code as concept_code
 
 **5. concept_synonym table**
- **concept_synonym** table contains original names and English translations,
- **concept table** contains only English translations of concepts
+- concept_synonym table contains original names and English translations,
+- concept table contains only English translations of concepts
 
 **6. packaging / ingredient combination** as a way of ds_stage creation
 
