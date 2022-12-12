@@ -1,24 +1,30 @@
 # Base de données publique des médicaments
 
-The [BDPM](http://base-donnees-publique.medicaments.gouv.fr/) is a public source for French marketed drugs.
+[BDPM](http://base-donnees-publique.medicaments.gouv.fr/) is a public source for French marketed drugs. 
+
+## Sources
+The vocabulary is retrieved from the [download page](https://base-donnees-publique.medicaments.gouv.fr/telechargement.php)
 
 Overall Structure of vocabulary meets the criteria described [here](http://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:drug).
 
+## Transformation
+The procedures for transforming Concepts from the source to the OMOP Standard Vocabularies can be found [on the OHDSI GitHub](https://github.com/OHDSI/Vocabulary-v5.0/tree/master/BDPM).
+
 All the drug concepts have only relationship_id = 'Maps to' relating to RxNorm Extension or RxNorm concepts.
 
-RxNorm and RxNorm extended concepts have all usual relationships (between Ingredient and Drug, Brand Name and Branded Drug and other) and drug_strength information.
+RxNorm and RxNorm Extension concepts have all the usual relationships (between Ingredient and Drug, Brand Name and Branded Drug and other) and drug_strength information.
 
 **1. We use active substance as Ingredient**
 The CIS_COMPO_bdpm table (containing drug and Ingredient dosages) contains both precise ingredient dosage (acting ingredient and base or salt it exists with) and dosage of active ingredient if such ambiguity is possible. We put in OMOP tables only active substance dosage.
 
-**2.Brand Names**
+**2. Brand Names**
 Take from Drug_descr everything written by capital letter and use it as Brand Name
 
-**3.Forms**
+**3. Forms**
 There are drug form and route of administration defined in source tables.
 So we used a combination of drug form and route of administration as Dose Form, translated that to English and fixed some inaccuracies occur in the source table
 
-**4.Unique drug identifier/drug_code**
+**4. Unique drug identifier/drug_code**
 CIP7 used in CIS_CIP_bdpm table (packaging info) is used as unique drug identifier/drug_code;
 But some Homeopathic drugs don't have packaging info and don't have a CIP7 code that is unique identifier, so we don't put it into our tables,
 and "VACCIN RABIQUE INACTIVE MERIEUX", drug_code = '60253264' also doesn't have packaging info but anyway we put it to all our tables using drug_code as concept_code
