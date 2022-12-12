@@ -10,7 +10,7 @@ The procedures for transforming Concepts from the source to the OMOP Standard Vo
 ## Concept Names
 All Concept names are auto-translated using the Full Source Name in the long description field (nom_long) whereas the French Name is stored as a Synonym with the respective language code.
 
-##Concept Code
+## Concept Code
 Concept codes are taken from the "Code de l'Acte CCAM".
 
 ## Standard Concepts
