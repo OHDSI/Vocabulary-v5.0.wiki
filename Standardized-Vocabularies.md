@@ -79,7 +79,7 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [*KNHIS](Vocab.-KNHIS) | Korean Payer (KNHIS) | on demand |
 | [*Korean Revenue Code](Vocab.-Korean_Revenue_Code) | Korean Revenue Code (KNHIS) | on demand |
 | [*Language](Vocab.-Language) | Language (OMOP) | on demand |
-| [LOINC](Vocab.-LOINC) | Logical Observation Identifiers Names and Codes (Regenstrief Institute) | on demand |
+| [LOINC](Vocab.-LOINC) | Logical Observation Identifiers Names and Codes (Regenstrief Institute) | yearly |
 | [*LPD_Australia](Vocab.-LPD_Australia) | Longitudinal Patient Data Australia (IQVIA) | on demand |
 | [*LPD_Belgium](Vocab.-LPD_Belgium) | Longitudinal Patient Data Belgium (IQVIA) | on demand |
 | [*MDC](Vocab.-MDC) | Major Diagnostic Categories (CMS) | on demand |
@@ -93,7 +93,7 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [NAACCR](Vocab.-NAACCR) | Data Standards & Data Dictionary Volume II (NAACCR) | on demand |
 | [NCCD](Vocab.-NCCD) | Normalized Chinese Clinical Drug knowledge base (UTHealth) | on demand |
 | [*NCIt](Vocab.-NCIt) | NCI Thesaurus (NCI) | on demand |
-| [NDC](Vocab.-NDC) | National Drug Code (FDA and manufacturers) | on demand |
+| [NDC](Vocab.-NDC) | National Drug Code (FDA and manufacturers) | twice yearly |
 | [*NDFRT](Vocab.-NDFRT) | National Drug File - Reference Terminology (VA) | on demand |
 | [*Nebraska Lexicon](Vocab.-Nebraska_Lexicon) | Nebraska Lexicon (UNMC) | on demand |
 | [*NFC](Vocab.-NFC) | New Form Code (EphMRA) | on demand |
@@ -121,10 +121,10 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [*Read](Vocab.-Read) | NHS UK Read Codes Version 2 (HSCIC) | on demand |
 | [*Relationship](Vocab.-Relationship) | OMOP Relationship | on demand |
 | [Revenue Code](Vocab.-Revenue_Code) | UB04/CMS1450 Revenue Codes (CMS) | on demand |
-| [RxNorm](Vocab.-RxNorm) | RxNorm (NLM) | on demand |
+| [RxNorm](Vocab.-RxNorm) | RxNorm (NLM) | twice yearly |
 | [*RxNorm Extension](Vocab.-RxNorm_Extension) | RxNorm Extension (OMOP) | on demand |
 | [*SMQ](Vocab.-SMQ) | Standardised MedDRA Queries (MSSO) | retired |
-| [SNOMED](Vocab.-SNOMED) | Systematic Nomenclature of Medicine - Clinical Terms (IHTSDO) | on demand |
+| [SNOMED](Vocab.-SNOMED) | Systematic Nomenclature of Medicine - Clinical Terms (IHTSDO) | yearly |
 | [*SNOMED Veterinary](Vocab.-SNOMED_Veterinary) | SNOMED Veterinary (VTSL) | on demand |
 | [*Specimen Type](Vocab.-Specimen_Type) | OMOP Specimen Type | on demand |
 | [SOPT](Vocab.-SOPT) | Source of Payment Typology (PHDSC) | on demand |
@@ -144,5 +144,5 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [VANDF](Vocab.-VANDF) | Veterans Health Administration National Drug File (VA) | on demand |
 | [*Visit](Vocab.-Visit) | OMOP Visit | on demand |
 | [*Visit Type](Vocab.-Visit_Type) | OMOP Visit Type | retired |
-| [*Vocabulary](Vocab.-Vocabulary) | OMOP Vocabulary | on demand |
+| [*Vocabulary](Vocab.-Vocabulary) | OMOP Vocabulary list | on demand |
 
