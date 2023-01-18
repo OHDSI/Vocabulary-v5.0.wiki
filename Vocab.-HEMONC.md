@@ -66,8 +66,8 @@ Has immunosuppressor
 Has immunosuppr Rx
 Has immunotherapy
 Has immunotherapy Rx
-Has local therap Rx
 Has local therapy
+Has local therap Rx
 Has pept-drug cjgt
 Has pept-drg cjg Rx
 Has radioconjugate
