@@ -7,7 +7,7 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | Name  | Description (Source)| Update Cycle |
 | ------------- | ------------- | ------------- |
 | [*ABMS](Vocab.-ABMS) | Provider Specialty (American Board of Medical Specialties) | on demand |
-| [*AMIS](Vocab.-AMIS) | Medicinal Products Information System (DIMDI) | on demand |
+| [*AMIS](Vocab.-AMIS) | Medicinal Products Information System (DIMDI) | on hold |
 | [AMT](Vocab.-AMT) | Australian Medicines Terminology (NEHTA) | on demand |
 | [APC](Vocab.-APC) | Ambulatory Payment Classification (CMS) | on demand |
 | [ATC](Vocab.-ATC) | WHO Anatomic Therapeutic Chemical Classification | yearly |
@@ -15,7 +15,7 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [*Cancer Modifier](Vocab.-Cancer_Modifier) | Diagnostic Modifiers of Cancer (OMOP) | on demand |
 | [CAP](Vocab.-CAP) | CAP electronic Cancer Checklists (College of American Pathologists) | on demand |
 | [CCAM](Vocab.-CCAM) | Common Classification of Medical Acts (CEAP) | on demand |
-| [*CCS](Vocab.-CCS) | Clinical Classifications Software for ICD-9-CM (HCUP) | on demand |
+| [*CCS](Vocab.-CCS) | Clinical Classifications Software for ICD-9-CM (HCUP) | on hold |
 | [*CDM](Vocab.-CDM) | OMOP Common DataModel | on demand |
 | [CDT](Vocab.-CDT) | Current Dental Terminology (ADA) | on demand |
 | [*CGI](Vocab.-CGI) | Cancer Genome Interpreter (Pompeu Fabra University) | on demand |
@@ -29,6 +29,7 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [*Concept Class](Vocab.-Concept_Class) | OMOP Concept Class | on demand |
 | [*Condition Status](Vocab.-Condition_Status) | OMOP Condition Status | on demand |
 | [*Condition Type](Vocab.-Condition_Type) | OMOP Condition Occurrence Type | retired |
+| [*COSMIC](Vocab.-COSMIC) | Catalogue of Somatic Mutations in Cancer (Sanger Institute) | on hold |
 | [*Cost](Vocab.-Cost) | OMOP Cost | on demand |
 | [*Cost Type](Vocab.-Cost_Type) | OMOP Cost Type | retired |
 | [CPT4](Vocab.-CPT4) | Current Procedural Terminology version 4 (AMA) | on demand |
