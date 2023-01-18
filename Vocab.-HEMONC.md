@@ -15,6 +15,7 @@ Concepts in HemOnc vocabulary belong to one of three [Domains](https://www.ohdsi
 | Regimen | concepts represent treatment protocols as combination of antineoplastic and supporting drugs or other therapies administered in certain order. | 
 | Procedure | concepts represent medical and surgical procedures and therapies as well as their context like line of therapy or intent. | 
 | Drug | concepts represent singular components of antineoplastic regimens and their attributes. | 
+| Condition | concepts represent Neoplastic, Immune or Hematological conditions relevant to therapies listed in three sibling domain within the vocabulary.
 
 ## Concept Classes by Domain
 | Domain | Concept Class | Meaning |
@@ -27,6 +28,8 @@ Concepts in HemOnc vocabulary belong to one of three [Domains](https://www.ohdsi
 | :::       | Component         | Generic molecule name of drug component |
 | :::       | Component Class   | Pharmaceutical group to which drug components belong |
 | :::       | Route             | Route of drug administration |
+| :::       | Regimen Class | Clinical-pharmacological classificators commonly used in real pratice |
+| Condition | Condition         | Conepts for hemotological (including immune-mediated) and oncological conditions  |
 
 ### Standard status and mapping
 
@@ -51,18 +54,34 @@ HemOnc vocabulary includes complex set of hierarchical and attributive relations
 Important relations from regimens to components:
 | Relationship | 
 | ----- | 
-Has cytotox chemo Rx
-Has support med Rx
-Has targeted tx Rx
-Has local therap Rx
-Has immunosuppr Rx
-Has endocrine tx Rx
-Has immunotherapy Rx
-Has antineopl Rx
+Has AB-drug cjgt
 Has AB-drug cjgt Rx
-Has radiocjgt Rx
-Has radiotherapy Rx
+Has antineoplastic
+Has antineopl Rx
+Has cytotoxic chemo
+Has cytotox chemo Rx
+Has endocrine tx
+Has endocrine tx Rx
+Has immunosuppressor
+Has immunosuppr Rx
+Has immunotherapy
+Has immunotherapy Rx
+Has local therap Rx
+Has local therapy
+Has pept-drug cjgt
 Has pept-drg cjg Rx
+Has radioconjugate
+Has radiocjgt Rx
+Has radiotherapy
+Has radiotherapy Rx
+Has steroid tx
+Has steroid tx Rx
+Has supportive med
+Has support med Rx
+Has targeted therapy
+Has targeted tx Rx
+
+
 
 Please consult CONCEPT_RELATIONSHIP table for full list of relations.
 
@@ -70,3 +89,5 @@ Please consult CONCEPT_RELATIONSHIP table for full list of relations.
 
   * [HemOnc.org website](https://hemonc.org)
   * [Implementation poster](https://www.ohdsi.org/2019-us-symposium-showcase-11/)
+  * [HemOnc: A new standard vocabulary for chemotherapy regimen representation in the OMOP common data model](https://www.sciencedirect.com/science/article/pii/S1532046419301583?via%3Dihub)
+  * [Extending the OMOP Common Data Model and Standardized Vocabularies to Support Observational Cancer Research](https://ascopubs.org/doi/10.1200/CCI.20.00079?url_ver=Z39.88-2003&rfr_id=ori:rid:crossref.org&rfr_dat=cr_pub%20%200pubmed)
