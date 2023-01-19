@@ -18,7 +18,7 @@ Please note:
 The creation is done using the machine-readable version of the German Institute for Medical Documentation and Information (DIMDI). („Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Deutschen Instituts für Medizinische Dokumentation und Information (DIMDI).“)
 
 ## Domains
-All concepts are of the procedure domain.
+All concepts are of the Procedure domain.
 
 ## Сoncept Classes
   * Procedure
