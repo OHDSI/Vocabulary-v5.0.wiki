@@ -55,7 +55,7 @@ These relationships are defined as “CPT4 - LOINC eq”. Note that these relati
 These relationships are defined as “CPT4 - SNOMED cat” and “CPT4 - SNOMED eq” for categorical (“uphill”) and equivalent relationships. These relationships embed the CPT4 system in a larger hierarchy for procedures, measurements, observations and devices.
 
 ### Maps
-All valid CPT4 codes are Standard Concepts and therefore map to themselves. In addition, there are mappings to RxNorm Drug concepts for Procedure Drugs.
+Initially all valid CPT4 codes are Standard Concepts and therefore map to themselves. Where applicable, concepts are mapped to Standard vocabularies for the respective domains.
 
 ### Hierarchy
 CPT4 contributes to the hierarchies of the Procedure, Measurement and Observation Domains. SNOMED provides the higher hierarchical concepts, while CPT4 are connected as descendants all the way down to leaf nodes. 
@@ -73,7 +73,8 @@ Procedure Drugs are Standard Concepts of the domain_id = “Procedure”. Howeve
 
 ### Ambiguous CPT4 Procedure Drug Concepts
 
-The following CPT4 Concepts cannot be unambiguously assigned to RxNorm. The reason is that there is more than one type of Vaccine availabe to immunize against a certain infectious disease, but CPT4 does not distinguish between them. For exampe, for Botulinum Antitoxin, there are human and equine antibodies or sera against the Botulinum Toxin variants A to F, and different combinations of antitoxins are on the market against these variants.
+The following CPT4 Concepts cannot be unambiguously assigned to RxNorm. The reason is that there is more than one type of Vaccine availabe to immunize against a certain infectious disease, but CPT4 does not distinguish between them. For example, for Botulinum Antitoxin, there are human and equine antibodies or sera against the Botulinum Toxin variants A to F, and different combinations of antitoxins are on the market against these variants.
+Thus, these concepts are mapped to CVX vocabulary.
 
 | Concept ID | CPT4 Code | Concept Name | 
 | ----- | ----- | ----- | 
