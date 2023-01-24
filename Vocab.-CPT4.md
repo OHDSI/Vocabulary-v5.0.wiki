@@ -38,7 +38,8 @@ Concepts are assigned a respective Concept Class as follows:
 | ----- | ----- |  
 | CPT4 codes | CPT4 |
 | CPT4 modifiers | CPT4 Modifier |
-| CPT4 section and subsection headings | CPT4 Hierarchy | 
+| CPT4 section and subsection headings | CPT4 Hierarchy |
+| CPT4 Place of Service | Visit |
 
 ## Concept Relationships
 Relationships are defined within CPT4 and to the following other vocabularies: 
