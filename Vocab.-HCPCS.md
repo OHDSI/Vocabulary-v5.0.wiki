@@ -15,7 +15,7 @@ All Concepts are assigned the longest of all available names.
 The alphanumeric HCPCS code is used for the concept code, built from a character in position 1 followed by 4 digits in position 2 to 5.
 
 ### Standard Concepts
-All valid HCPCS concepts are Standard concepts unless they  refer to 'HCPCS Class' concept class. However, if concepts are mapped to Standard vocabularies in the respective domains they are considered as Non-standard.
+All valid HCPCS concepts are Standard concepts unless they  refer to 'HCPCS Class' concept class. However, if concepts are mapped to Standard concepts in the respective domains they are considered Non-standard.
 
 ## Domains
 In HCPCS domains are assigned manually according to the semantics and automatically according to the domain of a target Standard concept that the respective HCPCS concept is mapped over to. 
