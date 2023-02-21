@@ -15,10 +15,10 @@ All Concepts are assigned the longest of all available names.
 The alphanumeric HCPCS code is used for the concept code, built from a character in position 1 followed by 4 digits in position 2 to 5.
 
 ### Standard Concepts
-About a third of the codes are non-Standard which means that they are mapped to the respective Standard concepts defined by the vocabulary team. Technically, they have single (1-to-1) or several (1-to-many) "Maps to" relationships in the concept_relationship_table. Because of the frequently quite specific description, in many cases no matching standard concept can be found and therefore the respective HCPCS code becomes Standard.
+All valid HCPCS concepts are Standard concepts unless they  refer to 'HCPCS Class' concept class. However, if concepts are mapped to Standard vocabularies in the respective domains they are considered as Non-standard.
 
 ## Domains
-For each Concept, the Domain is inferred from the SNOMED Concept it is mapped to. If a Source Concept is mapped to more than one target SNOMED Concept, a combination Domain is assigned. If a Concept has no mappings the Domain is inferred from its neighboring codes.
+In HCPCS domain are assigned manually according to the semantics and automatically according to the domain of a target Standard concept that the respective HCPCS concept is mapped over to. 
 
 | Domain | Notes | 
 | ----- | ----- |  
@@ -28,6 +28,8 @@ For each Concept, the Domain is inferred from the SNOMED Concept it is mapped to
 | Measurement | |
 | Observation | |
 | Procedure | |
+| Visit| |
+| Provider| |
 
 ## Concept Classes
 HCPCS has two relevant Concept Classes: "HCPCS" and "HCPCS Modifier". "HCPCS" build the majority of the codes and represent the regular concepts as described before. "HCPCS Modifier" Concepts explain a certain main concept by adding a certain attribute such as "Administered intravenously" or "Administered subcutaneously". They do not follow the above described format for codes as they have an alphanumeric two character code. A third class is "HCPCS class", a classification system, for which the concepts have now been deprecated. It has a three character code format.
@@ -39,16 +41,16 @@ HCPCS has two relevant Concept Classes: "HCPCS" and "HCPCS Modifier". "HCPCS" bu
 | HCPCS Class | |
 
 ## Concept Relationships
-There are only mapping relationships defined for HCPCS.
+There are mapping ('Maps to') and hierarchical ('Is a') relationships.
 
 ### HCPCS mappings
 
-About one third of the HCPCS concepts are non-Standard Concepts and therefore are mapped to Standard Concepts through records in the CONCEPT_RELATIONSHIP table. Depending on the domain, mappings point to RxNorm, LOINC or SNOMED-based concepts. Most of these concepts are in the Drug, Device, Procedure, Measurement and Observation Domain. All mappings are manually maintained by a team of curators.
+Whether HCPCS concepts could be semantically mapped to Standard vocabularies, they are mapped over and deStandardized. As HCPCS represents a Procedure vocabulary, most of its concepts belong to the 'Procedure' and 'Observation' domains and are mapped over to SNOMED/OMOP Extension concepts. Concepts in the 'Drug', 'Measurement', 'Condition', 'Visit', 'Provider' domains are mapped over to the respective Standard vocabularies. All mappings are manually maintained by a team of curators.
 
 Most mappings establish one-to-one equivalence between the Concepts. However, some HCPCS Concepts are pre-coordinated (consist of several semantic components), contain negations, declarations about conditions at an unspecified time in the past (e.g. medical history of), declarations about people other than the patient (e.g. family history), lab test findings, mixed mother/child conditions or Observations. All these cases are properly handled as described in the [Mapping description](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:mapping). 
 
 ### Hierarchy
-HCPCS standard concepts do participate in the hierarchy of the CONCEPT_ANCESTOR table when there is a relation to hierarchical concepts.
+Currently HCPCS is being embedded into SNOMED/OMOP Extension hierarchy. All hierarchical relationships are built manually.
 
 ## Instructions for ETL
 All non-Standard HCPCS concepts have to be mapped to the corresponding Standard Concepts using the CONCEPT_RELATIONSHIP table ("Maps to" and occasionally "Maps to value" records). 
