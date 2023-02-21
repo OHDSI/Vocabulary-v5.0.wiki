@@ -18,7 +18,7 @@ The alphanumeric HCPCS code is used for the concept code, built from a character
 All valid HCPCS concepts are Standard concepts unless they  refer to 'HCPCS Class' concept class. However, if concepts are mapped to Standard vocabularies in the respective domains they are considered as Non-standard.
 
 ## Domains
-In HCPCS domain are assigned manually according to the semantics and automatically according to the domain of a target Standard concept that the respective HCPCS concept is mapped over to. 
+In HCPCS domains are assigned manually according to the semantics and automatically according to the domain of a target Standard concept that the respective HCPCS concept is mapped over to. 
 
 | Domain | Notes | 
 | ----- | ----- |  
