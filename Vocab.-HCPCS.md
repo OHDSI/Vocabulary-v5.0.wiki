@@ -47,10 +47,13 @@ There are mapping ('Maps to') and hierarchical ('Is a') relationships.
 
 Whether HCPCS concepts could be semantically mapped to Standard vocabularies, they are mapped over and deStandardized. As HCPCS represents a Procedure vocabulary, most of its concepts belong to the 'Procedure' and 'Observation' domains and are mapped over to SNOMED/OMOP Extension concepts. Concepts in the 'Drug', 'Measurement', 'Condition', 'Visit', 'Provider' domains are mapped over to the respective Standard vocabularies. All mappings are manually maintained by a team of curators.
 
-Most mappings establish one-to-one equivalence between the Concepts. However, some HCPCS Concepts are pre-coordinated (consist of several semantic components), contain negations, declarations about conditions at an unspecified time in the past (e.g. medical history of), declarations about people other than the patient (e.g. family history), lab test findings, mixed mother/child conditions or Observations. All these cases are properly handled as described in the [Mapping description](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:mapping). 
+Most mappings establish one-to-one equivalence between the Concepts. However, some HCPCS Concepts are pre-coordinated (consist of several semantic components), contain negations, declarations about conditions at an unspecified time in the past (e.g. medical history of), declarations about people other than the patient (e.g. family history), lab test findings, mixed mother/child conditions or Observations. All these cases are properly handled as described in the [Mapping description](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:mapping).
+
+### HCPCS Drug mapping
+Since most of HCPCS Drug codes are product-specific, we map them to the particular Branded Drugs in RxNorm. In case when one HCPCS code is assigned to several brands or several drug forms we use more general ancestor RxNorm concepts. Each HCPCS Drug concept name contains a billing unit, which essentially is a part of an administered dose. Since RxNorm concepts do not address doses that are administered to patients, but describe dosage forms of marketed pharmaceuticals, in most of cases doses in the source and the target concepts are not equal. 
 
 ### Hierarchy
-Currently HCPCS is being embedded into SNOMED/OMOP Extension hierarchy. All hierarchical relationships are built manually.
+Currently Standard HCPCS cocncepts are being embedded into SNOMED/OMOP Extension hierarchy. All hierarchical relationships are built manually. We don't create hierarchical relationships for non-Standard mapped concepts.
 
 ## Instructions for ETL
 All non-Standard HCPCS concepts have to be mapped to the corresponding Standard Concepts using the CONCEPT_RELATIONSHIP table ("Maps to" and occasionally "Maps to value" records). 
