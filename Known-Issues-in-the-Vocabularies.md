@@ -1,11 +1,13 @@
 ## **HCPCS**
 
-At the date of the latest release 28 HCPCS codes appear to be reused: 
 
+
+1. At the date of the latest release 28 HCPCS codes appear to be reused: 
 
 <table>
   <tr>
-   <td><strong>HCPCS code</strong>
+   <td>
+<strong>HCPCS code</strong>
    </td>
    <td><strong>Old HCPCS name</strong>
    </td>
@@ -240,3 +242,7 @@ At the date of the latest release 28 HCPCS codes appear to be reused:
 
 
 Although the code reuse handling approach is implemented in OMOP, we preserve reused codes with old semantics.
+
+
+
+2. The idea about mapping of the concepts associated with death of a patient to the CDM table ‘Death’ is now being discussed in the [Community](https://forums.ohdsi.org/t/death-mapping-to-the-cdm-table/17811) and has not been addressed yet.
