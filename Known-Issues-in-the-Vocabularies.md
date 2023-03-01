@@ -7,7 +7,9 @@
 <table>
   <tr>
    <td>
-<strong>HCPCS code</strong>
+<strong>concept_id</strong>
+   </td>
+   <td><strong>HCPCS code</strong>
    </td>
    <td><strong>Old HCPCS name</strong>
    </td>
@@ -15,6 +17,8 @@
    </td>
   </tr>
   <tr>
+   <td>44782058
+   </td>
    <td>G0030
    </td>
    <td>PET IMAGING PREV PET SINGLE
@@ -23,6 +27,8 @@
    </td>
   </tr>
   <tr>
+   <td>44782059
+   </td>
    <td>G0031
    </td>
    <td>PET IMAGING PREV PET MULTPLE
@@ -31,6 +37,8 @@
    </td>
   </tr>
   <tr>
+   <td>44782060
+   </td>
    <td>G0032
    </td>
    <td>PET FOLLOW SPECT 78464 SINGL
@@ -39,6 +47,8 @@
    </td>
   </tr>
   <tr>
+   <td>44782061
+   </td>
    <td>G0033
    </td>
    <td>PET FOLLOW SPECT 78464 MULT
@@ -47,6 +57,8 @@
    </td>
   </tr>
   <tr>
+   <td>44782062
+   </td>
    <td>G0034
    </td>
    <td>PET FOLLOW SPECT 76865 SINGL
@@ -55,6 +67,8 @@
    </td>
   </tr>
   <tr>
+   <td>44782063
+   </td>
    <td>G0035
    </td>
    <td>PET FOLLOW SPECT 78465 MULT
@@ -63,6 +77,8 @@
    </td>
   </tr>
   <tr>
+   <td>44782064
+   </td>
    <td>G0036
    </td>
    <td>PET FOLLOW CORNRY ANGIO SING
@@ -71,6 +87,8 @@
    </td>
   </tr>
   <tr>
+   <td>44782065
+   </td>
    <td>G0037
    </td>
    <td>PET FOLLOW CORNRY ANGIO MULT
@@ -79,6 +97,8 @@
    </td>
   </tr>
   <tr>
+   <td>44782066
+   </td>
    <td>G0038
    </td>
    <td>PET FOLLOW MYOCARD PERF SING
@@ -87,6 +107,8 @@
    </td>
   </tr>
   <tr>
+   <td>44782067
+   </td>
    <td>G0039
    </td>
    <td>PET FOLLOW MYOCARD PERF MULT
@@ -95,6 +117,8 @@
    </td>
   </tr>
   <tr>
+   <td>44782068
+   </td>
    <td>G0040
    </td>
    <td>PET FOLLOW STRESS ECHO SINGL
@@ -103,6 +127,8 @@
    </td>
   </tr>
   <tr>
+   <td>44782069
+   </td>
    <td>G0041
    </td>
    <td>PET FOLLOW STRESS ECHO MULT 
@@ -111,6 +137,8 @@
    </td>
   </tr>
   <tr>
+   <td>44782070
+   </td>
    <td>G0042
    </td>
    <td>PET FOLLOW VENTRICULOGM SING 
@@ -119,6 +147,8 @@
    </td>
   </tr>
   <tr>
+   <td>44782071
+   </td>
    <td>G0043
    </td>
    <td>PET FOLLOW VENTRICULOGM MULT
@@ -127,6 +157,8 @@
    </td>
   </tr>
   <tr>
+   <td>44782072
+   </td>
    <td>G0044
    </td>
    <td>PET FOLLOWING REST ECG SINGL
@@ -135,6 +167,8 @@
    </td>
   </tr>
   <tr>
+   <td>44782073
+   </td>
    <td>G0045
    </td>
    <td>PET FOLLOWING REST ECG MULT
@@ -143,6 +177,8 @@
    </td>
   </tr>
   <tr>
+   <td>44782074
+   </td>
    <td>G0046
    </td>
    <td>PET FOLLOW STRESS ECG SINGL
@@ -151,6 +187,8 @@
    </td>
   </tr>
   <tr>
+   <td>44782075
+   </td>
    <td>G0047
    </td>
    <td>PET FOLLOW STRESS ECG MULT
@@ -159,6 +197,8 @@
    </td>
   </tr>
   <tr>
+   <td>40217731
+   </td>
    <td>G0050
    </td>
    <td>Residual urine by ultrasound
@@ -167,6 +207,8 @@
    </td>
   </tr>
   <tr>
+   <td>2617386
+   </td>
    <td>G0308
    </td>
    <td>ESRD related svc 4+mo &lt; 2yrs
@@ -175,6 +217,8 @@
    </td>
   </tr>
   <tr>
+   <td>2617387
+   </td>
    <td>G0309
    </td>
    <td>ESRD related svc 2-3mo &lt;2yrs
@@ -183,6 +227,8 @@
    </td>
   </tr>
   <tr>
+   <td>2617388
+   </td>
    <td>G0310
    </td>
    <td>ESRD related svc 1 vst &lt;2yrs
@@ -191,6 +237,8 @@
    </td>
   </tr>
   <tr>
+   <td>2617389
+   </td>
    <td>G0311
    </td>
    <td>ESRD related svs 4+mo 2-11yr
@@ -199,6 +247,8 @@
    </td>
   </tr>
   <tr>
+   <td>2617390
+   </td>
    <td>G0312
    </td>
    <td>ESRD relate svs 2-3 mo 2-11y
@@ -207,6 +257,8 @@
    </td>
   </tr>
   <tr>
+   <td>2617391
+   </td>
    <td>G0313
    </td>
    <td>ESRD related svs 1 mon 2-11y
@@ -215,6 +267,8 @@
    </td>
   </tr>
   <tr>
+   <td>2617392
+   </td>
    <td>G0314
    </td>
    <td>ESRD related svs 4+ mo 12-19
@@ -223,6 +277,8 @@
    </td>
   </tr>
   <tr>
+   <td>2617393
+   </td>
    <td>G0315
    </td>
    <td>ESRD related svs 2-3mo/12-19
@@ -231,6 +287,8 @@
    </td>
   </tr>
   <tr>
+   <td>2617405
+   </td>
    <td>G0327
    </td>
    <td>END STAGE RENAL DISEASE (ESRD) RELATED SERVICES LESS THAN FULL MONTH, PER DAY; FOR PATIENTS TWENTY YEARS OF AGE AND OVER
@@ -241,7 +299,7 @@
 </table>
 
 
-Although the code reuse handling approach is implemented in OMOP, we preserve reused codes with old semantics.
+Unless the code reuse handling approach is implemented in OMOP, we preserve reused codes with old semantics.
 
 
 
