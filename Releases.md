@@ -4,7 +4,7 @@ Between any two releases the content is **fixed**. Releases define the content, 
 
 # Release notes
 
-Each release is accompanied by a standard release note, formatted as follows:
+Each release is accompanied by a standard [release note](https://github.com/OHDSI/Vocabulary-v5.0/releases), formatted as follows:
 
 ***
 
