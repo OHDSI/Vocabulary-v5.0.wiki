@@ -2,7 +2,7 @@
 
 
 
-1. At the date of the latest release 28 HCPCS codes appear to be reused: 
+1. Since the vocabulary release [link] 28 HCPCS codes appear to be reused: 
 
 <table>
   <tr>
