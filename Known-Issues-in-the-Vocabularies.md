@@ -2,7 +2,7 @@
 
 
 
-1. Since the vocabulary release [link] 28 HCPCS codes appear to be reused: 
+1. Since the vocabulary release [v20230123](https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20230123_1674510302.000000) 28 HCPCS codes appear to be reused: 
 
 <table>
   <tr>
