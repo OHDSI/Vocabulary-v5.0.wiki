@@ -1,5 +1,26 @@
-## **HCPCS**
+## **Vocabualary machinery**
 
+1. In deStandardization/mapping of historical and vaccine administration concepts we faced unexpected results and lots of different patterns of script behavior in SNOMED and ICDs. This is due to a complex (and probably stale) logic of [vocabulary machinery](https://github.com/OHDSI/Vocabulary-v5.0/tree/master/working/packages) that does not cope well with adjustments and requires lots of manual curation. In the long run, the entire machinery has to be revised / refactored. At the moment it may result in inconsistent mapping in a small number of concepts, e.g. missing or excessive mapping to value, duplicative mapping to [pre-coordinated and post-coordinated](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Pre--and-Post-coordination-Modeling) expressions.
+
+
+## **ICD family vocabulary**
+
+1. Mapping reuse logic among different ICD family vocabularies is corrupted. It leads to occasional different mapping of the same codes among different vocabularies. This will be fixed with an implementation of the CDE (common data environment) for ICD vocabulary family.
+
+
+## **SNOMED**
+
+1. For a substantial part of SNOMED concepts the validity dates in the concept table do not correspond to them in the sources. The possible reason is generally poor logic of date assignment in the SNOMED load_stage.
+
+2. A [substantial part of concepts](https://github.com/OHDSI/Vocabulary-v5.0/blob/bdae92acd0c3eae7e7d81bcdc42ad290937b9aaf/working/manual_checks_after_generic.sql#L406) with replacement relationships ("Concept replaced by", "Concept same_as to", "Concept alt_to to", "Concept was_a to") do not have valid "Maps to" relationships. A possible reason is a wrong location of the "AddFreshMapsTo" function in the load_stages or conflicting function vs load_stage logic.
+
+3. In the [v20220829_major](https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20220829_1661776786) release, we revoked the "Concept poss_eq to" (Inactive possibly equivalent to active) from the list of replacement relationships. It means that "Maps to" relationships will no longer be automatically constructed based on "Concept poss_eq to". This [decision was taken](https://forums.ohdsi.org/t/confused-by-select-from-concept-synonym-where-concept-id-40355052/12863) based on multiple erroneous "Maps to" relationships, previously built from "Concept poss_eq to" (because in many cases one from many was chosen randomly). Also, we allowed 1-to-many linkage for the "Concept poss_eq to" relationship so that multiple relationships that are provided by the source will be included to the concept_relationship table, e.g. "[Integument anomalies: [ichthyosis congenita] or [Darier's] or [keratosis follicularis] or [Meige's] or [Milroy's] or [Mongolian spots] or [pseudoxanthoma elasticum] or [congenital NOS]](https://athena.ohdsi.org/search-terms/terms/40355052)" concept has [7 such links](https://github.com/OHDSI/Vocabulary-v5.0/issues/440). All historical "Maps to" relationships that were build based on "Concept poss_eq to" are preserved for now but will be tagged for removal in a later clean-up job.
+
+4. In deStandardization/mapping of historical and vaccine administration concepts (and probably some other groups) we've missed a small part of them. It mostly happens due to discrepancies in hierarchy (most of the concepts derive from a single ancestor within a group, but a small portion of them are floating in SNOMED without a good hierarchy and should be pulled out manually, which inevitably results in missing concepts).
+
+
+
+## **HCPCS**
 
 
 1. Since the vocabulary release [v20230123](https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20230123_1674510302.000000) 28 HCPCS codes appear to be reused: 
