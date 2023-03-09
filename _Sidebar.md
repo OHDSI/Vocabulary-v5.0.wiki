@@ -7,6 +7,7 @@ Quick access:
 * [Vocabulary Statistics](Vocabulary-Statistics)
 * [Release Planning](Release-planning---quarterly-updated)
 * [Quality Assurance](Quality_assurance)
+* [Known Issues in Vocabularies](Known-Issues-in-Vocabularies)
 * [Maintain your vocabulary](Maintain-your-vocabulary)
 * [Glossary](Glossary)
 * [Articles](Articles)

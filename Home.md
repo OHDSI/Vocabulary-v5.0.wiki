@@ -20,6 +20,8 @@ Standardized Vocabularies are an integral part of the OMOP CDM. This asset is av
 
 ### [Quality Assurance](wiki/Quality_assurance)
 
+### [Known Issues in Vocabularies](wiki/Known-Issues-in-Vocabularies)
+
 ### [Maintain your vocabulary](wiki/Maintain-your-vocabulary)
 
 ### [Glossary](wiki/Glossary)
