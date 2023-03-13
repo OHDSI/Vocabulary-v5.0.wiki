@@ -18,7 +18,7 @@ The 5 letter alphanumeric CPT4 code is used as concept code. Category I codes co
 All valid CPT4 Concepts are Standard Concepts, with the exception of CPT4 section or subsection heading codes (CPT4 Hierarchy Concepts), which are Classification Concepts. 
 
 ## Domains
-Domains are manually assigned to CPT4 Hierarchy Concepts and propagated down to the CPT4 Concepts. 
+Domains of CPT4 are currently being assigned manually according to the semantics and automatically according to the domains of target Standard concepts that the respective HCPCS concepts are mapped to. 
 
 | Domain | Notes | 
 | ----- | ----- |  
@@ -59,7 +59,7 @@ These relationships are defined as “CPT4 - SNOMED cat” and “CPT4 - SNOMED 
 Initially all valid CPT4 codes are Standard Concepts and therefore map to themselves. Where applicable, concepts are mapped to Standard vocabularies for the respective domains.
 
 ### Hierarchy
-CPT4 contributes to the hierarchies of the Procedure, Measurement and Observation Domains. SNOMED provides the higher hierarchical concepts, while CPT4 are connected as descendants all the way down to leaf nodes. 
+CPT4 has well organised internal hierarchy of concepts. Meanwhile, CPT4 also contributes to the hierarchies of the Procedure, Measurement and Observation Domains. SNOMED/OMOP Extension provides the higher hierarchical concepts, while CPT4 are connected as descendants all the way down to leaf nodes. Hierarchical relationships between CPT4 and SNOMED/OMOP Extension are manually created.
 
 ### CPT4 to RxNorm map
 In CPT4, only vaccinations are recorded in sufficient detail that the administered drug can be inferred. Other Procedure Drugs, such as chemotherapies, are only mentioned as general Procedures, without mentioning any specific Drug Product. The Vaccine Concepts are between concept_code 90281 and 90749. They are also descendants of the CPT4 hierarchical term 1012602 “Vaccines, Toxoids”.
