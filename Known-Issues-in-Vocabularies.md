@@ -1,4 +1,4 @@
-## **Vocabualary machinery**
+## **Vocabulary machinery**
 
 1. In deStandardization/mapping of historical and vaccine administration concepts we faced unexpected results and lots of different patterns of script behavior in SNOMED and ICDs. This is due to a complex (and probably stale) logic of [vocabulary machinery](https://github.com/OHDSI/Vocabulary-v5.0/tree/master/working/packages) that does not cope well with adjustments and requires lots of manual curation. In the long run, the entire machinery has to be revised / refactored. At the moment it may result in inconsistent mapping in a small number of concepts, e.g. missing or excessive mapping to value, duplicative mapping to [pre-coordinated and post-coordinated](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Pre--and-Post-coordination-Modeling) expressions.
 
@@ -20,7 +20,7 @@
 
 
 
-## **HCPCS**
+## **HCPCS/CPT4**
 
 
 1. Since the vocabulary release [v20230123](https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20230123_1674510302.000000) 28 HCPCS codes appear to be reused: 
