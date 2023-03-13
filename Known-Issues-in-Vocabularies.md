@@ -325,3 +325,86 @@ Unless the code reuse handling approach is implemented in OMOP, we preserve reus
 
 
 2. The idea about mapping of the concepts associated with death of a patient to the CDM table ‘Death’ is now being discussed in the [Community](https://forums.ohdsi.org/t/death-mapping-to-the-cdm-table/17811) and has not been addressed yet.
+
+3. Our aim is to build a unique hierarchy of Procedures with CPT4/HCPCS concepts being embedded into the hierarchy of SNOMED. This work is being made manually and at the moment is only partially completed:
+
+<table>
+  <tr>
+   <td>
+<strong>source_vocabulary_id</strong>
+</li>
+</ol>
+   </td>
+   <td><strong>number of concepts in hierarchy</strong>
+   </td>
+   <td><strong>target_vocabulary_id</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>CPT4
+   </td>
+   <td>9
+   </td>
+   <td>OMOP Extension
+   </td>
+  </tr>
+  <tr>
+   <td>CPT4
+   </td>
+   <td>631
+   </td>
+   <td>SNOMED
+   </td>
+  </tr>
+  <tr>
+   <td>HCPCS
+   </td>
+   <td>10
+   </td>
+   <td>OMOP Extension
+   </td>
+  </tr>
+  <tr>
+   <td>HCPCS
+   </td>
+   <td>1986
+   </td>
+   <td>SNOMED
+   </td>
+  </tr>
+</table>
+
+
+4. Currently we have some concerns in building hierarchical relationships between some CPT4/HCPCS concepts which essentially are procedures performed on a cadaver, i.e. organ retrieval operations from cadaver donor, and SNOMED/OMOP Extension. At the moment in SNOMED there is a quite short list of specific concepts for organ-retrieval operations on donor, that’s why some CPT4/HCPCS concepts have become descendants of ordinary organ excision performed without organ-saving technique:
+
+<table>
+  <tr>
+   <td rowspan="2" >
+1389598
+</li>
+</ol>
+   </td>
+   <td rowspan="2" >Donor hysterectomy (including cold preservation); open, from cadaver donor
+   </td>
+   <td rowspan="2" >CPT4
+   </td>
+   <td>Is a
+   </td>
+   <td>Abdominal hysterectomy
+   </td>
+   <td>SNOMED
+   </td>
+  </tr>
+  <tr>
+   <td>Is a
+   </td>
+   <td>Removal of organ from cadaver
+   </td>
+   <td>SNOMED
+   </td>
+  </tr>
+</table>
+
+
+
+Since source concepts are used in health data of a donor, in the course of Data Analysis the question may arise whether the death resulted from the organ excision (e.g. hysterectomy). Unfortunately, at the moment we don’t have a better decision, but we keep watching for new SNOMED/OMOP Extension concepts for  procedures performed on a cadaver.
