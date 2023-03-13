@@ -322,8 +322,6 @@
 
 Unless the code reuse handling approach is implemented in OMOP, we preserve reused codes with old semantics.
 
-
-
 2. The idea about mapping of the concepts associated with death of a patient to the CDM table ‘Death’ is now being discussed in the [Community](https://forums.ohdsi.org/t/death-mapping-to-the-cdm-table/17811) and has not been addressed yet.
 
 3. In 2014 concepts belonging to HCPCS Class (which essentially were[ Berenson-Eggers Type of Service (BETOS)](http://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/MedicareFeeforSvcPartsAB/downloads/betosdesccodes.pdf) codes) were dropped from the sources and subsequently deprecated, thus currently HCPCS doesn’t have any internal hierarchy in Athena. The idea is being discussed to use [Restructured BETOS Classification System](https://data.cms.gov/provider-summary-by-type-of-service/provider-service-classifications/restructured-betos-classification-system) for creation of new HCPCS hierarchy.
@@ -374,8 +372,6 @@ Unless the code reuse handling approach is implemented in OMOP, we preserve reus
 </table>
 
 
-
-
 5. Currently we have some concerns in building hierarchical relationships between some CPT4/HCPCS concepts which essentially are procedures performed on a cadaver, i.e. organ retrieval operations from cadaver donor, and SNOMED/OMOP Extension. At the moment in SNOMED there is a quite short list of specific concepts for organ-retrieval operations on donor, that’s why some CPT4/HCPCS concepts have become descendants of ordinary organ excision performed without organ-saving technique:
 
 <table>
@@ -408,6 +404,6 @@ Unless the code reuse handling approach is implemented in OMOP, we preserve reus
 
 Since source concepts are used in health data of a donor, in the course of Data Analysis the question may arise whether the death resulted from the organ excision (e.g. hysterectomy). Unfortunately, at the moment we don’t have a better decision, but we keep watching for new SNOMED/OMOP Extension concepts for  procedures performed on a cadaver.
 
-
-
 6. Domains of CPT4 are currently being assigned manually according to the semantics and automatically according to the domains of target Standard concepts that the respective HCPCS concepts are mapped to. This approach leads to imprecise domain assignment. Our aim is to change the logic and assign domains manually to CPT4 Hierarchy Concepts and propagate them down to the descendants and save the domain assignment according to mapping.
+
+7. CPT4/HCPCS concepts that represent Medical Specialties are to be mapped to the respective domain and deStandardized.
