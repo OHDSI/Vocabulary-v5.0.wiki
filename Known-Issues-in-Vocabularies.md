@@ -20,10 +20,11 @@
 
 
 
-## **HCPCS/CPT4**
+## **HCPCS**
 
 
-1. Since the vocabulary release [v20230123](https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20230123_1674510302.000000) 28 HCPCS codes appear to be reused by the source: 
+
+1. Since the vocabulary release [v20230123](https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20230123_1674510302.000000) 36 HCPCS codes appear to be reused: 
 
 <table>
   <tr>
@@ -36,6 +37,20 @@
    </td>
    <td><strong>New HCPCS name</strong>
    </td>
+   <td><strong>Reused code effective date</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>40217479
+   </td>
+   <td>A4560
+   </td>
+   <td>Pessary
+   </td>
+   <td>Neuromuscular electrical stimulator (nmes), disposable, replacement only
+   </td>
+   <td>2023-04-01
+   </td>
   </tr>
   <tr>
    <td>44782058
@@ -45,6 +60,8 @@
    <td>PET IMAGING PREV PET SINGLE
    </td>
    <td>Patient screened for tobacco use and received tobacco cessation intervention on the date of the encounter or within the previous 12 months (counseling, pharmacotherapy, or both), if identified as a tobacco user
+   </td>
+   <td>2023-01-01
    </td>
   </tr>
   <tr>
@@ -56,6 +73,8 @@
    </td>
    <td>Palliative care services given to patient any time during the measurement period
    </td>
+   <td>2022-01-01
+   </td>
   </tr>
   <tr>
    <td>44782060
@@ -65,6 +84,8 @@
    <td>PET FOLLOW SPECT 78464 SINGL
    </td>
    <td>Two or more antipsychotic prescriptions ordered for patients who had a diagnosis of schizophrenia, schizoaffective disorder, or bipolar disorder on or between january 1 of the year prior to the measurement period and the index prescription start date (ipsd) for antipsychotics
+   </td>
+   <td>2022-01-01
    </td>
   </tr>
   <tr>
@@ -76,6 +97,8 @@
    </td>
    <td>Two or more benzodiazepine prescriptions ordered for patients who had a diagnosis of seizure disorders, rapid eye movement sleep behavior disorder, benzodiazepine withdrawal, ethanol withdrawal, or severe generalized anxiety disorder on or between january 1 of the year prior to the measurement period and the ipsd for benzodiazepines
    </td>
+   <td>2022-01-01
+   </td>
   </tr>
   <tr>
    <td>44782062
@@ -85,6 +108,8 @@
    <td>PET FOLLOW SPECT 76865 SINGL
    </td>
    <td>Patients receiving palliative care during the measurement period
+   </td>
+   <td>2022-01-01
    </td>
   </tr>
   <tr>
@@ -96,6 +121,8 @@
    </td>
    <td>Patient has any emergency department encounter during the performance period with place of service indicator 23
    </td>
+   <td>2022-01-01
+   </td>
   </tr>
   <tr>
    <td>44782064
@@ -105,6 +132,8 @@
    <td>PET FOLLOW CORNRY ANGIO SING
    </td>
    <td>Patient or care partner decline assessment
+   </td>
+   <td>2022-01-01
    </td>
   </tr>
   <tr>
@@ -116,6 +145,8 @@
    </td>
    <td>On date of encounter, patient is not able to participate in assessment or screening, including non-verbal patients, delirious, severely aphasic, severely developmentally delayed, severe visual or hearing impairment and for those patients, no knowledgeable informant available
    </td>
+   <td>2022-01-01
+   </td>
   </tr>
   <tr>
    <td>44782066
@@ -125,6 +156,8 @@
    <td>PET FOLLOW MYOCARD PERF SING
    </td>
    <td>Clinician determines patient does not require referral
+   </td>
+   <td>2022-01-01
    </td>
   </tr>
   <tr>
@@ -136,6 +169,8 @@
    </td>
    <td>Patient not referred, reason not otherwise specified
    </td>
+   <td>2022-01-01
+   </td>
   </tr>
   <tr>
    <td>44782068
@@ -145,6 +180,8 @@
    <td>PET FOLLOW STRESS ECHO SINGL
    </td>
    <td>Patient already receiving physical/occupational/speech/recreational therapy during the measurement period
+   </td>
+   <td>2022-01-01
    </td>
   </tr>
   <tr>
@@ -156,6 +193,8 @@
    </td>
    <td>Patient and/or care partner decline referral
    </td>
+   <td>2022-01-01
+   </td>
   </tr>
   <tr>
    <td>44782070
@@ -165,6 +204,8 @@
    <td>PET FOLLOW VENTRICULOGM SING 
    </td>
    <td>Referral to physical, occupational, speech, or recreational therapy
+   </td>
+   <td>2022-01-01
    </td>
   </tr>
   <tr>
@@ -176,6 +217,8 @@
    </td>
    <td>Patients with mechanical prosthetic heart valve
    </td>
+   <td>2022-01-01
+   </td>
   </tr>
   <tr>
    <td>44782072
@@ -185,6 +228,8 @@
    <td>PET FOLLOWING REST ECG SINGL
    </td>
    <td>Patients with moderate or severe mitral stenosis
+   </td>
+   <td>2022-01-01
    </td>
   </tr>
   <tr>
@@ -196,6 +241,8 @@
    </td>
    <td>Clinical follow-up and mrs score assessed at 90 days following endovascular stroke intervention
    </td>
+   <td>2022-01-01
+   </td>
   </tr>
   <tr>
    <td>44782074
@@ -205,6 +252,8 @@
    <td>PET FOLLOW STRESS ECG SINGL
    </td>
    <td>Clinical follow-up and mrs score not assessed at 90 days following endovascular stroke intervention
+   </td>
+   <td>2022-01-01
    </td>
   </tr>
   <tr>
@@ -216,6 +265,8 @@
    </td>
    <td>Pediatric patient with minor blunt head trauma and pecarn prediction criteria are not assessed
    </td>
+   <td>2022-01-01
+   </td>
   </tr>
   <tr>
    <td>40217731
@@ -225,6 +276,8 @@
    <td>Residual urine by ultrasound
    </td>
    <td>Patients with a catheter that have limited life expectancy
+   </td>
+   <td>2022-01-01
    </td>
   </tr>
   <tr>
@@ -236,6 +289,8 @@
    </td>
    <td>Creation of subcutaneous pocket with insertion of 180 day implantable interstitial glucose sensor, including system activation and patient training
    </td>
+   <td>2023-01-01
+   </td>
   </tr>
   <tr>
    <td>2617387
@@ -245,6 +300,8 @@
    <td>ESRD related svc 2-3mo &lt;2yrs
    </td>
    <td>Removal of implantable interstitial glucose sensor with creation of subcutaneous pocket at different anatomic site and insertion of new 180 day implantable sensor, including system activation
+   </td>
+   <td>2023-01-01
    </td>
   </tr>
   <tr>
@@ -256,6 +313,8 @@
    </td>
    <td>Immunization counseling by a physician or other qualified health care professional when the vaccine(s) is not administered on the same date of service, 5 to 15 mins time (this code is used for medicaid billing purposes)
    </td>
+   <td>2022-05-11
+   </td>
   </tr>
   <tr>
    <td>2617389
@@ -265,6 +324,8 @@
    <td>ESRD related svs 4+mo 2-11yr
    </td>
    <td>Immunization counseling by a physician or other qualified health care professional when the vaccine(s) is not administered on the same date of service,  16-30 mins time (this code is used for medicaid billing purposes)
+   </td>
+   <td>2022-05-11
    </td>
   </tr>
   <tr>
@@ -276,6 +337,8 @@
    </td>
    <td>Immunization counseling by a physician or other qualify  ed health care professional when the vaccine(s) is not administered on the same date of service for ages under 21, 5 to 15 mins time (this code is used for medicaid billing purposes)
    </td>
+   <td>2022-05-11
+   </td>
   </tr>
   <tr>
    <td>2617391
@@ -285,6 +348,8 @@
    <td>ESRD related svs 1 mon 2-11y
    </td>
    <td>Immunization counseling by a physician or other qualified health care professional when  the vaccine(s) is not administered on the same date of service for ages under 21, 16-30 mins time (this code is used for medicaid billing purposes)
+   </td>
+   <td>2022-05-11
    </td>
   </tr>
   <tr>
@@ -296,6 +361,8 @@
    </td>
    <td>Immunization counseling by a physician or other qualified health care professional for covid-19, ages under 21, 16-30 mins time (this code is used for the medicaid early and periodic screening, diagnostic, and treatment benefit (epsdt)
    </td>
+   <td>2022-05-11
+   </td>
   </tr>
   <tr>
    <td>2617393
@@ -305,6 +372,80 @@
    <td>ESRD related svs 2-3mo/12-19
    </td>
    <td>Immunization counseling by a physician or other qualified health care professional for covid-19, ages under 21, 5-15 mins time (this code is used for the medicaid early and periodic screening, diagnostic, and treatment benefit (epsdt)
+   </td>
+   <td>2022-05-11
+   </td>
+  </tr>
+  <tr>
+   <td>2617395
+   </td>
+   <td>G0317
+   </td>
+   <td>END STAGE RENAL DISEASE (ESRD) RELATED SERVICES DURING THE COURSE OF TREATMENT, FOR PATIENTS 20 YEARS OF AGE AND OVER; WITH 4 OR MORE FACE-TO-FACE PHYSICIAN VISITS PER MONTH
+   </td>
+   <td>Prolonged nursing facility evaluation and management service(s) beyond the total time for the primary service (when the primary service has been selected using time on the date of the primary service); each additional 15 minutes by the physician or qualified healthcare professional, with or without direct patient contact (list separately in addition to cpt codes 99306, 99310 for nursing facility evaluation and management services). (do not report g0317 on the same date of service as other prolonged services for evaluation and management 99358, 99359, 99418). (do not report g0317 for any time unit less than 15 minutes)
+   </td>
+   <td>2023-01-01
+   </td>
+  </tr>
+  <tr>
+   <td>2617396
+   </td>
+   <td>G0318
+   </td>
+   <td>END STAGE RENAL DISEASE (ESRD) RELATED SERVICES DURING THE COURSE OF TREATMENT, FOR PATIENTS 20 YEARS OF AGE AND OVER; WITH 2 OR 3 FACE-TO-FACE PHYSICIAN VISITS PER MONTH
+   </td>
+   <td>Prolonged home or residence evaluation and management service(s) beyond the total time for the primary service (when the primary service has been selected using time on the date of the primary service); each additional 15 minutes by the physician or qualified healthcare professional, with or without direct patient contact (list separately in addition to cpt codes 99345, 99350 for home or residence evaluation and management services). (do not report g0318 on the same date of service as other prolonged services for evaluation and management 99358, 99359, 99417). (do not report g0318 for any time unit less than 15 minutes)
+   </td>
+   <td>2023-01-01
+   </td>
+  </tr>
+  <tr>
+   <td>2617398
+   </td>
+   <td>G0320
+   </td>
+   <td>END STAGE RENAL DISEASE (ESRD) RELATED SERVICES FOR HOME DIALYSIS PATIENTS PER FULL MONTH; FOR PATIENTS UNDER TWO YEARS OF AGE TO INCLUDE MONITORING FOR ADEQUACY OF NUTRITION, ASSESSMENT OF GROWTH AND DEVELOPMENT, AND COUNSELING OF PARENTS
+   </td>
+   <td>Home health services furnished using synchronous telemedicine rendered via a real-time two-way audio and video telecommunications system
+   </td>
+   <td>2023-01-01
+   </td>
+  </tr>
+  <tr>
+   <td>2617399
+   </td>
+   <td>G0321
+   </td>
+   <td>END STAGE RENAL DISEASE (ESRD) RELATED SERVICES FOR HOME DIALYSIS PATIENTS PER FULL MONTH; FOR PATIENTS TWO TO ELEVEN YEARS OF AGE TO INCLUDE MONITORING FOR ADEQUACY OF NUTRITION, ASSESSMENT OF GROWTH AND DEVELOPMENT, AND COUNSELING OF PARENTS
+   </td>
+   <td>Home health services furnished using synchronous telemedicine rendered via telephone or other real-time interactive audio-only telecommunications system
+   </td>
+   <td>2023-01-01
+   </td>
+  </tr>
+  <tr>
+   <td>2617400
+   </td>
+   <td>G0322
+   </td>
+   <td>END STAGE RENAL DISEASE (ESRD) RELATED SERVICES FOR HOME DIALYSIS PATIENTS PER FULL MONTH; FOR PATIENTS TWELVE TO NINETEEN YEARS OF AGE TO INCLUDE MONITORING FOR ADEQUACY OF NUTRITION, ASSESSMENT OF GROWTH AND DEVELOPMENT, AND COUNSELING OF PARENTS
+   </td>
+   <td>The collection of physiologic data digitally stored and/or transmitted by the patient to the home health agency (i.e., remote patient monitoring)
+   </td>
+   <td>2023-01-01
+   </td>
+  </tr>
+  <tr>
+   <td>2617401
+   </td>
+   <td>G0323
+   </td>
+   <td>END STAGE RENAL DISEASE (ESRD) RELATED SERVICES FOR HOME DIALYSIS PATIENTS PER FULL MONTH; FOR PATIENTS TWENTY YEARS OF AGE AND OLDER
+   </td>
+   <td>Care management services for behavioral health conditions, at least 20 minutes of clinical psychologist or clinical social worker time, per calendar month. (these services include the following required elements: initial assessment or follow-up monitoring, including the use of applicable validated rating scales; behavioral health care planning in relation to behavioral/psychiatric health problems, including revision for patients who are not progressing or whose status changes; facilitating and coordinating treatment such as psychotherapy, coordination with and/or referral to physicians and practitioners who are authorized by medicare to prescribe medications and furnish e/m services, counseling and/or psychiatric consultation; and continuity of care with a designated member of the care team)
+   </td>
+   <td>2023-01-01
    </td>
   </tr>
   <tr>
@@ -316,21 +457,26 @@
    </td>
    <td>Colorectal cancer screening; blood-based biomarker
    </td>
+   <td>2021-07-01
+   </td>
   </tr>
 </table>
 
 
 Unless the code reuse handling approach is implemented in OMOP, we preserve reused codes with old semantics.
 
-2. The idea about mapping of the concepts associated with death of a patient to the CDM table ‘Death’ is now being discussed in the [Community](https://forums.ohdsi.org/t/death-mapping-to-the-cdm-table/17811) and has not been addressed yet.
 
+
+2. The idea about mapping of the concepts associated with death of a patient to the CDM table ‘Death’ is now being discussed in the [Community](https://forums.ohdsi.org/t/death-mapping-to-the-cdm-table/17811) and has not been addressed yet.
 3. In 2014 concepts belonging to HCPCS Class (which essentially were[ Berenson-Eggers Type of Service (BETOS)](http://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/MedicareFeeforSvcPartsAB/downloads/betosdesccodes.pdf) codes) were dropped from the sources and subsequently deprecated, thus currently HCPCS doesn’t have any internal hierarchy in Athena. The idea is being discussed to use [Restructured BETOS Classification System](https://data.cms.gov/provider-summary-by-type-of-service/provider-service-classifications/restructured-betos-classification-system) for creation of new HCPCS hierarchy.
-4. Our aim is to build a unique hierarchy of Procedures with CPT4/HCPCS concepts being embedded into the hierarchy of SNOMED. This work is being made manually and at the moment is only partially completed:
+4. Our aim is to build a unique hierarchy of Procedures with HCPCS concepts being embedded into the hierarchy of SNOMED/OMOP Extension. This work is being made manually and at the moment is only partially completed:
 
 <table>
   <tr>
    <td>
 <strong>source_vocabulary_id</strong>
+   </td>
+   <td><strong>number of concepts without hierarchical relationships to SNOMED/OMOP Ext</strong>
    </td>
    <td><strong>number of concepts in hierarchy</strong>
    </td>
@@ -338,41 +484,66 @@ Unless the code reuse handling approach is implemented in OMOP, we preserve reus
    </td>
   </tr>
   <tr>
-   <td>CPT4
+   <td rowspan="2" >HCPCS
    </td>
-   <td>9
+   <td rowspan="2" >9366
    </td>
-   <td>OMOP Extension
+   <td rowspan="2" >1426
    </td>
-  </tr>
-  <tr>
-   <td>CPT4
-   </td>
-   <td>631
-   </td>
-   <td>SNOMED
+   <td rowspan="2" >OMOP Extension/SNOMED
    </td>
   </tr>
   <tr>
-   <td>HCPCS
-   </td>
-   <td>10
-   </td>
-   <td>OMOP Extension
-   </td>
-  </tr>
-  <tr>
-   <td>HCPCS
-   </td>
-   <td>1986
-   </td>
-   <td>SNOMED
-   </td>
   </tr>
 </table>
 
 
-5. Currently we have some concerns in building hierarchical relationships between some CPT4/HCPCS concepts which essentially are procedures performed on a cadaver, i.e. organ retrieval operations from cadaver donor, and SNOMED/OMOP Extension. At the moment in SNOMED there is a quite short list of specific concepts for organ-retrieval operations on donor, that’s why some CPT4/HCPCS concepts have become descendants of ordinary organ excision performed without organ-saving technique:
+*This number does not include Modifiers and Classification concepts
+
+
+
+5. HCPCS concepts that represent Medical Specialties are to be mapped to the respective domain and deStandardized.
+6. The problem of CPT4/HCPCS Modifiers reorganization is under [discussion](https://forums.ohdsi.org/t/cpt4-and-hcpcs-procedure-modifiers/5160/11). 
+
+
+## CPT4
+
+
+
+1. Our aim is to build a unique hierarchy of Procedures with CPT4 concepts being embedded into the hierarchy of SNOMED/OMOP Extension. This work is being made manually and at the moment is only partially completed:
+
+<table>
+  <tr>
+   <td>
+<strong>source_vocabulary_id</strong>
+   </td>
+   <td><strong>number of concepts without hierarchical relationships to SNOMED/OMOP Ext*</strong>
+   </td>
+   <td><strong>number of concepts in hierarchy</strong>
+   </td>
+   <td><strong>target_vocabulary_id</strong>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="2" >CPT4
+   </td>
+   <td rowspan="2" >12285
+   </td>
+   <td rowspan="2" >570
+   </td>
+   <td rowspan="2" >OMOP Extension/SNOMED
+   </td>
+  </tr>
+  <tr>
+  </tr>
+</table>
+
+
+*This number does not include Modifiers and Classification concepts 
+
+
+
+2. Currently we have some concerns in building hierarchical relationships between some CPT4 concepts which essentially are procedures performed on a cadaver, i.e. organ retrieval operations from cadaver donor, and SNOMED/OMOP Extension. At the moment there is a quite short list of specific concepts for organ-retrieval operations on donor in SNOMED, that’s why some CPT4 concepts have become descendants of ordinary organ excision performed without organ-saving technique:
 
 <table>
   <tr>
@@ -385,6 +556,8 @@ Unless the code reuse handling approach is implemented in OMOP, we preserve reus
    </td>
    <td>Is a
    </td>
+   <td>4021529
+   </td>
    <td>Abdominal hysterectomy
    </td>
    <td>SNOMED
@@ -392,6 +565,8 @@ Unless the code reuse handling approach is implemented in OMOP, we preserve reus
   </tr>
   <tr>
    <td>Is a
+   </td>
+   <td>606749
    </td>
    <td>Removal of organ from cadaver
    </td>
@@ -402,8 +577,10 @@ Unless the code reuse handling approach is implemented in OMOP, we preserve reus
 
 
 
-Since source concepts are used in health data of a donor, in the course of Data Analysis the question may arise whether the death resulted from the organ excision (e.g. hysterectomy). The idea of hierarchy creation for procedures performed on a cadaver is being discussed, but not implemented yet.
+Since source concepts are used in health data of a donor, in the course of Data Analysis the question may arise whether the death resulted from the organ excision (e.g. hysterectomy). The idea of hierarchy creation for procedures performed on a cadaver is being discussed to allow distinguishing such concepts in the course of Data Analysis.
 
-6. Domains of CPT4 are currently being assigned manually according to the semantics and automatically according to the domains of target Standard concepts that the respective HCPCS concepts are mapped to. This approach leads to imprecise domain assignment. Our aim is to change the logic and assign domains manually to CPT4 Hierarchy Concepts and propagate them down to the descendants and save the domain assignment according to mapping.
 
-7. CPT4/HCPCS concepts that represent Medical Specialties are to be mapped to the respective domain and deStandardized.
+
+3. Domains of CPT4 are currently assigned according to [specific patterns](https://github.com/OHDSI/Vocabulary-v5.0/blob/92c0e60f5290ce6877f32abc66bb96fa77ed3559/CPT4/load_stage.sql#L439), defined with help of regexp expressions, and according to the domains of target Standard concepts that the respective CPT4 concepts are mapped to. This approach leads to imprecise domain assignment. Our aim is to change the logic and assign domains manually to CPT4 Hierarchy Concepts and propagate them down to the descendants and save the domain assignment according to mapping.
+4. CPT4 concepts that represent Medical Specialties are to be mapped to the respective domain and deStandardized.
+5. The problem of CPT4/HCPCS Modifiers reorganization is under [discussion](https://forums.ohdsi.org/t/cpt4-and-hcpcs-procedure-modifiers/5160/11). 
