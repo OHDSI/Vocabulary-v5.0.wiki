@@ -1,25 +1,40 @@
-<p>
-Obsolete (by the source) concepts are usually represented in OMOP vocabularies as deprecated (invalid_reason = ‘D’) and non-standard (standard_concept = NULL). But there are cases when obsolete concepts that cannot be consistently mapped to Standard equivalents still widely persist in the clinical data tables. Since users may need to query them in their studies , there’s a workaround approach applied in OMOP vocabulary system: the concepts turned into Standard and valid, but with the validity end date defined in the past.
-</p>
-<p>
-Concept properties are look like: 
-</p>
-<p>
+Obsolete (by the source) concepts are usually represented in OMOP vocabularies as deprecated (invalid_reason = ‘D’) and non-standard (standard_concept = NULL. But there are cases when obsolete concepts that cannot be consistently mapped to Standard equivalents still widely persist in the clinical data tables. Since users may need to query them in their studies , there’s a workaround approach applied in OMOP vocabulary system: the concepts turned into Standard and valid, but with the validity end date defined in the past.
 
-        standard_concept = ‘S’, 
+Properties of such concepts look like: 
 
-        valid_end_date < current_date,
 
-        invalid_reason IS NULL
-</p>
-<p>
+        standard_concept = ‘S’,
+
+
+        valid_end_date < 2099-12-31,
+
+
+        invalid_reason IS NULL.
+
 In other words, they are so-called 'zombies', 'dead' but 'resurrected' in terms of validity because of the study needs.
-</p>
-<p>
+
 Examples are provided below:
-</p>
+
 
 <table>
+  <tr>
+   <td><strong>concept_id</strong>
+   </td>
+   <td><strong>concept_code</strong>
+   </td>
+   <td><strong>concept_name</strong>
+   </td>
+   <td><strong>concept_class_id</strong>
+   </td>
+   <td><strong>standard_concept</strong>
+   </td>
+   <td><strong>valid_end_date</strong>
+   </td>
+   <td><strong>domain_id</strong>
+   </td>
+   <td><strong>vocabulary_id</strong>
+   </td>
+  </tr>
   <tr>
    <td>42740582
    </td>
@@ -31,7 +46,7 @@ Examples are provided below:
    </td>
    <td>Standard
    </td>
-   <td>Valid
+   <td>2005-01-19
    </td>
    <td>Procedure
    </td>
@@ -49,7 +64,7 @@ Examples are provided below:
    </td>
    <td>Standard
    </td>
-   <td>Valid
+   <td>2001-06-30
    </td>
    <td>Procedure
    </td>
@@ -67,7 +82,7 @@ Examples are provided below:
    </td>
    <td>Standard
    </td>
-   <td>Valid
+   <td>2020-09-30
    </td>
    <td>Procedure
    </td>
@@ -85,7 +100,7 @@ Examples are provided below:
    </td>
    <td>Standard
    </td>
-   <td>Valid
+   <td>2014-09-30
    </td>
    <td>Procedure
    </td>
@@ -95,12 +110,10 @@ Examples are provided below:
 </table>
 
 
-<p>
  
-</p>
-<p>
-As at the <a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20220829_1661776786">v20220909</a> release the number of standard but deprecated (by the source) concepts is following:
-</p>
+
+As at the [v20220829_major](https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20220829_1661776786) release the number of standard but deprecated (by the source) concepts is following:
+
 
 <table>
   <tr>
@@ -140,3 +153,4 @@ As at the <a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v202208
    </td>
   </tr>
 </table>
+
