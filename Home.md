@@ -10,13 +10,15 @@ Standardized Vocabularies are an integral part of the OMOP CDM. This asset is av
 
 ### [General structure and use](wiki/General-Structure-and-Use)
 
+### [The Vocabulary Team & Committee](wiki/The-Vocabulary-Team)
+
+### [Roadmap](wiki/Release-planning---quarterly-updated)
+
+### [Release notes](wiki/Releases)
+
 ### [Vocabularies](wiki/Standardized-Vocabularies)
 
-### [Releases](wiki/Releases)
-
 ### [Vocabulary Statistics](wiki/Vocabulary-Statistics)
-
-### [Release Planning](wiki/Release-planning---quarterly-updated)
 
 ### [Quality Assurance](wiki/Quality_assurance)
 
@@ -30,4 +32,3 @@ Standardized Vocabularies are an integral part of the OMOP CDM. This asset is av
 
 ### [COVID-19 Vocabulary/ETL Instructions](https://github.com/OHDSI/Covid-19/wiki/Release)
 
-### [The Vocabulary Team](wiki/The-Vocabulary-Team)
