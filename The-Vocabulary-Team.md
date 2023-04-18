@@ -5,7 +5,7 @@ Name | github handle | Area of Expertise
 Timur Vakhitov | [hardhouse](https://github.com/hardhouse) | Timur maintains most of the logic that does the heavy lifting in vocabulary source ingestion and technical processing.
 Alexander Davydov | [alexdavv](https://github.com/Alexdavv) | Alex is the Tech Lead of the Vocabulary Group and facilitates as well as reviews most of the conversion processes.
 Oleg Zhuk | [TinyRickC137](https://github.com/TinyRickC137) | Oleg knows the bits and pieces of SNOMED inside out and helps with certain Drug Dictionary sources.
-Maria Khitrun | [m-khitrun](https://github.com/m-khitrun) | Masha works through the various flavors of procedure catalogs and makes them available and mapped.
+Masha Khitrun | [m-khitrun](https://github.com/m-khitrun) | Masha works through the various flavors of procedure catalogs and makes them available and mapped.
 Vlad Korsik | [vladkorsik](https://github.com/vladkorsik) | Vlad is the master of Oncology concepts and takes a fair share in making Genomic vocabularies available.
 Mikita Salavei | [MSalavei](https://github.com/MSalavei) | Mikita has special expertise in the MedDRA classifications and their connections to SNOMED.
 Irina Zherko | [irinazherko](https://github.com/irinazherko) | Irina has picked the conditions as her main field and is maintaining the ICD family of classifications.
