@@ -40,8 +40,17 @@ For all Concepts in a domain, this creates the following logical structure:
 
 ![Concept Structure](https://github.com/OHDSI/Vocabulary-v5.0/blob/master/wiki_imgs/concept_structure.jpg)
 
-Source Concepts are mapped through a mapping (relationship_id "Maps To") to Standard Concepts and these have relationships of various semantic natures to each other. In addition, they have hierarchical relationships to each other and the Classification Concepts, in this case derived from the vocabularies A, B and C. Hierarchical relationships amongst Classification Concepts generally are only happening between Concepts of the same vocabulary.
+Source Concepts are mapped through a mapping to Standard Concepts and these have relationships of various semantic natures to each other. In addition, they have hierarchical relationships to each other and the Classification Concepts, in this case derived from the vocabularies A, B and C. Hierarchical relationships amongst Classification Concepts generally are only happening between Concepts of the same vocabulary.
 
-All concepts are stored in the CONCEPT table, all relationships in the CONCEPT_RELATIONSHIP table and all generation-spanning hierarchical relationships in the CONCEPT_ANCESTOR table. The latter are only defined between Standard and Classification Concepts. Source Concepts **do not participate** in this hierarchical tree structure. Find more details about the vocabulary tables in the [CDM documentation](https://ohdsi.github.io/CommonDataModel/index.html).
+All concepts are stored in the CONCEPT table. Find more details about the vocabulary tables in the [CDM documentation](https://ohdsi.github.io/CommonDataModel/index.html).
 
 The designation of a concept as Standard, Classification or Source depends on the particular concepts in a vocabulary. See the [specifications](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Standardized-Vocabularies) for more details on each vocabulary.
+
+## Relationships
+
+We map the non-standard source concepts to standard ones (relationship_id "Maps to"). Source concepts without clear semantic content or outside the realm of observational research are not mapped. We adopt mappings from external sources or create them de novo. For successful standardization we aim at comprehensive coverage of all source concepts, which is a substantial task of importing, reviewing, modifying, and validating the maps.
+
+We connect standard and classification concepts through polyhierarchies, defined as hierarchical trees allowing for more than one parent per concept. Non-standard concepts **are not included** in hierarchies, even though they may have a hierarchy in their source vocabulary. For example, ICD-10 concepts being all non-standard come with a simple hierarchy, which is not included in our polyhierarchy. On the other hand, standard SNOMED-CT concepts already have an internal hierarchy, to which we append ICD-O-3 concepts, forming a common hierarchical structure for the Condition domain. Like with mapping relationships, we aim at building a comprehensive hierarchical structure, which requires substantial generation, review and validation of hierarchical relationships.
+
+Non-hierarchical (often called “part-of”) relationships are not curated by OHDSI, but may be imported if available from the source vocabulary for convenience. We make no attempt to create a comprehensive semantic knowledgebase of non- mapping or hierarchical relationships between concepts. All relationships are stored in the CONCEPT_RELATIONSHIP and all generation-spanning hierarchical relationships in the CONCEPT_ANCESTOR table, which we build based on the content of CONCEPT_RELATIONSHIP table.
+
