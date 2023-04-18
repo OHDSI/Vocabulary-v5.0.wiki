@@ -1,7 +1,7 @@
 Quick access:
 * [Home](https://github.com/OHDSI/Vocabulary-v5.0/wiki)
 * [Introduction](Introduction)
-* [The Vocabulary Team](The-Vocabulary-Team)
+* [The Vocabulary Team & Committee](The-Vocabulary-Team)
 * [Roadmap](Release-planning---quarterly-updated)
 * [Release notes](Releases)
 * [General structure and use](General-Structure-and-Use)
