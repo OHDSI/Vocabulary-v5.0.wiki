@@ -8,6 +8,8 @@ Standardized Vocabularies are an integral part of the OMOP CDM. This asset is av
 
 ### [Introduction](wiki/Introduction)
 
+### [Glossary](wiki/Glossary)
+
 ### [General structure and use](wiki/General-Structure-and-Use)
 
 ### [The Vocabulary Team & Committee](wiki/The-Vocabulary-Team)
@@ -25,8 +27,6 @@ Standardized Vocabularies are an integral part of the OMOP CDM. This asset is av
 ### [Known Issues in Vocabularies](wiki/Known-Issues-in-Vocabularies)
 
 ### [Maintain your vocabulary](wiki/Maintain-your-vocabulary)
-
-### [Glossary](wiki/Glossary)
 
 ### [Articles](wiki/Articles)
 
