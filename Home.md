@@ -6,29 +6,44 @@ The Standardized Vocabularies contain all of the code sets, terminologies, vocab
 
 Standardized Vocabularies are an integral part of the OMOP CDM. This asset is available for free to anyone and can be downloaded from the [download](https://athena.ohdsi.org/vocabulary/list) page. Unless otherwise specified for a few commercial vocabularies, vocabularies and their concepts are Open Source. Please see [Apache License V2.0](http://www.apache.org/licenses/LICENSE-2.0) for details.
 
+Please refer to the sections below for more information on the corresponding topics. 
+
 ### [Introduction](wiki/Introduction)
+Introduction page brings you to the overview of the Vocabularies principles and history.
 
 ### [Glossary](wiki/Glossary)
+Glossary provides some common terms we use.
 
 ### [General structure and use](wiki/General-Structure-and-Use)
+This page describes the basic elements of the Vocabularies: concepts, relationships and domains.
 
 ### [The Vocabulary Team](wiki/The-Vocabulary-Team)
+Here you can find the the Vocabulary Team members and their areas of expertise.
 
 ### [Roadmap](wiki/Release-planning---quarterly-updated)
+Roadmap page provides an information on upcoming releases and their content.
 
 ### [Release notes](wiki/Releases)
+Release notes (automatically generated) provide information about changes in past releases.
 
 ### [Vocabularies](wiki/Standardized-Vocabularies)
+_This page is under construction. In future it will contain links to documentation on specific vocabularies_
 
 ### [Vocabulary Statistics](wiki/Vocabulary-Statistics)
+This page is a current snapshot of the content of each vocabulary in numbers (domains, classes, relationships).
 
 ### [Quality Assurance](wiki/Quality_assurance)
+_This page is under construction. In future it will contain the information on the quality assurance and quality control procedures in the Vocabularies._
 
 ### [Known Issues in Vocabularies](wiki/Known-Issues-in-Vocabularies)
+Here you can find the information about the known issues in the Vocabularies.
 
 ### [Maintain your vocabulary](wiki/Maintain-your-vocabulary)
+_This page is under construction. In future it will contain guidance on how to maintain and/or contribute your own vocabulary or changes to the existing vocabularies._
 
 ### [Articles](wiki/Articles)
+Articles on specific topics not otherwise classified.
 
 ### [COVID-19 Vocabulary/ETL Instructions](https://github.com/OHDSI/Covid-19/wiki/Release)
+Instructions regarding COVID-19 terms.
 
