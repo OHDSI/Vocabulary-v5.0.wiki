@@ -20,7 +20,7 @@ This page describes the basic elements of the Vocabularies: concepts, relationsh
 ### [The Vocabulary Team](wiki/The-Vocabulary-Team)
 Here you can find the the Vocabulary Team members and their areas of expertise.
 
-### [Roadmap](wiki/Release-planning---quarterly-updated)
+### [Roadmap](wiki/Release-planning)
 Roadmap page provides an information on upcoming releases and their content.
 
 ### [Release notes](wiki/Releases)
