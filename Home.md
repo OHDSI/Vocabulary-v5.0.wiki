@@ -8,6 +8,9 @@ Standardized Vocabularies are an integral part of the OMOP CDM. This asset is av
 
 Please refer to the sections below for more information on the corresponding topics. 
 
+### [News](wiki/News)
+Check out our latest news!
+
 ### [Introduction](wiki/Introduction)
 Introduction page brings you to the overview of the Vocabularies principles and history.
 
