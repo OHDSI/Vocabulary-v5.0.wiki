@@ -30,7 +30,7 @@ Roadmap page provides an information on upcoming releases and their content.
 Release notes (automatically generated) provide information about changes in past releases. "What's New" section provides the most important changes we want to highlight.
 
 ### [Upcoming changes](wiki/Upcoming-changes)
-Upcoming changes in further releases that could affect ETL or studies.
+Upcoming changes in future releases that could affect ETL or studies.
 
 ### [Vocabularies](wiki/Standardized-Vocabularies)
 _This page is under construction. In future it will contain links to documentation on specific vocabularies_
