@@ -27,7 +27,10 @@ Here you can find the the Vocabulary Team members and their areas of expertise.
 Roadmap page provides an information on upcoming releases and their content.
 
 ### [Release notes](wiki/Releases)
-Release notes (automatically generated) provide information about changes in past releases.
+Release notes (automatically generated) provide information about changes in past releases. "What's New" section provides the most important changes we want to highlight.
+
+### [Upcoming changes](wiki/Upcoming-changes)
+Upcoming changes in further releases that could affect ETL or studies.
 
 ### [Vocabularies](wiki/Standardized-Vocabularies)
 _This page is under construction. In future it will contain links to documentation on specific vocabularies_

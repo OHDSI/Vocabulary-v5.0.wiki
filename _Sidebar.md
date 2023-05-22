@@ -6,6 +6,7 @@ Quick access:
 * [The Vocabulary Team](The-Vocabulary-Team)
 * [Roadmap](Release-planning)
 * [Release notes](Releases)
+* [Upcoming changes](Upcoming-changes)
 * [General structure and use](General-Structure-and-Use)
 * [Vocabularies](Standardized-Vocabularies)
 * [Vocabulary Statistics](Vocabulary-Statistics)
