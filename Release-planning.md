@@ -22,7 +22,7 @@ As most of the community members refresh the Vocabularies and the data annually 
 Vocabulary work balances:
 - Routine maintenance,
 - Automation, usually across concepts and vocabularies of one domain at a time (overhauls, machinery improvements, etc.),
-- Process improvement (e.g., external contribution guidelines or version control).
+- Process improvement (e.g., community contribution guidelines or version control).
  
 ### 3. Prioritization based on the needs of the community
  
@@ -69,7 +69,7 @@ Table 1 outlines the vocabularies included in each release as per the roadmap ab
 | RxNorm Extension                          | refresh (Aug 2023 version)                              | Oleg                         |
 | SPL                                       | refresh (Aug 2023 version)                              | Oleg                         |
 | VANDF                                     | refresh (20230306 version)                              | Oleg, Varvara, Timur         |
-| External contribution guidelines (part 1) | coverage of basic use cases                             | Anna, Alex, Christian, Timur |
+| Community contribution guidelines (part 1) | coverage of basic use cases                             | Anna, Alex, Christian, Timur |
 | Vocabulary Quality System (part 1)        | conformance checks publicly available with each release | Alex, Anna, Christian, Timur |
 | **Winter release, February 2024**         |                                                         |                              |
 | CVX                                       | refresh (Summer-Fall 2023 version)                      | Maria, Timur                 |
@@ -93,7 +93,7 @@ Table 1 outlines the vocabularies included in each release as per the roadmap ab
 | ICD10CN (China)                           | mapping improvement                                     |                              |
 | ICD10GM (Germ)                            | refresh (2023 version)                                  |                              |
 | CIM10 (France)                            | refresh (2023 version)                                  |                              |
-| External contribution guidelines (part 2) | coverage of complex use cases                           | Anna, Alex, Christian, Timur |
+| Community contribution guidelines (part 2) | coverage of complex use cases                           | Anna, Alex, Christian, Timur |
 | Vocabulary Quality System (part 2)        | standardized system with more complex assessment        | Alex, Anna, Christian, Timur |
 | **Summer release, August 2024**           |                                                         |                              |
 | ATC                                       | overhaul + refresh (2024 version)                       | Anna, others tbd             |
@@ -170,18 +170,18 @@ Vocabulary-specific overhauls and improvements include:
 
 Process improvement activities include:
 
-### 5.	External contribution guidelines
+### 5.	Community contribution guidelines
  
 We divide the guidelines and processes into two parts with the first part rolled out by August 2023 release and second part rolled out by February 2024.
  
 The first part will handle simple use cases such as changing “Maps to”, changing concept names and domains, adding or deprecating relationships or adding small vocabularies with no internal hierarchy. We will establish the pipeline for incoming requests with clear communication on when they will be incorporated. The pipeline involves submitting a request on GitHub with filled templates that follow stage tables’ structure to facilitate incorporation, instructions on how to fill them and quality assurance checks that need to be performed on the requester side. GitHub requests will facilitate version control and serve for educational purposes for other contributors. We will use existing requests that have not been fulfilled (such as ethnicity codes provided by the Health Equity WG, NIH provider codes and vocabulary, etc.) for dry runs and illustrative purposes.
  
-The second part will target more complex use cases such as adding new vocabularies and changing hierarchies and therefore requires more comprehensive approaches (common development environment, automated scripts for quality assurance, maintenance scripts if applicable) building into a system for external contribution. Potential use cases for dry runs include ICPC2 that consist of adding a vocabulary, new codes and mappings to existing standard concepts.
+The second part will target more complex use cases such as adding new vocabularies and changing hierarchies and therefore requires more comprehensive approaches (common development environment, automated scripts for quality assurance, maintenance scripts if applicable) building into a system for community contribution. Potential use cases for dry runs include ICPC2 that consist of adding a vocabulary, new codes and mappings to existing standard concepts.
  
 
-As we have a standardized system for incorporating drug vocabularies (which, as opposed to other domains, influence standard vocabularies [RxNorm Extension] and therefore require more robust QA), drug vocabularies will be separated into a distinct chapter in the guidelines following the existing guides for external contributors.
+As we have a standardized system for incorporating drug vocabularies (which, as opposed to other domains, influence standard vocabularies [RxNorm Extension] and therefore require more robust QA), drug vocabularies will be separated into a distinct chapter in the guidelines following the existing guides for contributors.
  
-External contribution guidelines will also include the guidance and best practices on how to locally add new concepts (in the form of 2 billion codes) and relationships (in the form of source_to_concept_map or concept_relationship) or modify relationships to enable research in those organizations and teams that require such modifications before they are released.
+Community contribution guidelines will also include the guidance and best practices on how to locally add new concepts (in the form of 2 billion codes) and relationships (in the form of source_to_concept_map or concept_relationship) or modify relationships to enable research in those organizations and teams that require such modifications before they are released.
 
 The guidelines and approaches will be shared with the committee and subsequently with the community for feedback.
 
