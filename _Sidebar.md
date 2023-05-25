@@ -10,6 +10,7 @@ Quick access:
 * [General structure and use](General-Structure-and-Use)
 * [Vocabularies](Standardized-Vocabularies)
 * [Vocabulary Statistics](Vocabulary-Statistics)
+* [Vocabulary development process](Vocabulary-development-process)
 * [Quality Assurance](Quality_assurance)
 * [Known Issues in Vocabularies](Known-Issues-in-Vocabularies)
 * [Maintain your vocabulary](Maintain-your-vocabulary)
