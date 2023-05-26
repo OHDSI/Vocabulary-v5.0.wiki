@@ -23,6 +23,9 @@ This page describes the basic elements of the Vocabularies: concepts, relationsh
 ### [The Vocabulary Team](wiki/The-Vocabulary-Team)
 Here you can find the the Vocabulary Team members and their areas of expertise.
 
+### [Community contribution](wiki/Community-contribution)
+_This page is under construction. In future it will contain guidance on how to maintain and/or contribute your own vocabulary or changes to the existing vocabularies._
+
 ### [Roadmap](wiki/Release-planning)
 Roadmap page provides an information on upcoming releases and their content.
 
@@ -44,8 +47,6 @@ _This page is under construction. In future it will contain the information on t
 ### [Known Issues in Vocabularies](wiki/Known-Issues-in-Vocabularies)
 Here you can find the information about the known issues in the Vocabularies.
 
-### [Maintain your vocabulary](wiki/Maintain-your-vocabulary)
-_This page is under construction. In future it will contain guidance on how to maintain and/or contribute your own vocabulary or changes to the existing vocabularies._
 
 ### [Articles](wiki/Articles)
 Articles on specific topics not otherwise classified.
