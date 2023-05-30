@@ -230,16 +230,14 @@ Concept_id for event fields should be selected depending on the mapping of NAACC
 	Our team continues remapping of smoking-related concepts to the OMOP Extension vocabulary. During our <a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20230116_1673879193.000000">last major release</a>, we created a set of OMOP Extension concepts to accompany the ETL <a href="https://forums.ohdsi.org/t/2022-us-symposium-65-smoking-conventions/17500?u=zhuk">Smoking convention</a>. The progress can be tracked <a href="https://forums.ohdsi.org/t/2022-us-symposium-65-smoking-conventions/17500/12">here</a> on the OHDSI Forum.
 </p>
 <p>
-During this release we will focus on remapping of SNOMED concepts. It means that the smoking-related SNOMED terms themselves and other non-standard vocabularies that are currently mapped to those, will be mapped to new OMOP Extension concepts. These vocabularies include MedDRA, HCPCS, CPT4, CIEL and others.
-</p>
-<p>
-Any other standard smoking-related concepts will also be remapped to new OMOP Extension concepts. The only exception is survey-like (question-answer type) data, such as LOINC. The mapping of this type of data is unlikely possible before the introduction of a <a href="https://forums.ohdsi.org/t/wide-mapping-table-in-vocabulary-problems-with-relationship/11469/26">wide mapping table</a>.
-</p>
-<p>
+During this release we will focus on remapping of SNOMED concepts: the smoking-related SNOMED terms will be mapped to new OMOP Extension concepts.
 These changes affect smoking-related concept sets and cohorts built on currently standard SNOMED concepts. Briefly, The top concept of hierarchy is <a href="https://athena.ohdsi.org/search-terms/terms/903652">Findings of tobacco or its derivatives use or exposure</a>. Tobacco users are now defined according to the type of the product they use (Smokeless, Electronic, Cigarettes, Cigars, etc.), while cigarette smokers are also classified according to the severity of smoking (Trivial, Light, Moderate, Heavy, Very heavy). <a href="https://athena.ohdsi.org/search-terms/terms/903650">Cigarette pack-years smoked during life</a> concept is intended to capture the cumulative consumption of cigarettes.
 </p>
 <p>
-Please note that in some cases post-coordination in <a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Pre--and-Post-coordination-Modeling">data modeling</a> may be changed to pre-coordination and vice versa. These may significantly affect ETL process through the source_to_concept_map table.
+Note 1: these changes do not concern the concepts that are adjacent to smoking (for example, Nicotine dependence). If you use such concepts to approximate smoking you will continue to do so.
+</p>
+<p>
+Note 2: in some cases post-coordination in <a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Pre--and-Post-coordination-Modeling">data modeling</a> may be changed to pre-coordination and vice versa. These may significantly affect ETL process through the source_to_concept_map table.
 </p>
 
 <table>
