@@ -30,6 +30,7 @@ All CVX concepts are in the “Drug” domain.
 Two types of concept classes are used in CVX vocabulary:
 - CVX
 - Vaccine Group
+
 This concept class demonstrates how a collection of related vaccines can be grouped together as a vaccine family or group. Such groups comprise several individual vaccines, each designed to effectively combat specific diseases. 
 
 ## Concept Relationships
