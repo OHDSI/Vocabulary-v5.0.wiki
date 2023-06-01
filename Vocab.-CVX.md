@@ -24,16 +24,20 @@ Concept codes are taken from the "CVX Code".
 - If a CVX concept does not have a standard equivalent in “RxNorm”, it is considered to be Standard.
 
 ### Domains
-The majority of CVX concepts are in the “Drug” domain. Only “Tuberculin skin test”-related CVX concepts have the domain of ‘Measurement’ 
+All CVX concepts are in the “Drug” domain. 
 
 ### Concept Classes
-All CVX concepts have a Concept Class of “CVX”. 
+Two types of concept classes are used in CVX vocabulary:
+- CVX
+- Vaccine Group
+This concept class demonstrates how a collection of related vaccines can be grouped together as a vaccine family or group. Such groups comprise several individual vaccines, each designed to effectively combat specific diseases. 
 
 ## Concept Relationships
-
+- ‘CVX - RxNorm’ relationships are not equal to the ‘Maps to’ relationships and were added only for reference. We build these relationships based on [the National Library of Medicine (NLM) Website data](https://www.nlm.nih.gov/research/umls/rxnorm/docs/rxnormfiles.html). One concept may have several ‘CVX - RxNorm’ links. 
+- ‘Has vaccine group’ relationships are created based on [‘Mapping CVX to Vaccine Groups’ table](https://www2a.cdc.gov/vaccines/iis/iisstandards/vaccines.asp?rpt=vg). Vaccine group or vaccine family includes multiple individual vaccines that can be used against particular diseases.
 
 ### Hierarchy
-
+There are no hierarchical relationships in CVX vocabulary.
 
 ## Instructions for ETL
 
