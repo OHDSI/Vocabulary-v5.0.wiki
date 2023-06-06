@@ -122,11 +122,7 @@ Table 1 outlines the vocabularies included in each release as per the roadmap ab
 &nbsp;
 
 ## Improvement activities 
-
-
 Vocabulary-specific overhauls and improvements include:
-
-&nbsp;
 
 ### 1. SNOMED overhaul
 
