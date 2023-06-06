@@ -24,7 +24,7 @@ This page describes the basic elements of the Vocabularies: concepts, relationsh
 Here you can find the the Vocabulary Team members and their areas of expertise.
 
 ### [Community contribution](wiki/Community-contribution)
-_This page is under construction. In future it will contain guidance on how to maintain and/or contribute your own vocabulary or changes to the existing vocabularies._
+This page provides an overview of how you can incorporate you content in the OHDSI vocabularies. Currently contains the information for Part I, non-drug vocabularies.
 
 ### [Roadmap](wiki/Release-planning)
 Roadmap page provides an information on upcoming releases and their content.
