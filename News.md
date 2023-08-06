@@ -1,3 +1,16 @@
+## August 2023
+
+We added guidelines for drug vocabulary development and/or mapping [here](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Community-contribution-guidelines:-drug-vocabularies). It can be used to incorporate new drug vocabularies into the OHDSI Vocabularies or mapping them to standard concepts locally in a systematic fashion.
+
+## July 2023
+
+### Vocabulary WG
+
+Check out our recent Vocabulary WG call with Polina Talapova talking about efforts on aligning SNOMED CT and LOINC in Measurement domain. Slides and recording can be assessed in Teams Vocabulary channel in CDM WG. Workgroup can be joined [here](https://forms.office.com/Pages/ResponsePage.aspx?id=lAAPoyCRq0q6TOVQkCOy1ZyG6Ud_r2tKuS0HcGnqiQZUOVJFUzBFWE1aSVlLN0ozR01MUVQ4T0RGNyQlQCN0PWcu). 
+
+### Community Contribution
+
+We collected several community contributions throughout June: adding non-standard vocabularies, modifying existing mappings and adding new concepts to the existing vocabulary. You can check the contributions in the GitHub issues using the corresponding tag.
 
 ## June 2023
 
