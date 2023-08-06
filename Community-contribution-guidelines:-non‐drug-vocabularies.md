@@ -3,7 +3,7 @@
 
 This document is intended to be used for contributing content to the OHDSI Standardized Vocabularies excluding drug vocabularies.
 
-_Authors (in alphabetical order):_ Alexander Davydov, Vlad Korsik, Anna Ostropolets, Christian Reich, Timur Vakhitov, Oleg Zhuk 
+_Authors:_ Anna Ostropolets, Alexander Davydov, Oleg Zhuk, Vlad Korsik, Timur Vakhitov, Christian Reich
 
 _Version:_ 1.0 
 
