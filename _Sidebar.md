@@ -12,7 +12,7 @@ Quick access:
 * [Vocabularies](Standardized-Vocabularies)
 * [Vocabulary Statistics](Vocabulary-Statistics)
 * [Vocabulary development process](Vocabulary-development-process)
-* [Quality Assurance](Quality_assurance)
+* [Quality Assurance and Control](Quality-assurance-and-control)
 * [Known Issues in Vocabularies](Known-Issues-in-Vocabularies)
 * [Articles](Articles)
 * [COVID-19 Vocabulary/ETL Instructions](https://github.com/OHDSI/Covid-19/wiki/Release)
