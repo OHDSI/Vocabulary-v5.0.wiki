@@ -1,6 +1,6 @@
 
 
-Vocabularies enter the overall Standardized Vocabulary system through a process called "Refresh". Even the initial introduction of a vocabulary is treated as a Refresh, except against an empty prior version. The Refresh introduces new or modifies existing records in the CONCEPT, CONCEPT_SYNONYM and CONCEPT_RELATIONSHIP tables. Other vocabulary tables such as VOCABULARY, RELATIONSHIP, CONCEPT_CLASS etc. are not handled through this process, they are maintained manually. Any refresh is accompanied by the quality assurance and control procedures (more detailed description TBD)> .
+Vocabularies enter the overall Standardized Vocabulary system through a process called "Refresh". Even the initial introduction of a vocabulary is treated as a Refresh, except against an empty prior version. The Refresh introduces new or modifies existing records in the CONCEPT, CONCEPT_SYNONYM and CONCEPT_RELATIONSHIP tables. Other vocabulary tables such as VOCABULARY, RELATIONSHIP, CONCEPT_CLASS etc. are not handled through this process, they are maintained manually. Any refresh is accompanied by the [quality assurance and control procedures](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Quality-assurance-and-control).
 
 
 Refreshing the Vocabularies and producing a new version consists of three steps:
