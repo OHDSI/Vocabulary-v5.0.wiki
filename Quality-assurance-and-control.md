@@ -1,6 +1,4 @@
 
-# Quality management
-
 This document summarizes the current quality assurance and control process for vocabulary. 
 
 _Authors_: Christian Reich, Anna Ostropolets, Alexander Davydov
