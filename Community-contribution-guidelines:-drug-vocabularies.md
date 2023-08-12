@@ -1,4 +1,3 @@
-# Community contribution guidelines: drug vocabularies
 
 This document is intended to be used for custom drug vocabulary **development** or **mapping**.
 
