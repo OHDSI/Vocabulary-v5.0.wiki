@@ -1,5 +1,3 @@
-# Community contribution guidelines: non-drug vocabularies
-
 
 This document is intended to be used for contributing content to the OHDSI Standardized Vocabularies excluding drug vocabularies.
 
