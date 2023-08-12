@@ -41,8 +41,8 @@ _This page is under construction. In future it will contain links to documentati
 ### [Vocabulary Statistics](wiki/Vocabulary-Statistics)
 This page is a current snapshot of the content of each vocabulary in numbers (domains, classes, relationships).
 
-### [Quality Assurance](wiki/Quality_assurance)
-_This page is under construction. In future it will contain the information on the quality assurance and quality control procedures in the Vocabularies._
+### [Quality Assurance and Control](wiki/Quality-assurance-and-control)
+This page contains the information on the quality assurance and quality control procedures in the Vocabularies.
 
 ### [Known Issues in Vocabularies](wiki/Known-Issues-in-Vocabularies)
 Here you can find the information about the known issues in the Vocabularies.
