@@ -1,4 +1,4 @@
-# ![OHDSI logo](https://ohdsi.github.io/CommonDataModel/ohdsi40x40.png)  OMOP Standardized Vocabularies
+# ![OHDSI logo](https://ohdsi.github.io/CommonDataModel/ohdsi40x40.png)  OHDSI Standardized Vocabularies
 The Standardized Vocabularies contain all of the code sets, terminologies, vocabularies, nomenclatures, lexicons, thesauri, ontologies, taxonomies, classifications, abstractions, and other such data that are needed for:
 * Generation of the transformed (i.e., standardized) data from the raw source dataset into the OMOP CDM,
 * Searching, querying and extraction of the transformed data, and browsing and navigating the hierarchies of classes and abstractions inherent in the transformed data, and 
@@ -17,22 +17,22 @@ Introduction page brings you to the overview of the Vocabularies principles and 
 ### [Glossary](wiki/Glossary)
 Glossary provides some common terms we use.
 
-### [General structure and use](wiki/General-Structure-and-Use)
+### [General Structure and Use](wiki/General-Structure-and-Use)
 This page describes the basic elements of the Vocabularies: concepts, relationships and domains.
 
 ### [The Vocabulary Team](wiki/The-Vocabulary-Team)
 Here you can find the the Vocabulary Team members and their areas of expertise.
 
-### [Community contribution](wiki/Community-contribution)
+### [Community Contribution](wiki/Community-contribution)
 This page provides an overview of how you can incorporate you content in the OHDSI vocabularies. Currently contains the information for Part I, non-drug vocabularies and drug vocabularies.
 
 ### [Roadmap](wiki/Release-planning)
 Roadmap page provides an information on upcoming releases and their content.
 
-### [Release notes](wiki/Releases)
+### [Release Notes](wiki/Releases)
 Release notes (automatically generated) provide information about changes in past releases. "What's New" section provides the most important changes we want to highlight.
 
-### [Upcoming changes](wiki/Upcoming-changes)
+### [Upcoming Changes](wiki/Upcoming-changes)
 Upcoming changes in future releases that could affect ETL or studies.
 
 ### [Vocabularies](wiki/Standardized-Vocabularies)
@@ -46,7 +46,6 @@ This page contains the information on the quality assurance and quality control 
 
 ### [Known Issues in Vocabularies](wiki/Known-Issues-in-Vocabularies)
 Here you can find the information about the known issues in the Vocabularies.
-
 
 ### [Articles](wiki/Articles)
 Articles on specific topics not otherwise classified.
