@@ -1,3 +1,108 @@
+
+
+<h1><strong>2023 August Release</strong></h1>
+
+
+<h3><strong>VANDF</strong></h3>
+
+
+<p>
+In this release, we are refreshing VANDF and VA Class vocabularies - Veterans Health Administration National Drug File, one of RxNorm source vocabularies. 
+</p>
+<p>
+We are completely changing the logic of the domain assignment. Previously, all of the concepts within VANDF vocabulary were considered drugs, even though they did not qualify as drugs in OHDSI. Currently, we are using hierarchical relationships with VA Class vocabulary to assign domains correctly.
+</p>
+<h3><strong>LOINC</strong></h3>
+
+
+<p>
+LOINC vocabulary has been updated with its 2.74 Feb 2023 version. <br><br>COVID-2019-related lab tests were included in the hierarchy of <a href="https://athena.ohdsi.org/search-terms/terms/756055">Measurement of Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)</a>.
+</p>
+<p>
+We detected and fixed the problem of LOINC - SNOMED hierarchy. Some LOINC concepts had multiple ancestors in SNOMED, which were ancestors and descendants of each other:<br>
+</p>
+
+<table>
+  <tr>
+   <td>
+   </td>
+   <td><strong>concept_code</strong>
+   </td>
+   <td><strong>concept_name</strong>
+   </td>
+   <td><strong>relationship_id</strong>
+   </td>
+   <td><strong>concept_code</strong>
+   </td>
+   <td><strong>concept_name</strong>
+   </td>
+  </tr>
+  <tr>
+   <td rowspan="3" ><strong>Before</strong>
+   </td>
+   <td>12849-6
+   </td>
+   <td>Protein [Mass/volume] in Peritoneal dialysis fluid --7th specimen
+   </td>
+   <td>Is a
+   </td>
+   <td>74040009
+   </td>
+   <td>Protein measurement
+   </td>
+  </tr>
+  <tr>
+   <td>12849-6
+   </td>
+   <td>Protein [Mass/volume] in Peritoneal dialysis fluid --7th specimen
+   </td>
+   <td>Is a
+   </td>
+   <td>166776003
+   </td>
+   <td>Serum/plasma protein test (descendant of Protein measurement)
+   </td>
+  </tr>
+  <tr>
+   <td>12849-6
+   </td>
+   <td>Protein [Mass/volume] in Peritoneal dialysis fluid --7th specimen
+   </td>
+   <td>Is a
+   </td>
+   <td>166809004
+   </td>
+   <td>Electrophoresis: paraprotein  (descendant of Protein measurement)
+   </td>
+  </tr>
+  <tr>
+   <td><strong>After</strong>
+   </td>
+   <td>12849-6
+   </td>
+   <td>Protein [Mass/volume] in Peritoneal dialysis fluid --7th specimen
+   </td>
+   <td>Is a
+   </td>
+   <td>74040009
+   </td>
+   <td>Protein measurement
+   </td>
+  </tr>
+</table>
+
+
+<h3><strong>CPT4</strong></h3>
+
+
+
+In the course of the <a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20230116_1673879193.000000">v20230116_major</a> release, a bunch of CPT4 concepts that carry the semantics of visits were de-standardized and mapped to standard concepts in the Visit domain and changed their domain according to the mapping. These domain changes caused a lot of difficulties in the ETL processes because CPT4 codes are not routinely used for creating visit records.  
+
+The Vocabulary team considered the Community’s opinion (as per discussions on the OHDSI Forums and CDM WG), and are rolling back the domain changes in the upcoming August release. Also, we are preserving the mapping of these codes to the standard concepts in the Visit domain as they still carry the semantics of visits.
+
+Equivalence relationships between CPT4 and SNOMED ( 'CPT4 - SNOMED cat' and 'CPT4 - SNOMED eq') are created using the inter-vocabulary synonymous and  categorical relationships present in the UMLS source, respectively. In the scope of this release, 2163 such links are added. Upon adding a new target concept to the UMLS source we are deprecating the previous link of equivalence for the respective CPT4 concept.
+
+
 <h1><strong>2023 May Release</strong></h1>
 
 
