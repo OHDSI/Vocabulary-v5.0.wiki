@@ -32,8 +32,7 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [*COSMIC](Vocab.-COSMIC) | Catalogue of Somatic Mutations in Cancer (Sanger Institute) | on hold |
 | [*Cost](Vocab.-Cost) | OMOP Cost | on demand |
 | [*Cost Type](Vocab.-Cost_Type) | OMOP Cost Type | retired | support not needed |
-| [CPT4](Vocab.-CPT4) | Current Procedural Terminology version 4 (AMA) | August 2023, August 2024
-| Masha Khitrun |
+| [CPT4](Vocab.-CPT4) | Current Procedural Terminology version 4 (AMA) | August 2023, August 2024 | Masha Khitrun |
 | [*CTD](Vocab.-CTD) | Comparative Toxicogenomic Database (NCSU) | on demand |
 | [Currency](Vocab.-Currency) | International Currency Symbol (ISO 4217) | on demand | support not needed |
 | [CVX](Vocab.-CVX) | CDC Vaccine Administered CVX (NCIRD) | August 2023, February 2024, August 2024 | Maria Rogozhkina | 
@@ -61,8 +60,7 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [HCPCS](Vocab.-HCPCS) | Healthcare Common Procedure Coding System (CMS) | February 2024, August 2024 | Masha Khitrun |
 | [HemOnc](Vocab.-HemOnc) | HemOnc (hemonc.org) | on demand |
 | [*HES Specialty](Vocab.-HES_Specialty) | Hospital Episode Statistics Specialty (NHS) | on demand |
-| [ICD10](Vocab.-ICD10) | International Classification of Diseases, Tenth Revision (WHO) | February 2024, August 2024
- | Irina Zherko |
+| [ICD10](Vocab.-ICD10) | International Classification of Diseases, Tenth Revision (WHO) | February 2024, August 2024 | Irina Zherko |
 | [ICD10CM](Vocab.-ICD10CM) | International Classification of Diseases, Tenth Revision, Clinical Modification (NCHS) | February 2024, August 2024 | Irina Zherko |
 | [ICD10CN](Vocab.-ICD10CN) | International Classification of Diseases, Tenth Revision, Chinese Edition (CAMS) | February 2024, August 2024 | Irina Zherko |
 | [ICD10GM](Vocab.-ICD10GM) | International Classification of Diseases, Tenth Revision, German Edition | February 2024, August 2024 | Irina Zherko |
@@ -95,8 +93,7 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [NAACCR](Vocab.-NAACCR) | Data Standards & Data Dictionary Volume II (NAACCR) | on demand |Vlad Korsik |
 | [NCCD](Vocab.-NCCD) | Normalized Chinese Clinical Drug knowledge base (UTHealth) | on demand |
 | [*NCIt](Vocab.-NCIt) | NCI Thesaurus (NCI) | on demand |
-| [NDC](Vocab.-NDC) | National Drug Code (FDA and manufacturers) | August 2023, February 2024, August 2024
- |  Oleg Zhuk |
+| [NDC](Vocab.-NDC) | National Drug Code (FDA and manufacturers) | August 2023, February 2024, August 2024 |  Oleg Zhuk |
 | [*NDFRT](Vocab.-NDFRT) | National Drug File - Reference Terminology (VA) | on demand |
 | [*Nebraska Lexicon](Vocab.-Nebraska_Lexicon) | Nebraska Lexicon (UNMC) | on demand |
 | [*NFC](Vocab.-NFC) | New Form Code (EphMRA) | on demand |
