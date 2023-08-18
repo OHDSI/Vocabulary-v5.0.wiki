@@ -1,8 +1,16 @@
 ## August 2023
 
+### August release
+
+Please check out our [Upcoming changes](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Upcoming-changes) section to learn about what will be implemented in the upcoming August release.
+
+### Community Contribution
+
 We added guidelines for drug vocabulary development and/or mapping [here](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Community-contribution-guidelines:-drug-vocabularies). It can be used to incorporate new drug vocabularies into the OHDSI Vocabularies or mapping them to standard concepts locally in a systematic fashion.
 
-Additionally, you can check out a detailed description of the current quality management procedures performed at each release [here](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Quality-assurance-and-control). 
+### Quality Management
+
+You can check out a detailed description of the current quality management procedures performed at each release [here](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Quality-assurance-and-control). 
 
 ## July 2023
 
