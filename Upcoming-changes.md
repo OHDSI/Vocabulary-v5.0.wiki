@@ -16,10 +16,12 @@ We are completely changing the logic of the domain assignment. Previously, all o
 
 
 <p>
-LOINC vocabulary has been updated with its 2.74 Feb 2023 version. <br><br>COVID-2019-related lab tests were included in the hierarchy of <a href="https://athena.ohdsi.org/search-terms/terms/756055">Measurement of Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)</a>.
+LOINC vocabulary will be updated with its 2.74 Feb 2023 version.
+
+More COVID-2019-related lab tests will be included in the hierarchy of <a href="https://athena.ohdsi.org/search-terms/terms/756055">Measurement of Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)</a>.
 </p>
 <p>
-We detected and fixed the problem of LOINC - SNOMED hierarchy. Some LOINC concepts had multiple ancestors in SNOMED, which were ancestors and descendants of each other:<br>
+We detected and will fix the problem of LOINC - SNOMED hierarchy during the upcoming release. Some LOINC concepts had multiple ancestors in SNOMED, which are ancestors and descendants of each other:<br>
 </p>
 
 <table>
