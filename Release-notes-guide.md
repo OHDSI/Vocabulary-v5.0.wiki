@@ -1,0 +1,1 @@
+This [guide](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Releases) can provide you more background on how to read the release notes.
