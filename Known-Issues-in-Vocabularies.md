@@ -5,7 +5,7 @@
 
 ## **ICD family vocabulary**
 
-1. Mapping reuse logic among different ICD family vocabularies is corrupted. It leads to occasional different mapping of the same codes among different vocabularies. This will be fixed with an implementation of the CDE (common data environment) for ICD vocabulary family.
+1. Mapping reuse logic among different ICD family vocabularies is corrupted. It leads to occasional different mapping of the same codes among different vocabularies. This will be fixed with an implementation of the CDE (common data environment) for the ICD vocabulary family.
 
 
 ## **SNOMED**
@@ -14,9 +14,9 @@
 
 2. A [substantial part of concepts](https://github.com/OHDSI/Vocabulary-v5.0/blob/bdae92acd0c3eae7e7d81bcdc42ad290937b9aaf/working/manual_checks_after_generic.sql#L406) with replacement relationships ("Concept replaced by", "Concept same_as to", "Concept alt_to to", "Concept was_a to") do not have valid "Maps to" relationships. A possible reason is a wrong location of the "AddFreshMapsTo" function in the load_stages or conflicting function vs load_stage logic.
 
-3. In the [v20220829_major](https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20220829_1661776786) release, we revoked the "Concept poss_eq to" (Inactive possibly equivalent to active) from the list of replacement relationships. It means that "Maps to" relationships will no longer be automatically constructed based on "Concept poss_eq to". This [decision was taken](https://forums.ohdsi.org/t/confused-by-select-from-concept-synonym-where-concept-id-40355052/12863) based on multiple erroneous "Maps to" relationships, previously built from "Concept poss_eq to" (because in many cases one from many was chosen randomly). Also, we allowed 1-to-many linkage for the "Concept poss_eq to" relationship so that multiple relationships that are provided by the source will be included to the concept_relationship table, e.g. "[Integument anomalies: [ichthyosis congenita] or [Darier's] or [keratosis follicularis] or [Meige's] or [Milroy's] or [Mongolian spots] or [pseudoxanthoma elasticum] or [congenital NOS]](https://athena.ohdsi.org/search-terms/terms/40355052)" concept has [7 such links](https://github.com/OHDSI/Vocabulary-v5.0/issues/440). All historical "Maps to" relationships that were build based on "Concept poss_eq to" are preserved for now but will be tagged for removal in a later clean-up job.
+3. In the [v20220829_major](https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20220829_1661776786) release, we revoked the "Concept poss_eq to" (Inactive possibly equivalent to active) from the list of replacement relationships. It means that "Maps to" relationships will no longer be automatically constructed based on "Concept poss_eq to". This [decision was taken](https://forums.ohdsi.org/t/confused-by-select-from-concept-synonym-where-concept-id-40355052/12863) based on multiple erroneous "Maps to" relationships, previously built from "Concept poss_eq to" (because in many cases one from many was chosen randomly). Also, we allowed 1-to-many linkage for the "Concept poss_eq to" relationship so that multiple relationships that are provided by the source will be included in the concept_relationship table, e.g. "[Integument anomalies: [ichthyosis congenita] or [Darier's] or [keratosis follicularis] or [Meige's] or [Milroy's] or [Mongolian spots] or [pseudoxanthoma elasticum] or [congenital NOS]](https://athena.ohdsi.org/search-terms/terms/40355052)" concept has [7 such links](https://github.com/OHDSI/Vocabulary-v5.0/issues/440). All historical "Maps to" relationships that were build based on "Concept poss_eq to" are preserved for now but will be tagged for removal in a later clean-up job.
 
-4. In deStandardization/mapping of historical and vaccine administration concepts (and probably some other groups) we've missed a small part of them. It mostly happens due to discrepancies in hierarchy (most of the concepts derive from a single ancestor within a group, but a small portion of them are floating in SNOMED without a good hierarchy and should be pulled out manually, which inevitably results in missing concepts).
+4. We've missed a small part of the deStandardization/mapping of historical and vaccine administration concepts (and probably some other groups). It mostly happens due to discrepancies in the hierarchy (most of the concepts derive from a single ancestor within a group, but a small portion of them are floating in SNOMED without a good hierarchy and should be pulled out manually, which inevitably results in missing concepts).
 
 
 
@@ -24,7 +24,9 @@
 
 
 
-1. Since the vocabulary release [v20230123](https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20230123_1674510302.000000) 36 HCPCS codes appear to be reused: 
+1. Since the vocabulary release [v20230123](https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20230123_1674510302.000000) 37 HCPCS codes appear to be reused: 
+<details>
+<summary>The list of the reused concepts</summary>
 
 <table>
   <tr>
@@ -41,6 +43,17 @@
    </td>
   </tr>
   <tr>
+   <td>40664450
+   </td>
+   <td>CS
+   </td>
+   <td>Item or service related, in whole or in part, to an illness, injury, or condition that was caused by or exacerbated by the effects, direct or indirect, of the 2010 oil spill in the gulf of mexico, including but not limited to subsequent clean-up activi...
+   </td>
+   <td>Cost-sharing waived for specified covid-19 testing-related services that result in and order for or administration of a covid-19 test and/or used for cost-sharing waived preventive services furnished via telehealth in rural health clinics and federally qualified health centers during the covid-19 public health emergency
+   </td>
+   <td>2020-03-01
+   </td>
+  </tr>
    <td>40217479
    </td>
    <td>A4560
@@ -374,6 +387,17 @@
    <td>Immunization counseling by a physician or other qualified health care professional for covid-19, ages under 21, 5-15 mins time (this code is used for the medicaid early and periodic screening, diagnostic, and treatment benefit (epsdt)
    </td>
    <td>2022-05-11
+  <tr>
+   </td>
+   <td>2617394
+   </td>
+   <td>G0316
+   </td>
+   <td>ESRD related svs 1vis/12-19y
+   </td>
+   <td>Prolonged hospital inpatient or observation care evaluation and management service(s) beyond the total time for the primary service (when the primary service has been selected using time on the date of the primary service); each additional 15 minutes by the physician or qualified healthcare professional, with or without direct patient contact (list separately in addition to cpt codes 99223, 99233, and 99236 for hospital inpatient or observation care evaluation and management services). (do not report g0316 on the same date of service as other prolonged services for evaluation and management 99358, 99359, 99418, 99415, 99416). (do not report g0316 for any time unit less than 15 minutes)
+   </td>
+   <td>2023-01-01
    </td>
   </tr>
   <tr>
@@ -461,14 +485,14 @@
    </td>
   </tr>
 </table>
-
+</details>
 
 Unless the code reuse handling approach is implemented in OMOP, we preserve reused codes with old semantics.
 
 
 
-2. The idea about mapping of the concepts associated with death of a patient to the CDM table ‘Death’ is now being discussed in the [Community](https://forums.ohdsi.org/t/death-mapping-to-the-cdm-table/17811) and has not been addressed yet.
-3. In 2014 concepts belonging to HCPCS Class (which essentially were[ Berenson-Eggers Type of Service (BETOS)](http://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/MedicareFeeforSvcPartsAB/downloads/betosdesccodes.pdf) codes) were dropped from the sources and subsequently deprecated, thus currently HCPCS doesn’t have any internal hierarchy in Athena. The idea is being discussed to use [Restructured BETOS Classification System](https://data.cms.gov/provider-summary-by-type-of-service/provider-service-classifications/restructured-betos-classification-system) for creation of new HCPCS hierarchy.
+2. The idea of mapping the concepts associated with death of a patient to the CDM table ‘Death’ is now being discussed in the [Community](https://forums.ohdsi.org/t/death-mapping-to-the-cdm-table/17811) and has not been addressed yet.
+3. In 2014 concepts belonging to HCPCS Class (which essentially were[ Berenson-Eggers Type of Service (BETOS)](http://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/MedicareFeeforSvcPartsAB/downloads/betosdesccodes.pdf) codes) were dropped from the sources and subsequently deprecated, thus currently HCPCS doesn’t have any internal hierarchy in Athena. The idea is being discussed to use [Restructured BETOS Classification System](https://data.cms.gov/provider-summary-by-type-of-service/provider-service-classifications/restructured-betos-classification-system) for the creation of a new HCPCS hierarchy.
 4. Our aim is to build a unique hierarchy of Procedures with HCPCS concepts being embedded into the hierarchy of SNOMED/OMOP Extension. This work is being made manually and at the moment is only partially completed:
 
 <table>
@@ -527,9 +551,9 @@ Unless the code reuse handling approach is implemented in OMOP, we preserve reus
   <tr>
    <td rowspan="2" >CPT4
    </td>
-   <td rowspan="2" >12285
+   <td rowspan="2" >100
    </td>
-   <td rowspan="2" >570
+   <td rowspan="2" >4310
    </td>
    <td rowspan="2" >OMOP Extension/SNOMED
    </td>
@@ -543,7 +567,7 @@ Unless the code reuse handling approach is implemented in OMOP, we preserve reus
 
 
 
-2. Currently we have some concerns in building hierarchical relationships between some CPT4 concepts which essentially are procedures performed on a cadaver, i.e. organ retrieval operations from cadaver donor, and SNOMED/OMOP Extension. At the moment there is a quite short list of specific concepts for organ-retrieval operations on donor in SNOMED, that’s why some CPT4 concepts have become descendants of ordinary organ excision performed without organ-saving technique:
+2. Currently we have some concerns in building hierarchical relationships between some CPT4 concepts which essentially are procedures performed on a cadaver, i.e. organ retrieval operations from a cadaver donor, and SNOMED/OMOP Extension. At the moment there is a quite short list of specific concepts for organ-retrieval operations on donors in SNOMED, that’s why some CPT4 concepts have become descendants of ordinary organ excision performed without organ-saving technique:
 
 <table>
   <tr>
@@ -577,10 +601,142 @@ Unless the code reuse handling approach is implemented in OMOP, we preserve reus
 
 
 
-Since source concepts are used in health data of a donor, in the course of Data Analysis the question may arise whether the death resulted from the organ excision (e.g. hysterectomy). The idea of hierarchy creation for procedures performed on a cadaver is being discussed to allow distinguishing such concepts in the course of Data Analysis.
+Since source concepts are used in the health data of a donor, in the course of Data Analysis the question may arise whether the death resulted from the organ excision (e.g. hysterectomy). The idea of hierarchy creation for procedures performed on a cadaver is being discussed to allow distinguishing such concepts in the course of Data Analysis.
 
 
 
 3. Domains of CPT4 are currently assigned according to [specific patterns](https://github.com/OHDSI/Vocabulary-v5.0/blob/92c0e60f5290ce6877f32abc66bb96fa77ed3559/CPT4/load_stage.sql#L439), defined with help of regexp expressions, and according to the domains of target Standard concepts that the respective CPT4 concepts are mapped to. This approach leads to imprecise domain assignment. Our aim is to change the logic and assign domains manually to CPT4 Hierarchy Concepts and propagate them down to the descendants and save the domain assignment according to mapping.
 4. CPT4 concepts that represent Medical Specialties are to be mapped to the respective domain and deStandardized.
 5. The problem of CPT4/HCPCS Modifiers reorganization is under [discussion](https://forums.ohdsi.org/t/cpt4-and-hcpcs-procedure-modifiers/5160/11). 
+6. The CPT Editorial Panel approves new Vaccine and Immunization codes and releases them to the AMA website quarterly or sometimes even monthly. These changes often are not captured by our releases of CPT4 OMOP vocabulary, as we take UMLS as a source, and it’s updated bi-annually. Besides, the newly introduced stable cadence of bi-annual OHDSI Vocabulary releases limits our ability to add codes on requests. It may pose a problem for CDM users, who need these codes for their research.
+
+The Vocabulary Team usually includes such concepts in the nearest scheduled CPT4 release (see Roadmap) on request. We recommend adding the necessary codes to the local CDMs in case of urgent need.
+
+7. In CPT4 deprecated by the source concepts are excluded from the internal CPT4 hierarchy. They appear to be ‘orphans’ with no hierarchical relationships or mapping. They should be assigned proper links to SNOMED/OMOP ext/etc.
+
+
+## VANDF
+
+
+1. Nearly 30% of VANDF mappings, related to solutions of all kinds (topical solution, injectable solution, etc.) are incorrect. These mappings are coming directly from the source data. VANDF and target RxNorm concepts differ in the amount of ingredients and concentration of the ingredients. We have found no differences in ingredients between VANDF and RxNorm concepts. Therefore, mappings may be used for the drug_exposure population, unless drug dosages are a prime question of the study. The examples of the mappings are represented below:
+
+<table>
+  <tr>
+   <td>
+<strong>VANDF concept_code</strong>
+   </td>
+   <td><strong>VANDF concept_name</strong>
+   </td>
+   <td><strong>Relationship_id</strong>
+   </td>
+   <td><strong>RxNorm concept_code</strong>
+   </td>
+   </td>
+   <td><strong>RxNorm concept_name</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>4003882
+   </td>
+   <td>CEPHAPIRIN NA 20GM/VIL INJ
+   </td>
+   <td>Maps to
+   </td>
+   <td>313899
+   </td>
+   </td>
+   <td>cephapirin 417 MG/ML Injectable Solution
+   </td>
+  </tr>
+  <tr>
+   <td>4004136
+   </td>
+   <td>GENTAMICIN SO4 10MG/ML (PF) INJ
+   </td>
+   <td>Maps to
+   </td>
+   <td>1870676
+   </td>
+   </td>
+   <td>2 ML gentamicin 10 MG/ML Injection
+   </td>
+  </tr>
+  <tr>
+   <td>4004199
+   </td>
+   <td>MEPIVACAINE HCL 3% INJ
+   </td>
+   <td>Maps to
+   </td>
+   <td>1305263
+   </td>
+   </td>
+   <td>1.7 ML mepivacaine hydrochloride 30 MG/ML Cartridge
+   </td>
+  </tr>
+  <tr>
+   <td>4004573
+   </td>
+   <td>MEZLOCILLIN NA 1GM/VIL INJ
+   </td>
+   <td>Maps to
+   </td>
+   <td>311689
+   </td>
+   </td>
+   <td>mezlocillin 250 MG/ML Injectable Solution
+   </td>
+  </tr>
+  <tr>
+   <td>4004574
+   </td>
+   <td>MEZLOCILLIN NA 2GM/VIL INJ
+   </td>
+   <td>Maps to
+   </td>
+   <td>311689
+   </td>
+   </td>
+   <td>mezlocillin 250 MG/ML Injectable Solution
+   </td>
+  </tr>
+  <tr>
+   <td>4005823
+   </td>
+   <td>DOPAMINE HCL 80MG/ML INJ
+   </td>
+   <td>Maps to
+   </td>
+   <td>1743953
+   </td>
+   </td>
+   <td>5 ML dopamine hydrochloride 80 MG/ML Injection
+   </td>
+  </tr>
+  <tr>
+   <td>4006008
+   </td>
+   <td>MANNITOL 100MG/ML INJ
+   </td>
+   <td>Maps to
+   </td>
+   <td>1791395
+   </td>
+   </td>
+   <td>500 ML mannitol 100 MG/ML Injection
+   </td>
+  </tr>
+  <tr>
+   <td>4007046
+   </td>
+   <td>RANITIDINE HCL 150MG GRANULES,EFFERVSC
+   </td>
+   <td>Maps to
+   </td>
+   <td>827179
+   </td>
+   </td>
+   <td>ranitidine 1 MG/ML Oral Solution
+   </td>
+  </tr>
+</table>
