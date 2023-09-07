@@ -609,7 +609,6 @@ Since source concepts are used in the health data of a donor, in the course of D
 4. CPT4 concepts that represent Medical Specialties are to be mapped to the respective domain and deStandardized.
 5. The problem of CPT4/HCPCS Modifiers reorganization is under [discussion](https://forums.ohdsi.org/t/cpt4-and-hcpcs-procedure-modifiers/5160/11). 
 6. The CPT Editorial Panel approves new Vaccine and Immunization codes and releases them to the AMA website quarterly or sometimes even monthly. These changes often are not captured by our releases of CPT4 OMOP vocabulary, as we take UMLS as a source, and it’s updated bi-annually. Besides, the newly introduced stable cadence of bi-annual OHDSI Vocabulary releases limits our ability to add codes on requests. It may pose a problem for CDM users, who need these codes for their research.
-
 The Vocabulary Team usually includes such concepts in the nearest scheduled CPT4 release (see Roadmap) on request. We recommend adding the necessary codes to the local CDMs in case of urgent need.
 
 7. In CPT4 deprecated by the source concepts are excluded from the internal CPT4 hierarchy. They appear to be ‘orphans’ with no hierarchical relationships or mapping. They should be assigned proper links to SNOMED/OMOP ext/etc.
