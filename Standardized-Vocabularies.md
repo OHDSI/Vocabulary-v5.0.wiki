@@ -19,7 +19,7 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [*CDM](Vocab.-CDM) | OMOP Common DataModel | on demand | support not needed |
 | [CDT](Vocab.-CDT) | Current Dental Terminology (ADA) | on demand |
 | [*CGI](Vocab.-CGI) | Cancer Genome Interpreter (Pompeu Fabra University) | on demand |
-| [CIEL](Vocab.-CIEL) | Columbia International eHealth Laboratory (Columbia University) | on demand |
+| [CIEL](Vocab.-CIEL) | Columbia International eHealth Laboratory (Columbia University) | on demand | Andrew Kanther |
 | [CIM10](Vocab.-CIM10) | International Classification of Diseases, Tenth Revision, French Edition (atih) | February 2024, August 2024 | Irina Zherko |
 | [*CIViC](Vocab.-CIViC) | Clinical Interpretation of Variants in Cancer (civicdb.org) | on demand |
 | [*ClinVar](Vocab.-ClinVar) | ClinVar (NCBI) | on demand |
@@ -125,7 +125,7 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [*RxNorm Extension](Vocab.-RxNorm_Extension) | RxNorm Extension (OMOP) | August 2023, February 2024, August 2024 (part of RxNorm update) |
 | [*SMQ](Vocab.-SMQ) | Standardised MedDRA Queries (MSSO) | retired |
 | [SNOMED](Vocab.-SNOMED) | Systematic Nomenclature of Medicine - Clinical Terms (IHTSDO) | February 2024, August 2024  | Oleg Zhuk/Masha Khitrun |
-| [*SNOMED Veterinary](Vocab.-SNOMED_Veterinary) | SNOMED Veterinary (VTSL) | on demand |
+| [*SNOMED Veterinary](Vocab.-SNOMED_Veterinary) | SNOMED Veterinary (VTSL) | on demand | Julie Green |
 | [*Specimen Type](Vocab.-Specimen_Type) | OMOP Specimen Type | retired | support not needed |
 | [SOPT](Vocab.-SOPT) | Source of Payment Typology (PHDSC) | on demand |
 | [*SPL](Vocab.-SPL) | Structured Product Labeling (FDA) |  August 2023, February 2024, August 2024 | Oleg Zhuk |
