@@ -17,7 +17,7 @@ Introduction page brings you to the overview of the Vocabularies principles and 
 ### [Glossary](wiki/Glossary)
 Glossary provides some common terms we use.
 
-### [General Structure and Use](wiki/General-Structure-and-Use)
+### [General Structure and Use](wiki/General-Structure,-Download-and-Use)
 This page describes the basic elements of the Vocabularies: concepts, relationships and domains.
 
 ### [The Vocabulary Team](wiki/The-Vocabulary-Team)
