@@ -11,13 +11,13 @@ Please refer to the sections below for more information on the corresponding top
 ### [News](wiki/News)
 Check out our latest news!
 
-### [Introduction](wiki/Introduction)
+### [Introduction and OHDSI Vocabularies Principles](wiki/Introduction)
 Introduction page brings you to the overview of the Vocabularies principles and history.
 
 ### [Glossary](wiki/Glossary)
 Glossary provides some common terms we use.
 
-### [General Structure and Use](wiki/General-Structure,-Download-and-Use)
+### [General Structure, Download and Use](wiki/General-Structure,-Download-and-Use)
 This page describes the basic elements of the Vocabularies: concepts, relationships and domains.
 
 ### [The Vocabulary Team](wiki/The-Vocabulary-Team)
