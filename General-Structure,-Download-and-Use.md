@@ -48,7 +48,7 @@ After the script has finished successfully, you are ready to load the data into 
 
 
 * Create the OMOP CDM vocabulary tables in your target database (which may be there already from creating the instance). If you have not, find the scripts and instructions for creating OMOP CDM tables [here](https://github.com/OHDSI/CommonDataModel#how-to-use-this-repository).
-* Load the unpacked & reconstituted vocabulary files into the OMOP CDM tables. Scripts for importing the vocabulary csv files into your OMOP CDM vocabulary tables can be found[ here](https://github.com/OHDSI/CommonDataModel/tree/v5.3.1.). They are provided in the respective folders, e.g. Oracle/, PostgreSQL/ and SQL Server/ etc for all supported SQL dialects in the subfolder VocabImport/. If you have a non-supported SQL dialect you may have to tweak one yourself or ask the community for help. Chances are somebody has done it already. 
+* Load the unpacked & reconstituted vocabulary files into the OMOP CDM tables. Scripts for importing the vocabulary csv files into your OMOP CDM vocabulary tables can be found [here](https://github.com/OHDSI/CommonDataModel/tree/v5.3.1). They are provided in the respective folders, e.g. Oracle/, PostgreSQL/ and SQL Server/ etc for all supported SQL dialects in the subfolder VocabImport/. If you have a non-supported SQL dialect you may have to tweak one yourself or ask the community for help. Chances are somebody has done it already. 
 
 Alternatively, the [ETL-Synthea](https://github.com/OHDSI/ETL-Synthea) R package contains a function[ LoadVocabFromCsv](https://ohdsi.github.io/ETL-Synthea/reference/LoadVocabFromCsv.html) which can be used for the same purpose.
 
