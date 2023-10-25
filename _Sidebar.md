@@ -8,7 +8,7 @@ Quick access:
 * [Release Notes](Releases)
 * [Upcoming Changes](Upcoming-changes)
 * [Community Contribution](Community-contribution)
-* [General Structure and Use](General-Structure,-Download-and-Use)
+* [General Structure, Download and Use](General-Structure,-Download-and-Use)
 * [Vocabularies](Standardized-Vocabularies)
 * [Vocabulary Statistics](Vocabulary-Statistics)
 * [Vocabulary Development Process](Vocabulary-development-process)
