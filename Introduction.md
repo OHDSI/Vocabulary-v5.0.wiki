@@ -11,25 +11,34 @@ Initially, the Standardized Vocabularies were constructed together with the Comm
 
 The Standardized Vocabularies are constructed with a few principles in mind. Not every principle has been executed to perfection, but it represents a general motivation and direction of the ongoing improvement and development process:
 1. **Standardization**: Different vocabularies used in observational data are consolidated into a common format. Their entries or codes, called concepts, are stored in one single data table, CONCEPT. This relieves the researchers from having to understand and handle multiple different formats and life cycle conventions of the originating Vocabularies.
-1. **Unique Standard Concepts**:  For each Clinical Entity there is only one concept representing it, called the Standard Concept. Other equivalent or similar concepts are designated non-Standard and mapped to the Standard ones.
-1. **Domains**: Each concept is assigned one of a list of predefined domains. “Dirty”, i.e. not well defined concepts, which are mostly non-Standard, can also belong to more than one domain. The assigned domain also defines in which CDM table a clinical entity should be placed into or looked up in at query time.
-1. **Comprehensive coverage**: Every event in a patient's healthcare experience (e.g. Conditions, Procedures, Exposures to Drug, etc.) and some of the administrative artifacts of the healthcare system (e.g. Visits, Care Sites, etc.) are covered within the domain.
-1. **Hierarchy**: Within a domain all concepts are organized in a hierarchical structure. This allows to query for all concepts (e.g. drug products) that are hierarchically subsumed under a higher level concept (e.g. a drug class). This entails addressing two separate problems:
-	* Each concept should have one or more classifications (bottom up).
-	* Each classification should contain all the relevant concepts (top down).
-1. **Relationships** between concepts within and across vocabularies and **Mappings** from non-Standard to Standard Concepts.
-1. **Life cycle** keeping data representation up to date but supporting the processing of deprecated and upgraded concepts and relationships.
+
+1. **OHDSI Use Cases Focused**: OHDSI Vocabularies serve OMOP CDM and are driven by the use cases of storing and analyzing patient-level data for evidence generation. Storing data for other purposes such as keeping track of clinical transactions is outside of scope.
+2. **Persistency**: nothing gets deleted from the Vocabularies tables
+3. **Openness**: open-source code, transparency in generation processes
+4. **Unique Standard Concepts**: For each Clinical Entity there is only one concept representing it, called the Standard Concept. Other equivalent or similar concepts are designated non-Standard and mapped to the Standard ones.
+5. **Pre-defined Domains**: Each concept is assigned one of a list of predefined domains (defined by OHDSI). “Dirty”, i.e., not well-defined concepts, which are mostly non-Standard, can also belong to more than one domain. The assigned domain also defines in which CDM table a clinical entity should be placed into or looked up in at query time.
+6. **Comprehensive Coverage**: Every event in a patient's healthcare experience (e.g. Conditions, Procedures, Exposures to Drug, etc.) and some of the administrative artifacts of the healthcare system (e.g. Visits, Care Sites, etc.) are covered within the domain.
+This principle includes concept coverage and mapping coverage (mappings from non-standard concepts to standard concepts).
+7. **Polyhierarchy**: Within a domain all S and C concepts are organized in a hierarchical structure. This allows to query for all concepts (e.g., drug products) that are hierarchically subsumed under a higher level concept (e.g. a drug class). This entails addressing two separate problems:
+o	Each concept should have one or more classifications (bottom up).
+o	Each classification should contain all the relevant concepts (top down).
+8. **No Negative Information**: no concept should represent absence of evidence. Instead, the users should come up with data-level ways to model the information (exception is measurement values that explicitly model negative information). 
+9. **No Timing**: temporality should be enforced from the data and not rely on the Vocabularies.
+10. **No Flavors of NULL**: No standard concept should indicate flavors of null (unknown, no reported)
+11. **Pre-coordinated Concepts**: Vocabularies do not support post-coordination. Disease attributes cannot be split.
+12. **Efficiency**: Vocabularies should support efficient computations and use
+
 
 Work still needs to be done to achieve all the criteria in all of the domains. Currently, for the most important domains we can achieve the following compliance:
 
-Domain | Standardization | Unique Concepts | Reliable Domains | Comprehensive Coverage | Hierarchy | Mapping
--- | -- | -- | -- | -- | -- | --
-Drug | x | x | for most countries with data | x | x | x
-Condition | x | x | mostly | x | x | mostly
-Procedure | x | heavily overlapping | x | x |   | x
-Measurement | x | somewhat | mostly | x | minimal |  
-Device |   |   | mostly |   |   |  
-Unit | x | x | x | x |   |  
+Domain  | Unique Concepts | Pre-defined Reliable Domains | Comprehensive Coverage | Hierarchy |
+--  | -- | -- | -- | -- | 
+Drug | yes | yes | yes | yes | 
+Condition  | yes | mostly | yes | yes |
+Procedure  | partial | yes | yes | partial  | 
+Measurement  | partial | mostly | yes | partial |  
+Device  |   | mostly |   |   |  
+Unit | yes | yes | yes |   |  
 
 The life cycle is implemented for all concepts, and its rules are described in the [CONCEPT table](https://ohdsi.github.io/CommonDataModel/cdm54.html#CONCEPT) and in the discussion of the [individual vocabularies](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Standardized-Vocabularies).
 
