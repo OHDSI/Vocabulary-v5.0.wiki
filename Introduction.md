@@ -10,7 +10,6 @@ Initially, the Standardized Vocabularies were constructed together with the Comm
 ## Principles
 
 The Standardized Vocabularies are constructed with a few principles in mind. Not every principle has been executed to perfection, but it represents a general motivation and direction of the ongoing improvement and development process:
-1. **Standardization**: Different vocabularies used in observational data are consolidated into a common format. Their entries or codes, called concepts, are stored in one single data table, CONCEPT. This relieves the researchers from having to understand and handle multiple different formats and life cycle conventions of the originating Vocabularies.
 
 1. **OHDSI Use Cases Focused**: OHDSI Vocabularies serve OMOP CDM and are driven by the use cases of storing and analyzing patient-level data for evidence generation. Storing data for other purposes such as keeping track of clinical transactions is outside of scope.
 2. **Persistency**: nothing gets deleted from the Vocabularies tables
