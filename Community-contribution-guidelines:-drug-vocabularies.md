@@ -60,7 +60,7 @@ You can use DDL from [this](https://github.com/OHDSI/Vocabulary-v5.0/blob/master
 
 You then will upload the corresponding tables from the Vocabulary bundle downloaded from Athena (or re-use the Vocabularies you have already uploaded). You need to have a full copy of RxNorm and RxNorm Extension at the very minimum.
 
-1. Add your vocabulary
+2. Add your vocabulary
 
 You need to add your vocabulary to the vocabulary and concept tables (the name should match the vocabulary\_id you used in drug\_concept\_stage and elsewhere).
 
@@ -156,25 +156,25 @@ To correctly implement a vocabulary in CDM and find or build a counterpart for e
 
 Example: Aspirin, Trastuzumab, Ibuprofen.
 
-1. **Dose form** : form in which drug is administered to patient.
+2. **Dose form** : form in which drug is administered to patient.
 
 Example: Oral Tablet, Transdermal System, Injectable Suspension.
 
-1. **Brand (marketed) name**
+3. **Brand (marketed) name**
 
 Example: Nurofen, Kadcyla, Prevenar 13.
 
-1. **Supplier (manufacturer) name**
+4. **Supplier (manufacturer) name**
 
 Example: Reckitt Benckiser, TEVA, Ratiopharm etc). Generally, local branch and general name of international entity are considered same ("Teva Europe" is the same as "Teva").
 
-1. **Dosage/strength**  of active substance,  **total volume**  of liquid drug or  **number of actuations**  for dosed inhalers or applicators
+5. **Dosage/strength**  of active substance,  **total volume**  of liquid drug or  **number of actuations**  for dosed inhalers or applicators
 
-1. **Information about combination pack contents**
+6. **Information about combination pack contents**
 
 Example: contraceptives calendar packs with varying dosages and ingredient combinations.
 
-1. **Box size** : number of unique package units (like bottles, blisters or syringes) in a packaged box.
+7. **Box size** : number of unique package units (like bottles, blisters or syringes) in a packaged box.
 
 If the source does not provide separate attributes, you would need to parse the drug strings to subsequently map attributes to RxNorm/RxNorm Extension attributes. Every drug must have at least one ingredient, other attributes are optional.
 
@@ -290,7 +290,7 @@ Run the following checks:
 They are checking the integrity of the input, such as:
 
 - Dosages without units
-- Ingredients without doses
+- Some ingredients with doses and some without in one drug
 - Doses above 1 mg/mg or 1000 mg/mL
 - Solid forms (e.g. tablets and capsules) containing liquid doses
 - Ingredients used as brand names (Clopidogrel/Aspirin or Ibuprofen and Codeine)
