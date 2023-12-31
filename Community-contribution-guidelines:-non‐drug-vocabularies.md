@@ -113,6 +113,8 @@ Note: Here, no internal relationships and hierarchies of the source vocabulary a
 
 If you are planning to refresh the vocabulary in future, the process will look as follows. You will need to identify the changes you want to make (add more content or change something in the previous version of the vocabulary). Depending on what you choose, you will create a new issue with the corresponding templates. For example, if you want to add a new concept, change the mapping for an old concept and promote another concept to Standard, you will fill three templates (T1, T6 and T7).
 
+*Note* If you want to refresh a vocabulary that is already incorporated into the OHDSI Standardized Vocabularies (available through athena.ohdsi.org), please contact the Vocabulary Team. The process will depend on how the vocabulary was processed initially and may involve either contribution through templates or contribution of code on GitHub.
+
 **II. Modification of existing content**
 
 Modification of existing content requires additional quality and content control performed by the Vocabulary Team and may require consensus of the OHDSI Community if such a change impacts other researchers or developers.
