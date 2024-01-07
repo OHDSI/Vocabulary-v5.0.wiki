@@ -3,9 +3,9 @@ This document is intended to be used for custom drug vocabulary **development** 
 
 _Authors:_ Anna Ostropolets, Alexander Davydov, Oleg Zhuk, Timur Vakhitov and Christian Reich
 
-_Version:_ 1.1
+_Version:_ 1.2
 
-_Date of last modification:_ 06/29/2023
+_Date of last modification:_ 01/06/2024
 
 _Acknowledgement:_ We want to thank the Vocabulary Committee and community (especially Tom Seinen) for feedback on this document.
 
@@ -17,7 +17,6 @@ The task of incorporating and standardizing (and maintaining that status) a sour
 
 - Mapping drug codes to existing concepts in RxNorm or RxNorm Extension based on attribute equivalence.
 - Creating new RxNorm Extension concepts (Drug Products, Dose Forms, Ingredients, Brand Names, etc.) if no valid equivalent is available. If new drugs are added, the hierarchical concepts above the new node in the hierarchy will be added as well.
-
 - Rearranging RxNorm Extension when a new update of RxNorm happens to overwrite or otherwise affect existing RxNorm Extension concepts (e.g., when a drug is approved by the FDA after it already had market approval elsewhere) or make changes in the hierarchy.
 
 The process involves (i) an initial vocabulary-specific step transforming drugs and their attributes into a standard representation ("input tables"), (ii) an integration step incorporating these into RxNorm Extension (often called the "boiler") which produces intermediate stage tables, and (iii) creation of the final basic tables that are then released through Athena.
@@ -36,9 +35,9 @@ The "boiler", i.e., the integration into RxNorm Extension, can be also run in a"
 
 Finally, Step III is a vocabulary-agnostic step that includes building hierarchies, assigning concept\_id, and otherwise preparing the tables for release.
 
-In this document, we will describe the steps for a) creating a new drug vocabulary and incorporating it into the OHDSI Vocabularies and b) mapping your vocabulary to the standard terms without creating new RxNorm Extension concepts ("mapping only" mode).
+In this document, we will describe the steps for a) creating a new drug vocabulary and incorporating it into the OHDSI Vocabularies, b) mapping your vocabulary to the standard terms without creating new RxNorm Extension concepts ("mapping only" mode) and c) refreshing existing drug vocabulary.
 
-## Development process
+## Initial development process and usage for mapping to RxNorm and RxE
 
 ## Prerequisites
 
@@ -310,9 +309,9 @@ When matching, it prefers a drug that exists in many markets in the same combina
 
 If the input tables contain errors or logical discrepancies the execution will be halted. At the moment, you need to reverse engineer the script/tables to identify the error; please consult the Vocabulary Team.
 
-### Step 2.2 (optional): Run MapDrugVocab
+### Step 2.2 (optional): Run MapDrugVocab for mapping your vocabulary to RxNorm/RxE
 
-If you are using "mapping only" mode, run the boiler without dropping the tables at the end of the script. Then follow by running MapDrugVocab [here](https://github.com/OHDSI/Vocabulary-v5.0/blob/master/working/MapDrugVocab.sql), which will automatically produce mappings from your source concepts to the most precise counterpart in RxNorm or RxNorm Extension.
+If you are using **"mapping only"** mode, run the boiler and skip dropping the tables at the end of the script. Then follow by running MapDrugVocab [here](https://github.com/OHDSI/Vocabulary-v5.0/blob/master/working/MapDrugVocab.sql), which will automatically produce mappings from your source concepts to the most precise counterpart in RxNorm or RxNorm Extension.
 
 The results of the script are automatically stored in concept\_relationship\_stage with relationship\_id = 'Maps to'. Once you inspect the mappings (visually or programmatically), you do not need to perform any other steps; this is the final table.
 
@@ -364,3 +363,22 @@ select * from qa_tests.get_standard_concept_changes(pCompareWith=>'YourStableVoc
 select * from qa_tests.get_newly_concepts_standard_concept_status(pCompareWith=>'YourStableVocabularySchemaName');
 
 ```
+## Final steps
+
+If you use the scripts to propose incorporation of your drug vocabulary into the OHDSI Vocabularies, please submit to the Vocabulary Team your:
+
+- link to the vocabulary or table containing the vocabulary
+- your code (can be submitted as pull request)
+- copy of input tables
+- results of QA/QC and any additional notes on your review process  
+
+## Vocabulary refresh
+
+If you want to refresh your vocabulary, you will need to repeat steps Step 1-3 with new version of the vocabulary. 
+
+If you do not have your schema set up, you should set it up following instructions in Step 0 (you do not need to add a row into the vocabulary table as the vocabulary is already present, please use corresponding vocabulary_id for your input tables.
+
+If you built input tables for this vocabulary before, you should re-use it, fix any bugs that have been discovered and add new content (drugs themselves, their attributes, relationships from drug to attributes and attribute mappings. Do not add extra rows if content is already present. If you didn't build the input tables, contact the Vocabulary Team.
+
+
+
