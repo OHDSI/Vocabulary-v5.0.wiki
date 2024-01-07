@@ -59,7 +59,7 @@ Below you can find each use case that corresponds to the template on [Google dri
 | --- | --- | --- | --- |
 | T1 | Adding new non-standard concept(s) to an existing vocabulary | concept\_manual, concept\_synonym\_manual (if applicable), concept\_relationship\_manual (if applicable), metadata, checklist | If you want to add mappings or synonyms along with a new concept, you can do that in one place. Otherwise leave the corresponding tables blank. |
 | T2 | Adding new synonym(s) to an existing concept(s) | Concept\_synonym\_manual, metadata, checklist |
-| T3 | Adding a mapping to an existing concept | concept\_relationship\_manual, metadata, checklist |
+| T3 | Adding a mapping to an existing concept | concept\_relationship\_manual, metadata, checklist | This template can be used for adding mappings for non-standard concepts or de-duplication (adding mapping from a standard to another standard concept to de-standardize it)
 | T4 | Adding a new vocabulary as non-standard with mappings (full or partial) to a standard vocabulary | concept\_manual, concept\_relationship\_manual (if applicable), concept\_synonym\_manual (if applicable), vocabulary, metadata, checklist | If you want to add mappings or synonyms along with new concepts, you can do that in one place. Otherwise leave the corresponding tables blank. |
 | T5 | Modifying attributes of an existing concept(s)| concept\_manual, metadata, checklist |
 | T6 | Modifying mapping for an existing concept| concept\_relationship\_manual, metadata, checklist |
