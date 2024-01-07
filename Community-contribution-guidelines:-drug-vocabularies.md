@@ -1,5 +1,5 @@
 
-This document is intended to be used for custom drug vocabulary **development** or **mapping**.
+This document is intended to be used for custom drug vocabulary **development**, **refresh** or using machinery for **mapping**.
 
 _Authors:_ Anna Ostropolets, Alexander Davydov, Oleg Zhuk, Timur Vakhitov and Christian Reich
 
