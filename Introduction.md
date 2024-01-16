@@ -11,21 +11,33 @@ Initially, the Standardized Vocabularies were constructed together with the Comm
 
 The Standardized Vocabularies are constructed with a few principles in mind. Not every principle has been executed to perfection, but it represents a general motivation and direction of the ongoing improvement and development process:
 
-1. **OHDSI Use Cases Focused**: OHDSI Vocabularies serve OMOP CDM and are driven by the use cases of storing and analyzing patient-level data for evidence generation. Storing data for other purposes such as keeping track of clinical transactions is outside of scope.
-2. **Persistency**: nothing gets deleted from the Vocabularies tables
-3. **Openness**: open-source code, transparency in generation processes
-4. **Unique Standard Concepts**: For each Clinical Entity there is only one concept representing it, called the Standard Concept. Other equivalent or similar concepts are designated non-Standard and mapped to the Standard ones.
-5. **Pre-defined Domains**: Each concept is assigned one of a list of predefined domains (defined by OHDSI). “Dirty”, i.e., not well-defined concepts, which are mostly non-Standard, can also belong to more than one domain. The assigned domain also defines in which CDM table a clinical entity should be placed into or looked up in at query time.
-6. **Comprehensive Coverage**: Every event in a patient's healthcare experience (e.g. Conditions, Procedures, Exposures to Drug, etc.) and some of the administrative artifacts of the healthcare system (e.g. Visits, Care Sites, etc.) are covered within the domain.
+1. **OHDSI Use Cases Focused**: 
+<br> OHDSI Vocabularies serve OMOP CDM and are driven by the use cases of storing and analyzing patient-level data for evidence generation. Storing data for other purposes such as keeping track of clinical transactions is outside of scope.  
+2. **Persistency**: 
+<br> Nothing gets deleted from the Vocabularies tables.
+3. **Openness**: 
+<br> OHDSI Vocabularies are maintained as open-source and support transparency in generation processes.
+4. **Unique Standard Concepts**: 
+<br> For each Clinical Entity there is only one concept representing it, called the Standard Concept. Other equivalent or similar concepts are designated non-Standard and mapped to the Standard ones.
+5. **Pre-defined Domains**: 
+<br> Each concept is assigned one of a list of predefined domains (defined by OHDSI). “Dirty”, i.e., not well-defined concepts, which are mostly non-Standard, can also belong to more than one domain. The assigned domain also defines in which CDM table a clinical entity should be placed into or looked up in at query time.
+6. **Comprehensive Coverage**: 
+<br> Every event in a patient's healthcare experience (e.g. Conditions, Procedures, Exposures to Drug, etc.) and some of the administrative artifacts of the healthcare system (e.g. Visits, Care Sites, etc.) are covered within the domain.
 This principle includes concept coverage and mapping coverage (mappings from non-standard concepts to standard concepts).
-7. **Polyhierarchy**: Within a domain all S and C concepts are organized in a hierarchical structure. This allows to query for all concepts (e.g., drug products) that are hierarchically subsumed under a higher level concept (e.g. a drug class). This entails addressing two separate problems:
+7. **Polyhierarchy**: 
+<br> Within a domain all S and C concepts are organized in a hierarchical structure. This allows to query for all concepts (e.g., drug products) that are hierarchically subsumed under a higher level concept (e.g. a drug class). This entails addressing two separate problems:
 o	Each concept should have one or more classifications (bottom up).
 o	Each classification should contain all the relevant concepts (top down).
-8. **No Negative Information**: no concept should represent absence of evidence. Instead, the users should come up with data-level ways to model the information (exception is measurement values that explicitly model negative information). 
-9. **No Timing**: temporality should be enforced from the data and not rely on the Vocabularies.
-10. **No Flavors of NULL**: No standard concept should indicate flavors of null (unknown, no reported)
-11. **Pre-coordinated Concepts**: Vocabularies do not support post-coordination. Disease attributes cannot be split.
-12. **Efficiency**: Vocabularies should support efficient computations and use
+8. **No Negative Information**: 
+<br> No concept should represent absence of evidence. Instead, the users should come up with data-level ways to model the information (exception is measurement values that explicitly model negative information). 
+9. **No Timing**: 
+<br> Temporality should be enforced from the data and not rely on the Vocabularies.
+10. **No Flavors of NULL**: 
+<br> No standard concept should indicate flavors of null (unknown, no reported).
+11. **Pre-coordinated Concepts**: 
+<br> Vocabularies do not support post-coordination. Disease attributes cannot be split.
+12. **Efficiency**: 
+<br> Vocabularies should support efficient computations and use.
 
 
 Work still needs to be done to achieve all the criteria in all of the domains. Currently, for the most important domains we can achieve the following compliance:
