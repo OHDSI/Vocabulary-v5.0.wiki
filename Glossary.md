@@ -6,7 +6,6 @@ Standardized Vocabularies | Contains  a system of Vocabularies, Classifications,
 Vocabulary | A set of codes or  concepts, including if available relationships amongst them, including  if available a hierarchy, ontology or taxonomy of the concepts. Many  vocabularies are adopted from national or international organizations,  such as ICD-9-CM, SNOMED-CT, RxNorm, Read.
 Terminology | Similar to vocabulary and often used synonymously, but not used in this document.
 Coding scheme | Similar to vocabulary and often used synonymously, but not used in this document.
-Coding scheme | Similar to vocabulary and often used synonymously, but not used in this document.
 Classification | A hierarchical  system of concepts and concept relationships that defines semantically  useful classes, like chemical structures for drugs.
 Concept | Basic unit of information defined in each Vocabulary.
 Domain | A clinical semantic category, like Drug, Condition, Procedure defined for all Concepts in the Standardized Vocabularies.
