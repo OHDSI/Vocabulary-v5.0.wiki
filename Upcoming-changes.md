@@ -1,3 +1,49 @@
+<h1><strong>2024 February Release</strong></h1>
+
+
+<h3><strong>SNOMED</strong></h3>
+<p>SNOMED UK Drug Extension Module <a href="https://forums.ohdsi.org/t/announcing-the-retirement-of-snomed-ct-uk-drug-extension/20487">has been excluded</a> from SNOMED OMOP vocabularies. Concepts that belonged to this module have been deprecated and linked to their duplicates in dm+d vocabulary. Their concept codes and names have been replaced by placeholders to avoid misuse. UK Drug Extension concepts in the Route domain have been de-standardized and mapped to standard Routes that belong to other SNOMED Modules.
+</p>
+<p>
+The concept class Clinical Finding has been split into two concept classes: Disorder and Clinical Finding, as assigned in the source by SNOMED. This decision will help us to assign domains more easily and more precisely.
+</p>
+<p>
+<a href="https://forums.ohdsi.org/t/de-standardization-of-snomed-concepts/20451">Concepts</a> that belong to Attribute, Location (except countries), Social Context (except concepts that carry the semantics of relatives, religion, occupation), Physical Force, and Physical Object (except concepts in the Device domain) concept classes have been de-standardized. 
+</p>
+<p>Domain assignment has been improved to achieve better accuracy. For example, concepts ‘Positive’, ‘Negative’, and ‘Malignant’ were moved from Spec Disease Status to the Meas Value domain, and countries were moved to the Geography domain.
+</p>
+<p>Pre-coordinated concepts that represent the results of evaluation procedures have been split and mapped to Measurements and their value. Concepts that cannot be properly mapped remain standard concepts in the Measurement domain. Pre-coordinated concepts that represent allergies have been split and mapped to ‘Allergy to substance’ + causative agent in a post-coordinated way.
+</p>
+<p>Concepts that belong to Observable Entity and Procedure concept classes in most cases represented semantic duplicates in the Measurement domain. According to SNOMED official documentation, the deduplication of Measurements should be performed towards Observable Entities as these concepts are supposed to represent the result of the evaluation procedure. However, we noticed that currently, most measurements in the Observable Entity concept class belong to the UK Clinical Extension Module and their hierarchy is much less complete than the hierarchy of Procedures. In such cases, we have built ‘Maps to’ relationships in the opposite direction - from Observable Entities to Procedures. If Observable Entity concepts belong to the SNOMED CT Core Module they remain standard with the duplicative Procedure concepts mapped to them.
+Deduplication in the Measurement domain included mapping concepts in the Observable Entity concept class to their duplicates in the Staging/Scales concept class.
+</p>
+<p>Secondary neoplasm concepts have been mapped to the Cancer Modifier.
+</p>
+<p>Concepts in the Race and Provider domains have been mapped to standard concepts in the respective domains.
+</p>
+
+
+<h3><strong>MedDRA</strong></h3>
+<p>MedDRA remains a classification vocabulary and can be used in two directions: to map source MedDRA codes to OMOP standard codes and to use MedDRA codes as classification concepts for concept set construction. Our efforts in this release have been focused on mapping Preferred Terms (PT), which means that the mapping of LLT terms stays without major changes. More detailed information can be found <a href="https://forums.ohdsi.org/t/meddra-overhaul-discussion/20896">at the forum</a>.
+</p>
+<p>
+Using MedDRA concepts as classification will be available for mapped PT and LLT concepts. In this case, ‘Maps to’ links are used for hierarchy construction. PT and LLT concepts without corresponding ‘Maps to’ links will become non-standard. 
+</p>
+
+<h3><strong>HCPCS</strong></h3>
+<p>Concepts that previously were assigned the Visit and Provider domains according to their mapping have been moved to the Observation domain according to the Community’s request.</a>.
+</p>
+<p>
+All HCPCS concepts in the Drug domain have become non-standard as HCPCS is not a standard vocabulary for Drugs. All HCPCS concepts in the Drug domain are supposed to be mapped to standard concepts in the Drug domain. If concepts cannot be mapped due to lack of specificity, they are assigned with Procedure domain, embedded into the hierarchy of Procedures, and remain standard. 
+</p>
+
+<h3><strong>LOINC</strong></h3>
+<p>LOINC vocabulary has been updated with its 2.76 Sep 2023 version.
+</p>
+<p>
+The LOINC-SNOMED hierarchy was significantly expanded. Specifically, we've leveraged the outcomes of LOINC-SNOMED collaboration, particularly the <a href="https://loincsnomed.org/">LOINC ontology</a>, to enhance and refine the hierarchical relationships between SNOMED and LOINC Measurements.
+</p>
+
 
 
 <h1><strong>2023 August Release</strong></h1>
