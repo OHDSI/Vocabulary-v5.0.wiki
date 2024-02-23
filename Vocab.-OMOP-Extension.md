@@ -35,7 +35,7 @@ Concept codes have an “OMOP” prefix in the beginning to provide code uniquen
 Classic domains are used in the OMOP Extension vocabulary: Condition, Measurement, Observation, Procedure. They are assigned according to [CDM specification](https://ohdsi.github.io/CommonDataModel/cdm54.html#Clinical_Data_Tables).
 
 
-## Concept_classes
+## Concept classes
 
 Concept classes are assigned according to the logic of SNOMED. So the same concept classes are used in the OMOP Extension. E. g. “Event”, “Qualifier Value”, “Substance”, “Staging / Scales” etc.
 
