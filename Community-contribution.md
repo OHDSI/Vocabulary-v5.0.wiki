@@ -19,7 +19,7 @@ Part 2 covers:
 
 1. Adding new relationships other then 'Maps to' such as hierarchiers - _under construction, please come to the [Vocabulary WG meeting](https://www.ohdsi.org/upcoming-working-group-calls/)_
 2. [Adding or refreshing drug vocabularies](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Community-contribution:-drug-vocabularies) (incorporation of source drug vocabularies into the OHDSI Vocabularies through a systematic process or using such a process to map your drugs). 
-3. [Adding or refreshing complex non-drug vocabularies with relationships other then 'Maps to'](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Community-contribution:-non%E2%80%90drug-vocabularies-p.II) 
+3. [Adding or refreshing complex non-drug vocabularies](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Community-contribution:-non%E2%80%90drug-vocabularies-p.II) 
 
 
 _Please note that community contribution concerns adding or modifying the content related to structured vocabularies (entities that have identifiers, standardized names, and external references). If you are interested in adding free-text content (such as strings from flowsheets), please contact us by creating a GitHub issue, coming to the Vocabulary WG call or the Healthcare Systems Special Interest WG call._
