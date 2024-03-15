@@ -24,7 +24,7 @@
 
 
 
-1. Since the vocabulary release [v20230123](https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20230123_1674510302.000000) 37 HCPCS codes appear to be reused: 
+1. Since the vocabulary release [v20240229](https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20240229_1709217174.000000) 40 HCPCS codes appear to be reused: 
 <details>
 <summary>The list of the reused concepts</summary>
 
@@ -484,11 +484,48 @@
    <td>2021-07-01
    </td>
   </tr>
+  <tr>
+   <td>2718911
+   </td>
+   <td>J9350
+   </td>
+   <td>Injection, topotecan, 4 mg (Deprecated)
+   </td>
+   <td>Injection, mosunetuzumab-axgb, 1 mg
+   </td>
+   <td>2023-01-07
+   </td>
+  </tr>
+  <tr>
+   <td>2718383
+   </td>
+   <td>J1440
+   </td>
+   <td>Injection, filgrastim (g-csf), 300 mcg (Deprecated)
+   </td>
+   <td>Fecal microbiota, live - jslm, 1 ml
+   </td>
+   <td>2024-01-01
+   </td>
+  </tr>
+  <tr>
+   <td>2718917
+   </td>
+   <td>J9380
+   </td>
+   <td>Vincristine sulfate, 5 mg (Deprecated)
+   </td>
+   <td>Injection, teclistamab-cqyv, 0.5 mg
+   </td>
+   <td>2024-01-01
+   </td>
+  </tr>
 </table>
 </details>
 
 Unless the code reuse handling approach is implemented in OMOP, we preserve reused codes with old semantics.
 
+HCPCS code ‘J9321, Injection, pemetrexed (sandoz) not therapeutically equivalent to j9305, 10 mg’ was added on 2023-07-01 and subsequently deleted as a duplicate of code J9297. On 2024-01-01 this concept code was reused and assigned with another description: ‘‘J9321, Injection, epcoritamab-bysp, 0.16 mg’. As the previous concept code was initially added by mistake as duplicative and deleted by the source in the scope of the same source version, we assumed that it was not widely presented in the raw data and that new brand-specific concept code would be more actively used. In this case, we do not preserve the old code description as an exception to our general logic.
 
 
 2. The idea of mapping the concepts associated with death of a patient to the CDM table ‘Death’ is now being discussed in the [Community](https://forums.ohdsi.org/t/death-mapping-to-the-cdm-table/17811) and has not been addressed yet.
