@@ -3,7 +3,7 @@
 The Systematized Nomenclature of Medicine, Clinical Terms (SNOMED-CT) is a standard vocabulary for diseases, symptoms, signs, specimen types, living organisms, procedures (includes diagnostic, surgical, and nursing procedures), chemicals (includes biological chemicals such as enzymes and proteins and compounds used in drug preparations), drugs, anatomy, physiological processes and functions, occupations, and social contexts (e.g., religion and ethnic group).
 
 
-### **Sources**
+## **Sources**
 
 
 #### **SNOMED CT International Edition**
@@ -33,26 +33,24 @@ SNOMED specifications and guides are available [here](https://confluence.ihtsdot
 We use UMLS source files to add synonyms for SNOMED concepts.
 
 
-### **Transformation**
+## **Transformation**
 
 The procedures for transforming Concepts from the source to the OMOP Standard Vocabularies can be found[ on the OHDSI GitHub](https://github.com/OHDSI/Vocabulary-v5.0/tree/master/SNOMED). 
 
 
-### **Concept Names**
+## **Concept Names**
 
 Concept names are assigned according to the [preferred terms](https://confluence.ihtsdotools.org/display/DOCEG/Preferred+Term) provided by the source. As preferred terms may vary for different SNOMED modules we consider them in the following precedence: SNOMED International Edition, then US Edition, then UK Edition.
 
 A fully specified name with its semantic tag is put into synonyms.
 
 
-### **Concept Code**
+## **Concept Code**
 
 Concept codes are assigned according to the [conceptid](https://confluence.ihtsdotools.org/pages/viewpage.action?pageId=28739263) field provided by the source.
 
 
-### **Standard Concepts**
-
-
+## **Standard Concepts**
 
 * By default all valid concepts in Condition, Device, Language, Meas Value, Meas Value Operator, Measurement, Observation, Procedure, Relationship, Route, Spec Anatomic Site, and Specimen are standard.
 * By default all concepts in Drug, Gender, Metadata, Provider, Race, Type Concept, Unit, and Visit are non-standard as in OMOP there are other standard vocabularies for these domains.
@@ -62,7 +60,7 @@ Concept codes are assigned according to the [conceptid](https://confluence.ihtsd
 * Concepts that are mapped not to themselves become non-standard.
 
 
-### **Domains**
+## **Domains**
 
 Domains of concepts are assigned according to the concept semantics.
 
@@ -162,7 +160,7 @@ A list of domains presented in SNOMED is following:
 
 
 
-### **Concept Classes**
+## **Concept Classes**
 
 Concept classes are assigned according to the [semantic tags](https://confluence.ihtsdotools.org/display/DOCEG/Semantic+Tag) provided by the source in the fully specified concept names.
 
@@ -313,7 +311,7 @@ A list of concept classes presented in SNOMED is presented below:
 </table>
 
 
-**Concept Relationships**
+## **Concept Relationships**
 
 
 ### **Attribute relationships**
@@ -430,16 +428,13 @@ At the same time, as SNOMED is considered standard vocabulary for the Condition,
 
 
 * Standard SNOMED concepts map to themselves.
-* Despite SNOMED being considered a standard vocabulary for the _Measurement _domain in case of a full semantic match mapping from SNOMED to LOINC is created.
-* Concepts such as concepts with the semantics of allergies, personal history, and pre-coordinated measurement results are mapped to standard concept + value:
-* Pre-coordinated concepts that represent the results of evaluation procedures are split and mapped to Measurements and their value. Concepts that cannot be properly mapped remain standard concepts in the Measurement domain.
-* Concepts that carry the semantics of personal history are split and mapped to ‘History of event’ and the respective event as value.
-* Concepts that carry the semantics of allergies are mapped to ‘Allergic disposition’ and allergen in a post-coordinated way.
-* Concepts that belong to the _Race_, _Gender_, _Unit, _and _Provider _domains are mapped to standard concepts in the respective domains.
-* Concepts in the _Drug _domain are mapped to standard vocabularies for the _Drug _domain. In OMOP we use both UMLS sources for mapping from SNOMED to RxNorm, and manual mapping.
-* Concepts that belong to the _Observable Entity_ concept class are mapped to the concepts in the _Staging/Scales_ concept class in case of a full semantic match.
-* Concepts that carry the semantics of secondary neoplasms are mapped to _Cancer Modifier_ vocabulary.
-* Concepts that belong to _Observable Entity_ and _Procedure_ concept classes in most cases represented semantic duplicates in the Measurement domain. According to SNOMED official documentation, the deduplication of Measurements should be performed towards Observable Entities as these concepts are supposed to represent the result of the evaluation procedure. However, we noticed that currently, most measurements in the _Observable Entity_ concept class belong to the UK Clinical Extension Module and their hierarchy is much less complete than the hierarchy of Procedures. In such cases, we have built ‘Maps to’ relationships in the opposite direction: from _Observable Entities_ to _Procedures_. If _Observable Entity_ concepts belong to SNOMED CT Core Module they remain standard with the duplicative Procedure concepts mapped to them.
+* Despite SNOMED being considered a standard vocabulary for the Measurement domain in case of a full semantic match mapping from SNOMED to LOINC is created.
+* Concepts with the semantics of allergies, personal history, and pre-coordinated measurement results are mapped to standard concept + value.
+* Concepts that belong to the Race, Gender, Unit, and Provider domains are mapped to standard concepts in the respective domains.
+* Concepts in the Drug domain are mapped to standard vocabularies for the Drug domain. In OMOP we use both UMLS sources for mapping from SNOMED to RxNorm, and manual mapping.
+* Concepts that belong to the Observable Entity concept class are mapped to the concepts in the Staging/Scales concept class in case of a full semantic match.
+* Concepts that carry the semantics of secondary neoplasms are mapped to Cancer Modifier vocabulary.
+* Concepts that belong to Observable Entity and Procedure concept classes in most cases represented semantic duplicates in the Measurement domain. According to SNOMED official documentation, the deduplication of Measurements should be performed towards Observable Entities as these concepts are supposed to represent the result of the evaluation procedure. However, we noticed that currently, most measurements in the Observable Entity concept class belong to the UK Clinical Extension Module and their hierarchy is much less complete than the hierarchy of Procedures. In such cases, we have built ‘Maps to’ relationships in the opposite direction: from Observable Entities to Procedures. If Observable Entity concepts belong to SNOMED CT Core Module they remain standard with the duplicative Procedure concepts mapped to them.
 * In OMOP, we create ‘Maps to’ relationships following the replacement relationships. Whether a concept has multiple replacement relationships with different target concepts, we consider the replacement relationship with the highest precedence: 'Concept replaced by' then ‘Concept same_as to' then 'Concept alt_to to' then 'Concept was_a to'.
 
 
