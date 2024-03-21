@@ -5,7 +5,7 @@
 
 
 <p>
-The Systematized Nomenclature of Medicine, Clinical Terms (SNOMED-CT) is a standard vocabulary for diseases, symptoms, signs, specimen types, living organisms, procedures (includes diagnostic, surgical, and nursing procedures), chemicals (includes biological chemicals such as enzymes and proteins and compounds used in drug preparations), drugs, anatomy, physiological processes and functions, occupations, and social contexts (e.g., religion and ethnic group).
+The Systematized Nomenclature of Medicine, Clinical Terms (SNOMED-CT) is a systematically organized computer-processable collection of medical terms providing codes, terms, synonyms, and definitions used in clinical documentation and reporting. The primary purpose of SNOMED CT is to encode the meanings that are used in health information and to support the effective clinical recording of data to improve patient care. SNOMED CT provides the core general terminology for electronic health records. SNOMED CT comprehensive coverage includes clinical findings, symptoms, diagnoses, procedures, body structures, organisms and other etiologies, substances, pharmaceuticals, devices, and specimens.
 </p>
 <h2><strong>Sources</strong></h2>
 
