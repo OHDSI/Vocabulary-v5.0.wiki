@@ -339,7 +339,7 @@ A list of concept classes presented in SNOMED is presented below:
 
 
 <p>
-<h2><strong>Concept Relationships</strong><h2>
+<h2><strong>Concept Relationships</strong></h2>
 <h3><strong>Attribute relationships</strong></h3>
 
 <p>
@@ -455,8 +455,9 @@ In OMOP we create the internal SNOMED hierarchy using ‘Is a’ attribute relat
 At the same time, as SNOMED is considered standard vocabulary for the Condition, Observation, Procedure, and Measurement domains, other vocabularies are embedded into the hierarchy of SNOMED using OMOP-created ‘Is a’ relationships.
 </p>
 <h3><strong>Mapping</strong></h3>
-
-
+<p>
+Mapping rules are subject to change constantly, please follow the discussions on the <a href="https://forums.ohdsi.org/">OHDSI Forum</a> and OHDSI Vocabulary working group (a subgroup of the CDM WG) for the most recent information.
+</p>
 <ul>
 
 <li>Standard SNOMED concepts map to themselves.
