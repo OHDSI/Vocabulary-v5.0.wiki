@@ -28,7 +28,7 @@ Names for the ICD10PCS Hierarchy concepts are assigned according to the Hierarch
 
 All ICD10PCS concept codes are assigned according to the codes provided by the sources.
 
-ICD10PCS codes are alphanumeric and seven characters long. Each digit refers to a[ specific semantic category](https://en.wikipedia.org/wiki/ICD-10_Procedure_Coding_System).
+ICD10PCS codes are alphanumeric and seven characters long. Each digit refers to a [specific semantic category](https://en.wikipedia.org/wiki/ICD-10_Procedure_Coding_System).
 
 ICD10PCS Hierarchy concept codes are created by the UMLS, they are also alphanumeric but their length is less than seven characters and depends on the hierarchy level.
 
