@@ -30,7 +30,7 @@ It is a good idea to also install the following extensions:
 Once you have the database set up, you will need to create three schemas:
 
 1. Schema for your source vocabulary (new version) downloaded from an external source (in Vocabulary server and scripts we use name "sources"). Put your source vocabulary here.
-2. Development schema (or so called work dir) where you will do the work (in Vocabulary server and scripts we use name such as "dev_nameofyourvocabulary"). Run [DDL](https://github.com/OHDSI/Vocabulary-v5.0/blob/868690d341676b3a06f069ff2d61a9ac36472675/working/DevV5_DDL.sql) to create empty tables. Put your copy of vocabularies downloaded from Athena here.
+2. Development schema (or so called work dir) where you will do the work (in Vocabulary server and scripts we use name such as "dev_name_of_your_vocabulary"). Run [DDL](https://github.com/OHDSI/Vocabulary-v5.0/blob/868690d341676b3a06f069ff2d61a9ac36472675/working/DevV5_DDL.sql) to create empty tables. Put your copy of vocabularies downloaded from Athena here.
 3. Reference schema that has the copy of the vocabularies downloaded from Athena (in Vocabulary server and scripts we use "devv5" name). Run [DDL](https://github.com/OHDSI/Vocabulary-v5.0/blob/868690d341676b3a06f069ff2d61a9ac36472675/working/DevV5_DDL.sql) to create empty tables. Put your copy of vocabularies downloaded from Athena here (two schemas will contain the copy of vocabularies at this point).
 
 ### Step 1: load_stage
