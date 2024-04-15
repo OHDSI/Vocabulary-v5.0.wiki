@@ -18,7 +18,8 @@ As of March 2024, you will be required to run the load stage on the new version 
 
 ### Step 0: prerequisites
 
-You will need a PostgreSQL database populated with up-to-date snapshot of the vocabularies dowloaded from Athena. Vocabulary bundle depends on the vocabulary you want to refresh and generally includes a) the vocabulary itself and b) the vocabularies your vocabulary has relationships to (such as those your vocabulary maps to).
+You will need a PostgreSQL database populated with up-to-date snapshot of the vocabularies dowloaded from Athena. 
+An instruction how to prepare a local PostgreSQL database can be found here [Preparing a Local Environment for the Vocabulary Development Process](https://github.com/OHDSI/Vocabulary-v5.0/tree/local_environment/working/local_environment). Vocabulary bundle depends on the vocabulary you want to refresh and generally includes a) the vocabulary itself and b) the vocabularies your vocabulary has relationships to (such as those your vocabulary maps to).
 
 PostgreSQL database is required as processing scripts and QA/QC scripts are written for this dialect.
 It is a good idea to also install the following extensions:
