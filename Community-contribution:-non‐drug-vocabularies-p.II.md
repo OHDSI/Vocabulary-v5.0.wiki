@@ -114,7 +114,7 @@ and more.
 
 Once you create this function and execute it, you will be able to inspect CONCEPT and CONCEPT_RELATIONSHIP. If at this point you need to modify something in your scripts or stage tables, you will need to clean stage tables and revert basic tables to their native state.
 
-We use [this function](https://github.com/OHDSI/Vocabulary-v5.0/blob/master/working/fast_recreate_schema.sql) to erase all changes snd get a copy of native basic tables from the reference schema. You can use it as well or erase tables manually.
+We use [this function](https://github.com/OHDSI/Vocabulary-v5.0/blob/master/working/fast_recreate_schema.sql) to erase all changes and get a copy of native basic tables from the reference schema. You can use it as well or erase tables manually.
 
 ### Step 4: QA/QC p.II
 
