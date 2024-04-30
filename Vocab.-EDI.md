@@ -6,9 +6,9 @@ All source files are provided by HIRA(Health Insurance Review & Assessment Servi
 ## Domains
 |Domain|Notes|
 |------|-----|
-|Medical Service|-|
-|Drug|-|
-|Device|-|
+|Medical Service|
+|Drug|
+|Device|
 
 # Standard Concepts
 All EDI concepts are Non-standard as they are being mapped to Standard concepts.
