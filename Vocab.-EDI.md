@@ -3,7 +3,7 @@ EDI(Electronic Data Interchange) is a code system for the reimbursement or claim
 
 # Sources
 All source files are provided by HIRA(Health Insurance Review & Assessment Service).
-## Domains
+### Domains
 |Domain|Notes|
 |------|-----|
 |Medical Service|
