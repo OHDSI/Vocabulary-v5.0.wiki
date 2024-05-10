@@ -113,9 +113,9 @@ Table 1 outlines the vocabularies included in each release as per the roadmap ab
 | Read                                      | mapping refresh                                         | Maria                        |
 | RxNorm                                    | refresh (Feb 2024 version)                              | Oleg, Timur                  |
 | RxNorm Extension                          | refresh (Aug 2024 version)                              | Oleg                         |
-| SNOMED Int                                | refresh (Spring 2024 version)                           | Masha, Timur                 |
-| SNOMED UK                                 | refresh (Spring-Summer 2024 version)                    |                              |
-| SNOMED US                                 | refresh (Feb 2024 version)                              |                              |
+| SNOMED Int                                | refresh (Feb 2024 version)                              | Masha, Timur                 |
+| SNOMED UK                                 | refresh (Apr 2024 version)                              |                              |
+| SNOMED US                                 | refresh (Mar 2024 version)                              |                              |
 | SPL                                       | refresh (Aug 2024 version)                              | Oleg                         |
 | VANDF                                     | refresh (2024 version)                                  | Varvara, Timur               |
 
