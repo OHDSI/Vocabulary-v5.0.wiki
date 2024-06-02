@@ -1,0 +1,1 @@
+CIViC is an open access, open source, community-driven web resource for Clinical Interpretation of Variants in Cancer, available online at [civicdb.org](https://www.civicdb.org/).
