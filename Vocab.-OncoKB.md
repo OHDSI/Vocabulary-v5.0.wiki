@@ -1,0 +1,5 @@
+[OncoKB](https://www.oncokb.org/)™ is a precision oncology knowledge base developed at Memorial Sloan Kettering Cancer Center that contains biological and clinical information about genomic alterations in cancer.
+
+Alteration- and tumor type-specific therapeutic implications are classified using the [OncoKB™ Levels of Evidence](https://www.oncokb.org/therapeutic-levels) system, which assigns clinical actionability to individual mutational events.
+
+For additional details about the OncoKB™ curation process, please refer to the version-controlled [OncoKB™ Curation Standard Operating Procedure](https://www.oncokb.org/sop). When using OncoKB™, please cite: [Suehnholz et al., Cancer Discovery 2023](https://aacrjournals.org/cancerdiscovery/article/doi/10.1158/2159-8290.CD-23-0467/729589/Quantifying-the-Expanding-Landscape-of-Clinical) and [Chakravarty et al., JCO PO 2017](https://ascopubs.org/doi/full/10.1200/PO.17.00011).
