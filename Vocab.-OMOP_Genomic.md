@@ -1,0 +1,1 @@
+See the associated wiki for [OMOP Genomic](https://github.com/OHDSI/Genomic-CDM )
