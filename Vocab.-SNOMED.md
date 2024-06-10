@@ -32,7 +32,7 @@ The SNOMED UK National Release Centre is hosted by NHS England (Information Repr
 
 
 <p>
-In 2024 SNOMED UK Drug Extension Module was <a href="https://forums.ohdsi.org/t/announcing-the-retirement-of-snomed-ct-uk-drug-extension/20487">excluded</a> from SNOMED OMOP vocabularies. Concepts that belonged to this module have been deprecated and linked to their duplicates in the dm+d vocabulary. Their concept codes and names have been replaced by placeholders to avoid misuse.
+In 2024 SNOMED UK Drug Extension Module was <a href="https://forums.ohdsi.org/t/announcing-the-retirement-of-snomed-ct-uk-drug-extension/20487">excluded</a> from SNOMED OMOP vocabularies. Concepts that belonged to this module have been deprecated and linked to their duplicates in the dm+d vocabulary. Their concept codes and names have been replaced by placeholders (Retired SNOMED UK Drug extension concept, do not use, use concept indicated by the CONCEPT_RELATIONSHIP table, if any) to avoid misuse.
 </p>
 <p>
 SNOMED specifications and guides are available <a href="https://confluence.ihtsdotools.org/display/DOC">here</a>.
@@ -86,9 +86,17 @@ Concept codes are assigned according to the <a href="https://confluence.ihtsdoto
 
 
 <p>
-Domains of concepts are assigned according to the concept semantics.
+Domains of concepts are assigned according to the following algorithm: 
+
+<li> Assignment according to Concept Class ('Disorder' is a Condition, 'Procedure' is a Procedure, etc.)
+<li> Assignment according to manual 'peaks' (peak is an origin concept for a SNOMED branch. All the descendants inherit the domain of the peak concept)
+<li> Assignment according to attributes (eg. Ingredients of drugs belong to the Drug domain)
+<li> Manual domain assignment
+
+</li>
 </p>
 <p>
+
 A list of domains presented in SNOMED is following:
 </p>
 
