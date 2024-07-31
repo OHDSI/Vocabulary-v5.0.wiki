@@ -100,7 +100,7 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [*NUCC](Vocab.-NUCC) | National Uniform Claim Committee Health Care Provider Taxonomy Code Set (NUCC) | on demand |
 | [*Observation Type](Vocab.-Observation_Type) | OMOP Observation Type | retired | support not needed |
 | [*Obs Period Type](Vocab.-Obs_Period_Type) | OMOP Observation Period Type | retired | support not needed |
-| [*OMOP Extension](Vocab.-OMOP_Extension) | OMOP Extension (OHDSI) | on demand |
+| [OMOP Extension](Vocab.OMOP_Extension) | OMOP Extension (OHDSI) | on demand |
 | [*OMOP Genomic](Vocab.-OMOP_Genomic) | OMOP Genomic vocabulary | on demand |
 | [OMOP Invest Drug](Vocab.-OMOP_Invest_Drug) | OMOP Investigational Drugs | August 2024 |  Oleg Zhuk |
 | [*OncoKB](Vocab.-OncoKB) | Oncology Knowledge Base (MSK) | on demand |
