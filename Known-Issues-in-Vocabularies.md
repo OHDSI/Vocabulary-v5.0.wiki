@@ -588,9 +588,9 @@ HCPCS code ‘J9321, Injection, pemetrexed (sandoz) not therapeutically equivale
   <tr>
    <td rowspan="2" >CPT4
    </td>
-   <td rowspan="2" >100
+   <td rowspan="2" >7048
    </td>
-   <td rowspan="2" >4310
+   <td rowspan="2" >5577
    </td>
    <td rowspan="2" >OMOP Extension/SNOMED
    </td>
