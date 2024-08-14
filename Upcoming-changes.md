@@ -17,7 +17,7 @@ According to the discussion around the post-coordination of pre-coordinated SNOM
 
 
 <p>
-We will deliver the SSSOM-compatible metadata for the certain relationships. The metadata will mimic the one we collect during the community contribution process and will contain the following information:
+We will deliver the SSSOM-compatible metadata for certain relationships. The metadata will mimic the one we collect during the community contribution process and will contain the following information:
 </p>
 <ul>
 
@@ -202,9 +202,9 @@ We will deliver the SSSOM-compatible metadata for the certain relationships. The
   </tr>
 </table>
 
-<details>
-<summary><h3><strong>3. Concept-level changes overview</strong></h3></summary>
 <h2><strong>3. Concept-level changes overview</strong></h2>
+<details>
+<summary>Click here to expand</summary>
 
 
 <h3>
@@ -289,10 +289,10 @@ NB! According to our current policy, we do not update the names of the reused co
 </li> 
 </ul>
 </details>
-<details>
-<summary><h3><strong>4. Relationship-level changes overview</strong></h3></summary>
-<h2><strong>4. Relationship-level changes overview</strong></h2>
 
+<h2><strong>4. Relationship-level changes overview</strong></h2>
+<details>
+<summary>Click here to expand</summary>
 
 <p>
 <strong>Vertical (hierarchical) relationships:</strong>
@@ -364,9 +364,10 @@ Concepts <em>‘02, Telehealth Provided Other than in Patient’s Home’</em> a
 <p>
 <p>
 <p>
-<h3><strong>For more sophisticated users we created a more detailed vocabulary-centric version of the upcoming changes. Please find it below:</strong></h3>
+<h3><strong>For more advanced users, we have created a more detailed, vocabulary-focused version of the upcoming changes. Please find it below:</strong></h3>
 <details>
-<summary><h3><strong>2024 August Release. Vocabulary-centric version</strong></h3></summary>
+<h2><strong>2024 August Release. Vocabulary-centric version</strong></h2>
+<summary>Click here to expand</summary>
 
 <h2><strong>1. Structural changes</strong></h2>
 
