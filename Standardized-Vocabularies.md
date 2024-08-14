@@ -8,7 +8,7 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [*AMIS](Vocab.-AMIS) | Medicinal Products Information System (DIMDI) | on hold |
 | [AMT](Vocab.-AMT) | Australian Medicines Terminology (NEHTA) | on demand |
 | [APC](Vocab.-APC) | Ambulatory Payment Classification (CMS) | on demand |
-| [ATC](Vocab.-ATC) | WHO Anatomic Therapeutic Chemical Classification | August 2024 | Anna Ostropolets/Oleg Zhuk |
+| [ATC](Vocab.-ATC) | WHO Anatomic Therapeutic Chemical Classification | August 2024 | Anton Tatur |
 | [BDPM](Vocab.-BDPM) | Public Database of Medications (Social-Sante) | on demand |
 | [*Cancer Modifier](Vocab.-Cancer_Modifier) | Diagnostic Modifiers of Cancer (OMOP) | on demand |
 | [CAP](Vocab.-CAP) | CAP electronic Cancer Checklists (College of American Pathologists) | on demand |
@@ -100,7 +100,7 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [*NUCC](Vocab.-NUCC) | National Uniform Claim Committee Health Care Provider Taxonomy Code Set (NUCC) | on demand |
 | [*Observation Type](Vocab.-Observation_Type) | OMOP Observation Type | retired | support not needed |
 | [*Obs Period Type](Vocab.-Obs_Period_Type) | OMOP Observation Period Type | retired | support not needed |
-| [OMOP Extension](Vocab.OMOP_Extension) | OMOP Extension (OHDSI) | on demand |
+| [OMOP Extension](Vocab.OMOP_Extension) | OMOP Extension (OHDSI) | on demand | Maria Rogozhkina |
 | [*OMOP Genomic](Vocab.-OMOP_Genomic) | OMOP Genomic vocabulary | on demand |
 | [OMOP Invest Drug](Vocab.-OMOP_Invest_Drug) | OMOP Investigational Drugs | August 2024 |  Oleg Zhuk |
 | [*OncoKB](Vocab.-OncoKB) | Oncology Knowledge Base (MSK) | on demand |
@@ -122,7 +122,7 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [RxNorm](Vocab.-RxNorm) | RxNorm (NLM) | August 2024 |  Oleg Zhuk |
 | [*RxNorm Extension](Vocab.-RxNorm_Extension) | RxNorm Extension (OMOP) | August 2024 (part of RxNorm update) |
 | [*SMQ](Vocab.-SMQ) | Standardised MedDRA Queries (MSSO) | retired |
-| [SNOMED](Vocab.-SNOMED) | Systematic Nomenclature of Medicine - Clinical Terms (IHTSDO) | August 2024  | Oleg Zhuk/Masha Khitrun |
+| [SNOMED](Vocab.-SNOMED) | Systematic Nomenclature of Medicine - Clinical Terms (IHTSDO) | August 2024  | Masha Khitrun |
 | [*SNOMED Veterinary](Vocab.-SNOMED_Veterinary) | SNOMED Veterinary (VTSL) | on demand | Julie Green |
 | [*Specimen Type](Vocab.-Specimen_Type) | OMOP Specimen Type | retired | support not needed |
 | [SOPT](Vocab.-SOPT) | Source of Payment Typology (PHDSC) | on demand |
