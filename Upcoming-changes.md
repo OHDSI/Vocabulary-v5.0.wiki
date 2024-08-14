@@ -202,7 +202,8 @@ We will deliver the SSSOM-compatible metadata for the certain relationships. The
   </tr>
 </table>
 
-
+<details>
+<summary><h3><strong>3. Concept-level changes overview</strong></h3></summary>
 <h2><strong>3. Concept-level changes overview</strong></h2>
 
 
@@ -287,6 +288,9 @@ NB! According to our current policy, we do not update the names of the reused co
 
 </li> 
 </ul>
+</details>
+<details>
+<summary><h3><strong>4. Relationship-level changes overview</strong></h3></summary>
 <h2><strong>4. Relationship-level changes overview</strong></h2>
 
 
@@ -356,7 +360,7 @@ Concepts <em>‘02, Telehealth Provided Other than in Patient’s Home’</em> a
 <li><strong><em>Other vocabularies (CC)</em></strong>: new mappings have been added as a part of the Community Contribution Initiative for ICD10PCS.
 
 </ul>
-
+</details>
 <p>
 <p>
 <p>
