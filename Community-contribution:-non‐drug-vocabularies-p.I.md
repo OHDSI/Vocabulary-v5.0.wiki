@@ -22,12 +22,17 @@ It does NOT cover the final stage that must be performed by the Vocabulary Team 
 The rest of the document is structured in the following way. 'Prerequisites' section points you to the resources that describe the Vocabularies in more detail and provide an overview of the current process and how community contribution fits in. 'Vocabulary development process' outlines the current process of importing, processing, and distributing vocabularies. It is followed by the description of the types of contribution ('Types of contribution'), with a specific focus on Part I followed by the directions ('Directions'). Additionally, details on how to fill the templates for each type of contribution can be found in the corresponding templates (please see 'Directions' for links).
 
 ## Prerequisites
+<details>
 
 If you have not done so, please familiarize yourself with the content and structure of the OHDSI Standardized Vocabularies through the [EHDEN Academy course](https://academy.ehden.eu/course/view.php?id=4), GitHub [Wiki](https://github.com/OHDSI/Vocabulary-v5.0/wiki/General-Structure-and-Use), [tutorial](https://www.youtube.com/watch?v=vHMkBaHJrDA&t=6834s) or [Book of OHDSI](https://ohdsi.github.io/TheBookOfOhdsi/StandardizedVocabularies.html).
 
 In brief, OHDSI Vocabularies as of the beginning of 2023 encompass more than 130 vocabularies that are imported, manipulated and released by the [OHDSI Vocabulary Team](https://github.com/OHDSI/Vocabulary-v5.0/wiki/The-Vocabulary-Team), which is a part of the OHDSI CDM Working Group.
 
+</details>
+
 ## Vocabulary development process
+
+<details>
 
 Some of the community contributions require knowledge of the source vocabulary structure and rules and/or practices of integrating source vocabularies into the OHDSI Standardized Vocabularies.
 
@@ -36,6 +41,8 @@ For example, integration of drug vocabularies into the OHDSI Standardized Vocabu
 The common steps of the vocabulary development process include vocabulary import from an external source, staging, integration, and release. Briefly, once a vocabulary is obtained from an external source (in an automated fashion or transferred manually from a third party), it goes through standardization or "staging". The output of this step is CONCEPT\_STAGE, CONCEPT\_RELATIONSHIP\_STAGE and others, which further goes through a set of standardized processing and quality control procedures to create CONCEPT, CONCEPT\_RELATIONSHIP and other tables.
 
 More details on the process can be found [here](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocabulary-development-process). The community contribution files described in this document are manual stage tables that enter the development process at the staging step and are subsequently integrated into the Vocabularies. Drug vocabularies require different tables, please refer to "Drug vocabulary development" (to be published later).
+
+</details>
 
 ## Types of contributions
 
@@ -68,6 +75,8 @@ Below you can find each use case that corresponds to the template on [Google dri
 
 
 ### Covered use cases
+
+<details>
 
 **I. Addition of new content**
 
@@ -147,7 +156,11 @@ Output: This will change record(s) in CONCEPT table.
 
 Note: Promotion should be handled with caution if a concept has relationships to other concepts (such as "Maps to"), which can be deprecated.
 
+</details>
+
 ### Not covered use cases
+
+<details>
 
 Other use cases not covered in this document in general can be described as those that require extensive quality control that cannot be performed manually.
 
@@ -155,7 +168,7 @@ They include but not limited to addition of vocabularies that need to be regular
 
 We invite those who may be interested in contributing to join the Vocabulary WG calls and Vocabulary Team to learn more about the development practices, familiarize themselves with existing code on GitHub and participate in development.
 
-
+</details>
 
 ###  Directions
 
