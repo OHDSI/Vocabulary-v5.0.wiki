@@ -9,6 +9,7 @@ Quick access:
 * [Upcoming Changes](Upcoming-changes)
 * [Community Contribution](Community-contribution)
 * [General Structure, Download and Use](General-Structure,-Download-and-Use)
+* [Domains](Domains)
 * [Vocabularies](Standardized-Vocabularies)
 * [Vocabulary Statistics](Vocabulary-Statistics)
 * [Vocabulary Development Process](Vocabulary-development-process)
