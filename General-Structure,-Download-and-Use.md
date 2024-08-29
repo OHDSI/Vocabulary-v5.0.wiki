@@ -99,3 +99,278 @@ We connect standard and classification concepts through polyhierarchies, defined
 
 Non-hierarchical (often called “part-of”) relationships are not curated by OHDSI but may be imported if available from the source vocabulary for convenience. We make no attempt to create a comprehensive semantic knowledge base of non-mapping or hierarchical relationships between concepts. All relationships are stored in the CONCEPT_RELATIONSHIP and all generation-spanning hierarchical relationships in the CONCEPT_ANCESTOR table, which we build based on the content of the CONCEPT_RELATIONSHIP table.
 
+## **Data ETL**
+
+The most important impact the Standardized Vocabularies have on the ETL process from raw to CDM-formatted data is the Domain of each Concept. Irrespective from which source table a record comes, or what coding scheme it is represented by, the destination table will be determined by the domain_id of the respective Concept. Any ETL will have to follow the following logic for process every record in the source data:
+
+
+
+* **Retrieve the source code** from the record.
+* **Find the Concept** that corresponds to the source code. In most cases, that is done by looking up the source code in the concept_code field with the correct content of the vocabulary_id field in the CONCEPT table. Sometimes, the source code needs to be manipulated to find the right match. For example, [ICD-9-CM](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-ICD9CM) codes have a dot after the 2nd or 3rd character, but in source data they are often stored without the dot. Or [NDC](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-NDC) codes come in a variety of formats (with dashes and asterisks or without, 9 or 11 digit), making the mapping process more complicated. Look into the specification of each [Vocabulary](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Standardized-Vocabularies) for specific recommendations of the lookup process.
+* **Map to a Standard Concept** (standard_concept='S') by retrieving all the active (invalid_reason field should be NULL) records from the CONCEPT_RELATIONSHIP table. Use concept_id_1 for the Concept you want to map and concept_id_2 for the destination Concept, with relationship_id='Maps to'. If the source code is a local code and you have a SOURCE_TO_CONCEPT_MAP table for these, determine the destination Concept from the target_concept_id field. The destination Concept could be the Concept itself if it happens to be a Standard Concept, or a Concept in another vocabulary. In most cases, a source code maps to a single destination Standard Concept, but in some cases it could be two or three.
+* **Write a record in the corresponding CDM table** for each destination Standard Concept based on the content of the domain_id field. Place the ID of the Standard Concept into the &lt;domain>_concept_id, the Source Concept into the &lt;domain>_source_concept_id and the source code into the &lt;domain>_source_value field. Most data tables require a start_date and a Type Concept, and some have more fields that need consideration. See the details of each table in the CDM Specifications. The corresponding table/field combination for each Domain is as follows:
+
+<table>
+  <tr>
+   <td>
+<strong>domain_id</strong>
+   </td>
+   <td><strong>CDM table</strong>
+   </td>
+   <td><strong>Field</strong>
+   </td>
+   <td><strong>Comment</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>Generic
+   </td>
+   <td>Any
+   </td>
+   <td>Any
+   </td>
+   <td>Generic Concepts can be in any field that ends in concept_id.
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Gender-Domain">Gender</a>
+   </td>
+   <td>PERSON
+   </td>
+   <td>gender_concept_id
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Race
+   </td>
+   <td>PERSON
+   </td>
+   <td>race_concept_id
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Ethnicity-Domain">Ethnicity</a>
+   </td>
+   <td>PERSON
+   </td>
+   <td>ethnicity_concept_id
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Visit
+   </td>
+   <td>VISIT_OCCURRENCE
+   </td>
+   <td>visit_concept_id
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Procedure
+   </td>
+   <td>PROCEDURE_OCCURRENCE
+   </td>
+   <td>procedure_concept_id
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Modifier
+   </td>
+   <td>PROCEDURE_OCCURRENCE
+   </td>
+   <td>modifier_concept_id
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Drug
+   </td>
+   <td>DRUG_EXPOSURE
+   </td>
+   <td>drug_concept_id
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Route
+   </td>
+   <td>DRUG_EXPOSURE
+   </td>
+   <td>route_concept_id
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Unit
+   </td>
+   <td>MEASUREMENT or OBSERVATION or SPECIMEN
+   </td>
+   <td>unit_concept_id
+   </td>
+   <td>Units are used in different contexts. *
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Device-Domain">Device</a>
+   </td>
+   <td>DEVICE_EXPOSURE
+   </td>
+   <td>device_concept_id
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Condition
+   </td>
+   <td>CONDITION_OCCURRENCE
+   </td>
+   <td>condition_concept_id
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Measurement-Domain">Measurement</a>
+   </td>
+   <td>MEASUREMENT
+   </td>
+   <td>measurement_concept_id
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Meas Value Operator
+   </td>
+   <td>MEASUREMENT
+   </td>
+   <td>operator_concept_id
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Meas Value
+   </td>
+   <td>MEASUREMENT
+   </td>
+   <td>value_as_concept_id
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Observation
+   </td>
+   <td>OBSERVATION
+   </td>
+   <td>observation_concept_id
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Relationship
+   </td>
+   <td>FACT_RELATIONSHIP
+   </td>
+   <td>relationship_concept_id
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Place of Service
+   </td>
+   <td>CARE_SITE
+   </td>
+   <td>place_of_service_concept_id
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Provider Specialty
+   </td>
+   <td>PROVIDER
+   </td>
+   <td>specialty_concept_id
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Currency-Domain">Currency</a>
+   </td>
+   <td>MEASUREMENT or OBSERVATION or SPECIMEN
+   </td>
+   <td>currency_concept_id
+   </td>
+   <td>Currency values appear in any of the *_COST tables. *
+   </td>
+  </tr>
+  <tr>
+   <td><a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Revenue-Code">Revenue Code</a>
+   </td>
+   <td>PROCEDURE_COST
+   </td>
+   <td>revenue_code_concept_id
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Specimen
+   </td>
+   <td>SPECIMEN
+   </td>
+   <td>specimen_concept_id
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>Spec Anatomic Site
+   </td>
+   <td>SPECIMEN or MEASUREMENT or OBSERVATION
+   </td>
+   <td>anatomic_site_concept_id or value_as_concept_id or value_as_concept_id
+   </td>
+   <td>Anatomical Site Concepts are used to characterize the origin of a Specimen, but also the result of a Measurement or Observation. *
+   </td>
+  </tr>
+  <tr>
+   <td>Spec Disease Status
+   </td>
+   <td>SPECIMEN
+   </td>
+   <td>disease_status_concept_id
+   </td>
+   <td>
+   </td>
+  </tr>
+</table>
+
+
+* If there is more than one potential destination table the ETL needs to identify the context in which a Standard Concept is used, and select the right table from this table.
+
+
+
+* For some Source Concepts there is **no mapping to a Standard Concept** (there is no record in the CONCEPT_RELATIONSHIP or SOURCE_TO_CONCEPT_MAP tables), usually because the Source Concept is too generic or otherwise ill-defined. In these cases, the domain_id field of the Source Concept itself should be used to place the record in the right table. Some Source Concepts have combination Domains, such as “Device/Procedure”. In these cases, write a record into each of the combination Domain table (in this case to the DEVICE_OCCURRENCE and PROCEDURE_OCCURRENCE tables). As the Standard Concept write Concept 0 (concept_id=0) into the respective &lt;domain>_concept_id field.
+
+If in the mapping process a Concept of the “Domain” or “Metadata” Domains are retrieved, an error has snuck into the mapping table. Please report those cases in the [CDM-Builder](http://forums.ohdsi.org/c/cdm-builders/l/latest).
+
+The same is true if a Type Concept Domain, like “Obs Period Type”, “Death Type”, “Visit Type”, “Procedure Type”, etc. is produced. Though these Type Concepts are valid concepts and have to be placed into the &lt;domain>_type_concept_id field of the respective CDM tables, they cannot be the result of the mapping process. They denote the origin of the record and the selection of Type Concepts should be hard-wired into the ETL process.
