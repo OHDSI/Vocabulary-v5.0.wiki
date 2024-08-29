@@ -35,6 +35,9 @@ Release notes (automatically generated) provide information about changes in pas
 ### [Upcoming Changes](wiki/Upcoming-changes)
 Upcoming changes in future releases that could affect ETL or studies.
 
+### [Domains](wiki/Domains)
+This page contains information on specific domains.
+
 ### [Vocabularies](wiki/Standardized-Vocabularies)
 _This page is under construction. In future it will contain links to documentation on specific vocabularies_
 
