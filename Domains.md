@@ -436,3 +436,35 @@ However, for some of the categories, the assignment can be ambiguous. For these 
   </tr>
 </table>
 
+
+
+### **List of Domains**
+
+
+
+* Condition
+* [Currency](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Currency-Domain)
+* [Device](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Device-Domain)
+* Drug
+* [Ethnicity](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Ethnicity-Domain)
+* [Gender](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Gender-Domain)
+* [Measurement](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Measurement-Domain)
+* Measurement Value 
+* Measurement Value Operator
+* Metadata
+* Modifier
+* Observation
+* Place of Service
+* Procedure
+* Provider Specialty
+* Race
+* Relationship
+* [Revenue Code](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Revenue-Code)
+* Route of Administration
+* Specimen
+* Specimen Anatomic Site
+* Specimen Disease Status
+* Type Concept
+* Unit
+* Visit
+* Combination Domains
