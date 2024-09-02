@@ -195,7 +195,7 @@ Table 2. Structure of the concept_relationship_metadata table
   <tr>
    <td>confidence
    </td>
-   <td>INT
+   <td>FLOAT
    </td>
    <td>Yes
    </td>
