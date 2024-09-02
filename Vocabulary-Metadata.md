@@ -1,53 +1,236 @@
-# Description
+<h1>Vocabulary Metadata</h1>
+
+
+<h1>Description</h1>
+
+
+<p>
 For Vocabularies, additional metadata is introduced, which is stored in two tables:
-- concept_metadata (stores metadata for concepts)
-- concept_relationship_metadata (stores metadata for a relationship between two concepts)
+</p>
+<ul>
 
-# concept_metadata
-The concept_metadata table stores metadata for each concept from the main concept table.  
-The link between the main concept table and the concept_metadata table is carried out by the concept_id field.  
+<li>concept_metadata (stores metadata for concepts)
 
-DDL to create the table:
->CREATE TABLE concept_metadata (  
->    concept_id int NOT NULL,  
->    concept_category varchar(20),  
->    reuse_status varchar(20),  
->    CONSTRAINT chk_concept_category CHECK (concept_category IN ('A', 'SA', 'SC', 'M', 'J')),  
->    CONSTRAINT chk_reuse_status CHECK (reuse_status IS NULL OR reuse_status IN ('RF', 'RP', 'R')),  
->    FOREIGN KEY (concept_id)  
->    REFERENCES concept (concept_id)  
->);
+<li>concept_relationship_metadata (stores metadata for a relationship between two concepts)
+</li>
+</ul>
+<h1>concept_metadata table</h1>
 
-# concept_relationship_metadata
-The concept_relationship_metadata table stores metadata for each relationship between concepts from the main concept_relationship table.  
-The link between the main concept_relationship table and the concept_relationship_metadata table is carried out by the concept_id_1, concept_id_2 and relationship_id fields.  
 
-DDL to create the table:
->CREATE TABLE concept_relationship_metadata (  
->    concept_id_1 int NOT NULL,  
->    concept_id_2 int NOT NULL,  
->    relationship_id varchar(20) NOT NULL,  
->    relationship_predicate_id VARCHAR(20),  
->    relationship_group INT,  
->    mapping_source VARCHAR(50),  
->    confidence INT,  
->    mapping_tool VARCHAR(50),  
->    mapper VARCHAR(50),  
->    reviewer VARCHAR(50),  
->    FOREIGN KEY (concept_id_1, concept_id_2, relationship_id)  
->        REFERENCES devv5.concept_relationship (concept_id_1, concept_id_2, relationship_id),  
->    CONSTRAINT chk_relationship_predicate_id  
->        CHECK (relationship_predicate_id IN ('Eq', 'up', 'down')),  
->    CONSTRAINT chk_relationship_group  
->        CHECK (relationship_group IN (1, 2, 3)),  
->    CONSTRAINT chk_mapping_source  
->        CHECK (mapping_source IN ('UMLS', 'MEDDRA - SNOMED', 'etc.')),  
->    CONSTRAINT chk_confidence  
->        CHECK (confidence IN (0, 1)),  
->    CONSTRAINT chk_mapping_tool  
->        CHECK (mapping_tool IN ('BuildRxE', 'AM', 'custom BuildRxE')),  
->    CONSTRAINT chk_mapper  
->        CHECK (mapper IN ('OZ', 'AD', 'VK', 'etc.')),  
->    CONSTRAINT chk_reviewer  
->        CHECK (reviewer IN ('OZ', 'AD', 'VK', 'etc.'))  
->);
+<p>
+The concept_metadata table stores metadata for each concept from the concept table.
+</p>
+<p>
+The link between the concept table and the concept_metadata table is carried out by the concept_id field.
+</p>
+<p>
+<br>Table 1. Structure of the concept_metadata table
+</p>
+
+<table>
+  <tr>
+   <td>Field
+   </td>
+   <td>Data Type
+   </td>
+   <td>Nullable
+   </td>
+   <td>Accepted values
+   </td>
+   <td>Description
+   </td>
+  </tr>
+  <tr>
+   <td>concept_id
+   </td>
+   <td>INT
+   </td>
+   <td>No
+   </td>
+   <td>
+   </td>
+   <td>Foreign key to the concept table
+   </td>
+  </tr>
+  <tr>
+   <td>concept_category
+   </td>
+   <td>VARCHAR (20)
+   </td>
+   <td>Yes
+   </td>
+   <td>NULL, A, SA, SC, M, J<br><br>A – attribute of a clinical event rather than event itself (e.g. Dose Form, Brand Name) in a reference terminology (e.g., RxNorm Extension). Non-standard by design. 
+<p>
+SA – attribute of a clinical event in a source vocabulary. Should be mapped to A in the reference terminology. 
+<p>
+SC – source classification term in traditionally non-standard vocabularies. 
+<p>
+M – metadata (e.g. SNOMED relationships and models). 
+<p>
+J – junk codes (cannot be mapped due to incompatibility with OMOP model). Include flavors of NULL, codes not in scope, etc.
+   </td>
+   <td>If the concept can be mapped and is not mapped, it SHOULD be mapped. Otherwise it is a junk (non-mappable) and SHOULD NOT be mapped
+   </td>
+  </tr>
+  <tr>
+   <td>reuse_status
+   </td>
+   <td>VARCHAR (20)
+   </td>
+   <td>Yes
+   </td>
+   <td>NULL, RF, RP,R
+   </td>
+   <td>NULL - reuse either not assessed or not detected
+<p>
+F - name of a concept in concept table is  historical (actual name is unavailable in concept)
+<p>
+P - name of a concept in concept table is the actual (historical name is unavailable in concept)
+   </td>
+  </tr>
+</table>
+
+
+<h1>concept_relationship_metadata table</h1>
+
+
+<p>
+The concept_relationship_metadata table stores metadata for each relationship between concepts from the concept_relationship table.
+</p>
+<p>
+The link between the concept_relationship table and the concept_relationship_metadata table is carried out by the concept_id_1, concept_id_2 and relationship_id fields.
+</p>
+<p>
+Table 2. Structure of the concept_relationship_metadata table
+</p>
+
+<table>
+  <tr>
+   <td>Field
+   </td>
+   <td>Data Type
+   </td>
+   <td>Nullable
+   </td>
+   <td>Accepted values
+   </td>
+   <td>Description
+   </td>
+  </tr>
+  <tr>
+   <td>concept_id_1
+   </td>
+   <td>INT
+   </td>
+   <td>NO
+   </td>
+   <td>
+   </td>
+   <td rowspan="3" >Foreign key to the concept_relationship table
+   </td>
+  </tr>
+  <tr>
+   <td>concept_id_2
+   </td>
+   <td>INT
+   </td>
+   <td>NO
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>relationship_id
+   </td>
+   <td>VARCHAR(20)
+   </td>
+   <td>NO
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>relationship_predicate_id
+   </td>
+   <td>VARCHAR(20)
+   </td>
+   <td>Yes
+   </td>
+   <td>eq, up, down
+   </td>
+   <td>
+   </td>
+  </tr>
+  <tr>
+   <td>relationship_group
+   </td>
+   <td>INT
+   </td>
+   <td>Yes
+   </td>
+   <td>1, 2, 3, NULL
+   </td>
+   <td>Int values, indicating logical group of relationships
+   </td>
+  </tr>
+  <tr>
+   <td>mapping_source
+   </td>
+   <td>VARCHAR(50)
+   </td>
+   <td>Yes
+   </td>
+   <td>UMLS; MEDDRA - SNOMED, etc.
+   </td>
+   <td>Indicate the source of mapping candidates.
+   </td>
+  </tr>
+  <tr>
+   <td>confidence
+   </td>
+   <td>INT
+   </td>
+   <td>Yes
+   </td>
+   <td>0 - 1
+   </td>
+   <td>The strength of evidence, how confident you are in mappings
+   </td>
+  </tr>
+  <tr>
+   <td>mapping_tool
+   </td>
+   <td>VARCHAR(50)
+   </td>
+   <td>Yes
+   </td>
+   <td>BuildRxE; AM; custom BuildRxE<br><br>AM refers to automapping, custom BuildRxE refers to custom scripts used in some ETL Projects.
+   </td>
+   <td>Only used to indicate any sort of automation. Leave this field empty if you are mapping manually.
+   </td>
+  </tr>
+  <tr>
+   <td>mapper
+   </td>
+   <td>VARCHAR(50)
+   </td>
+   <td>Yes
+   </td>
+   <td>OZ; AD; VK, etc.
+   </td>
+   <td>The person who performed the mapping.
+   </td>
+  </tr>
+  <tr>
+   <td>reviewer
+   </td>
+   <td>VARCHAR(50)
+   </td>
+   <td>Yes
+   </td>
+   <td>OZ; AD; VK, etc.
+   </td>
+   <td>The person who performed the review.
+   </td>
+  </tr>
+</table>
