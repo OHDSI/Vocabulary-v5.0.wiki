@@ -234,3 +234,12 @@ Table 2. Structure of the concept_relationship_metadata table
    </td>
   </tr>
 </table>
+
+
+<h1>DDL</h1>
+
+
+<p>
+The DDL script to create concept_metadata and concept_relationship metadata tables can be found in the GitHub repository:<br>
+<a href="https://github.com/OHDSI/Vocabulary-v5.0/blob/reuse_metadata/working/DevV5_Metadata_DDL.sql">DevV5_Metadata_DDL.sql at OHDSI/Vocabulary-v5.0 </a>
+</p>
