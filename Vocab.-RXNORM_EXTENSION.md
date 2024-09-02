@@ -73,7 +73,7 @@ Units used in the strength determination are not added. They must be mapped to a
 
 ### Implementation
 
-Concepts from source vocabularies must be added following the [International drugs vocabulary implementation process](https://www.ohdsi.org/web/wiki/doku.php?id=implementation_international_drug_vocabulary).
+Concepts from source vocabularies must be added following the [International drugs vocabulary implementation process](https://github.com/OHDSI/Vocabulary-v5.0/wiki/International-Drug-Vocabulary-Implementation-Process).
 
 ## Result
 
