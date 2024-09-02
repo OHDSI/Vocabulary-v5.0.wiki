@@ -174,7 +174,7 @@ Table 2. Structure of the concept_relationship_metadata table
    </td>
    <td>1, 2, 3, NULL
    </td>
-   <td>Int values, indicating logical group of relationships
+   <td>Indicator of logical group of relationships designed to minimize unnecessary Variabe-Value permutations or strictly link several Variables(Events); 
    </td>
   </tr>
   <tr>
@@ -186,7 +186,7 @@ Table 2. Structure of the concept_relationship_metadata table
    </td>
    <td> <p>Libraries and referense sets: UMLS, MEDDRA - SNOMED, OHDSI; etc</p> <p>Tools: USAGI, BuilderRxE, LLM; etc</p>
    </td>
-   <td>Indicator of what library (-ies) was/were used to automate mapping and/or obviously specify the mapping tool applied.
+   <td>Indicator of what library(-ies) and or tool(s)  was/were used to automate mapping;
    </td>
   </tr>
   <tr>
@@ -215,10 +215,10 @@ Table 2. Structure of the concept_relationship_metadata table
 <p>AM-tool_U - stands for automapping via tool, uncurated;</p>
 <p>MM_C - stands for manual mapping, curated;</p> 
 <p>MM_U - stands for manual mapping, uncurated;</p>
-<p>NULL- mapping approach is not speciefed, likely manual;</p>
+<p>NULL- mapping approach is not specified, likely manual;</p>
 
    </td>
-   <td>Indicator of mapping approach with its curation status.
+   <td>Indicator of mapping approach with its curation status (controlled/curated or uncontrolled/uncurated).
    </td>
   </tr>
   <tr>
@@ -242,7 +242,7 @@ Table 2. Structure of the concept_relationship_metadata table
    </td>
    <td>OZ; AD; VK, etc.
    </td>
-   <td>The person who performed the review.
+   <td>The person who performed the mapping review.
    </td>
   </tr>
 </table>
