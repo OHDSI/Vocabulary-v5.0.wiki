@@ -30,3 +30,12 @@ All DRG concepts are of the Observation domain.
 | ----- | ----- |  
 | DRG | |
 | MS-DRG | |
+
+## **ETL process**
+
+
+
+1. If event_date &lt; = 2007-09-30 source DRG codes should be mapped to source_vocabulary_id = 'DRG' and source concept_class_id = 'DRG'
+2. If event_date > = 2007-10-01 source DRG codes should be mapped to source vocabulary_id = 'DRG' and source concept_class_id = 'MS-DRG'
+
+Note: MS-DRG codes of '156', '155', '251','154', '250' should be filtered using _invalid_reason is null_ due to the intersection of valid dates.
