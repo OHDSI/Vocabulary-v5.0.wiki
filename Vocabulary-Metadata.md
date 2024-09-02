@@ -59,7 +59,8 @@ The link between the concept table and the concept_metadata table is carried out
    </td>
    <td>Yes
    </td>
-   <td>NULL, A, SA, SC, M, J<br><br>A – attribute of a clinical event rather than event itself (e.g. Dose Form, Brand Name) in a reference terminology (e.g., RxNorm Extension). Non-standard by design. 
+   <td>NULL, A, SA, SC, M, J<br><br>
+<p>A – attribute of a clinical event rather than event itself (e.g. Dose Form, Brand Name) in a reference terminology (e.g., RxNorm Extension). Non-standard by design. 
 <p>
 SA – attribute of a clinical event in a source vocabulary. Should be mapped to A in the reference terminology. 
 <p>
@@ -81,10 +82,11 @@ J – junk codes (cannot be mapped due to incompatibility with OMOP model). Incl
    </td>
    <td>NULL, RF, RP,R
    </td>
-   <td>NULL - reuse either not assessed or not detected
+   <td>
+<p>NULL - reuse either not assessed or not detected
 <p>
 R - Designates that code is Reusable; no information available on temporal context of Reuse; state of name in concept table is undetermined;
-
+<p>
 RF - Designates that code will be Reused in Future: name of a concept in concept table is actual (latest available name form source); historical name is unavailable in concept
 <p>
 RP - Designates that code was Reused in Past: name of a concept in concept table is historical(first available name from in source); actual name is unavailable in concept
@@ -182,9 +184,9 @@ Table 2. Structure of the concept_relationship_metadata table
    </td>
    <td>Yes
    </td>
-   <td>UMLS; MEDDRA - SNOMED, etc.
+   <td> <p>Libraries and referense sets: UMLS, MEDDRA - SNOMED, OHDSI; etc</p> <p>Tools: USAGI, BuilderRxE, LLM; etc</p>
    </td>
-   <td>Indicate the source of mapping candidates.
+   <td>Indicator of what library (-ies) was/were used to automate mapping and/or obviously specify the mapping tool applied.
    </td>
   </tr>
   <tr>
@@ -206,9 +208,17 @@ Table 2. Structure of the concept_relationship_metadata table
    </td>
    <td>Yes
    </td>
-   <td>BuildRxE; AM; custom BuildRxE<br><br>AM refers to automapping, custom BuildRxE refers to custom scripts used in some ETL Projects.
+   <td> 
+<p>AM-lib_C - stands for automapping via library, curated;</p>
+<p>AM-lib_U - stands for automapping via library, uncurated;</p>
+<p>AM-tool_C - stands for automapping via tool, curated;</p>
+<p>AM-tool_U - stands for automapping via tool, uncurated;</p>
+<p>MM_C - stands for manual mapping, curated;</p> 
+<p>MM_U - stands for manual mapping, uncurated;</p>
+<p>NULL- mapping approach is not speciefed, likely manual;</p>
+
    </td>
-   <td>Only used to indicate any sort of automation. Leave this field empty if you are mapping manually.
+   <td>Indicator of mapping approach with its curation status.
    </td>
   </tr>
   <tr>
