@@ -1,39 +1,32 @@
-<h2><strong>ICD9CM</strong></h2>
+## **ICD9CM**
 
-
-<p>
 ICD9CM, often spelled “ICD-9-CM”, is a coding system in the USA, which is based on the WHO ICD9 coding system but has multiple additions and modifications.
-</p>
-<h3><strong>Transformation</strong></h3>
 
 
-<p>
-The procedures for transforming Concepts from the source to the OMOP Standard Vocabularies can be found <a href="https://github.com/OHDSI/Vocabulary-v5.0/tree/master/ICD9CM">here</a>.
-</p>
-<h3><strong>Concept Names</strong></h3>
+### **Transformation**
+
+The procedures for transforming Concepts from the source to the OMOP Standard Vocabularies can be found [here](https://github.com/OHDSI/Vocabulary-v5.0/tree/master/ICD9CM).
 
 
-<p>
+### **Concept Names**
+
 All Concepts are assigned the longest of all available names.
-</p>
-<h3><strong>Concept Code</strong></h3>
 
 
-<p>
+### **Concept Code**
+
 All ICD9CM codes are represented in the format containing the dot. For example, the Concept for “Eating disorder, unspecified” is stored under the concept_code “307.50”.
-</p>
-<h3><strong>Standard Concepts</strong></h3>
 
 
-<p>
+### **Standard Concepts**
+
 All ICD9CM codes are non-Standard.
-</p>
-<h3><strong>Concept Classes</strong></h3>
 
 
-<p>
+### **Concept Classes**
+
 ICD9CM Concept Classes identify each Concept as part of the general coding scheme of diagnoses and disorders, the codes for health status and contact with health services (V codes, starting with the letter “V”) and those for external causes of injury (E codes, starting with the letter “E”). In addition, the Concept Classes distinguish between billing and non-billing codes. These are defined according to the Health Care Services Coding System of the Centers of Medicare and Medicaid Services (CMS). Billing codes are those that are used for reimbursement of services, while non-billing codes are Chapter, Category or Sub Category codes.
-</p>
+
 
 <table>
   <tr>
@@ -135,12 +128,11 @@ ICD9CM Concept Classes identify each Concept as part of the general coding schem
 </table>
 
 
-<h3><strong>Domains</strong></h3>
 
+### **Domains**
 
-<p>
 For each ICD9CM Concept, the Domain is inferred from the SNOMED Concept it is mapped to. If a ICD9CM Source Concept is mapped to more than one target SNOMED Concept, a combination Domain is assigned.
-</p>
+
 
 <table>
   <tr>
@@ -194,36 +186,29 @@ For each ICD9CM Concept, the Domain is inferred from the SNOMED Concept it is ma
 </table>
 
 
-<h3><strong>Concept Relationships</strong></h3>
 
+### **Concept Relationships**
 
-<p>
 There are two types of relationships for ICD9CM: Mapping and hieararchical relationships.
-</p>
-<h4><strong>ICD9CM to SNOMED map</strong></h4>
 
 
-<p>
+#### **ICD9CM to SNOMED map**
+
 ICD9CM concepts are non-Standard Concepts and therefore are mapped to Standard Concepts through records in the CONCEPT_RELATIONSHIP table. All such mappings point to SNOMED-based concepts. Most of these SNOMED Concepts are in the Condition Domain, but despite the fact that ICD9CM is a “Classification of Disease” some of them get mapped to Procedure, Measurement and Observation Domain Concepts. All mappings are manually maintained by a team of curators.
-</p>
-<p>
-Most mappings establish one-to-one equivalence between the Concepts. However, some ICD9CM Concepts are pre-coordinated (consist of several semantic components), contain negations, declarations about conditions at an unspecified time in the past (e.g. medical history of), declarations about people other than the patient (e.g. family history), lab test findings, mixed mother/child conditions or Observations. All these cases are properly handled as described in the <a href="https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:mapping">Mapping description</a>.
-</p>
-<h4><strong>Instructions for ETL</strong></h4>
+
+Most mappings establish one-to-one equivalence between the Concepts. However, some ICD9CM Concepts are pre-coordinated (consist of several semantic components), contain negations, declarations about conditions at an unspecified time in the past (e.g. medical history of), declarations about people other than the patient (e.g. family history), lab test findings, mixed mother/child conditions or Observations. All these cases are properly handled as described in the [Mapping description](https://ohdsi.github.io/CommonDataModel/vocabulary.html).
 
 
-<p>
+#### **Instructions for ETL**
+
 All ICD9CM concepts are non-Standard. That means, they have to be mapped to the corresponding Standard Concepts using the CONCEPT_RELATIONSHIP table (“Maps to” and occasionally “Maps to value” records). Most of them map to single Condition Concepts, generating one-to-one records in the CONDITION_OCCURRENCE table, but some of them create multiple records or mappings to other domains.
-</p>
-<h4><strong>Hierarchical relationships between 3, 4 and 5-characer Concepts</strong></h4>
 
 
-<p>
+#### **Hierarchical relationships between 3, 4 and 5-characer Concepts**
+
 These are constructed for those Concepts where the shorter code is entirely subsumed by longer one. Note that these relationships also exist between 3 and 5-digit codes according to these rules, which deviates from the preferred convention that “Subsumes” and “Is a” relationships only exist between directly related Concepts.
-</p>
-<h3><strong>Hierarchy</strong></h3>
 
 
-<p>
+### **Hierarchy**
+
 ICD9CM Concepts are non-Standard Concepts and therefore do not participate in the hierarchy of the CONCEPT_ANCESTOR table.
-</p>
