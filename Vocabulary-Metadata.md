@@ -160,9 +160,12 @@ Table 2. Structure of the concept_relationship_metadata table
    </td>
    <td>Yes
    </td>
-   <td>eq, up, down
+   <td><p>eq - equivalent [exactMatch],</p>
+<p>up-  uphill [broadMatch],</p>
+<p>down - downhill [narrowMatch]
+
    </td>
-   <td>
+   <td> Measure of mapping precision
    </td>
   </tr>
   <tr>
