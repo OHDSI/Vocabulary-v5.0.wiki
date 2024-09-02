@@ -83,9 +83,11 @@ J – junk codes (cannot be mapped due to incompatibility with OMOP model). Incl
    </td>
    <td>NULL - reuse either not assessed or not detected
 <p>
-F - name of a concept in concept table is  historical (actual name is unavailable in concept)
+R - Designates that code is Reusable; no information available on temporal context of Reuse; state of name in concept table is undetermined;
+
+RF - Designates that code will be Reused in Future: name of a concept in concept table is actual (latest available name form source); historical name is unavailable in concept
 <p>
-P - name of a concept in concept table is the actual (historical name is unavailable in concept)
+RP - Designates that code was Reused in Past: name of a concept in concept table is historical(first available name from in source); actual name is unavailable in concept
    </td>
   </tr>
 </table>
