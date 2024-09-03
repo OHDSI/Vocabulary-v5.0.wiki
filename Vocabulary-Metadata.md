@@ -80,16 +80,15 @@ J – junk codes (cannot be mapped due to incompatibility with OMOP model). Incl
    </td>
    <td>Yes
    </td>
-   <td>NULL, RF, RP,R
-   </td>
-   <td>
-<p>NULL - reuse either not assessed or not detected
+   <td><p>NULL - reuse either not assessed or not detected
 <p>
 R - Designates that code is Reusable; no information available on temporal context of Reuse; state of name in concept table is undetermined;
 <p>
-RF - Designates that code will be Reused in Future: name of a concept in concept table is actual (latest available name form source); historical name is unavailable in concept
+RF - Designates that code is Reused; concept table contains latest (Future) valid attributes (name, validity dates) provided by source
 <p>
-RP - Designates that code was Reused in Past: name of a concept in concept table is historical(first available name from in source); actual name is unavailable in concept
+RP - Designates that code is Reused;concept table contains first (Past)  valid attributes (name, validity dates) provided by source
+   </td>
+   <td>Determines is code reused or not; Reuse - complete change of semantics of code depending on its utilisation time
    </td>
   </tr>
 </table>
