@@ -80,6 +80,6 @@ Each release is accompanied by a standard [release note](https://github.com/OHDS
 
 **Q3**: Why would a standard concept_id change to non-standard without mapping?
 
-**A3**: This usually happens because of the changes done by the authors of the external vocabulary we adopted in OMOP (e.g. RxNorm, SNOMED, LOINC). Each vocabulary has its scope in terms of coverage and performs content improvement activities. Over time, some concepts may become out of scope (like withdrawn drugs), or get deprecated because of wrong design and therefore can't be straightforwardly mapped to a replacing concept, or these activities may be considered out of scope by the authoring organizations.
+**A3**: This usually happens because of the changes done by the authors of the external vocabularies we adopted in OMOP (e.g. RxNorm, SNOMED, LOINC). Each vocabulary has its scope in terms of coverage and performs content improvement activities. Over time, some concepts may become out of scope (drugs withdrawn from the market), or get deprecated because of wrong design and therefore can't be straightforwardly mapped to a replacing concept, or these activities may be considered out of scope by the authoring organizations.
 
 Also, OHDSI vocabularies don't represent the source vocabularies as is. Depending on the design choices in OMOP, only the pool of concepts is considered Standard. Content improvement activities or changes in the design can lead to status modification of certain concepts.
