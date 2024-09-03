@@ -41,6 +41,9 @@ This page contains information on specific domains.
 ### [Vocabularies](wiki/Standardized-Vocabularies)
 _This page is under construction. In future it will contain links to documentation on specific vocabularies_
 
+### [Vocabulary Metadata](wiki/Vocabulary-Metadata)
+_This page contains the information on metadata elements related to vocabulary content_
+
 ### [Vocabulary Statistics](wiki/Vocabulary-Statistics)
 This page is a current snapshot of the content of each vocabulary in numbers (domains, classes, relationships).
 
