@@ -88,7 +88,8 @@ RF - Designates that code is Reused; concept table contains latest (Future) vali
 <p>
 RP - Designates that code is Reused;concept table contains first (Past)  valid attributes (name, validity dates) provided by source
    </td>
-   <td>Determines if code is reused or not; Reuse - complete change of semantics of code depending on its utilisation time
+   <td>Determines if code is reused or not;
+   <p> _Reuse _- complete change of semantics of code depending on its utilization time
    </td>
   </tr>
 </table>
