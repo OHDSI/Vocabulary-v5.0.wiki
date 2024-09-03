@@ -177,7 +177,7 @@ Table 2. Structure of the concept_relationship_metadata table
    </td>
    <td>1, 2, 3, NULL
    </td>
-   <td>Indicator of logical group of relationships designed to minimize unnecessary Variabe-Value permutations or strictly link several Variables(Events); 
+   <td>Indicator of logic group of relationships designed to minimize unnecessary Variable-Value permutations or strictly link several Variables(Events); 
    </td>
   </tr>
   <tr>
