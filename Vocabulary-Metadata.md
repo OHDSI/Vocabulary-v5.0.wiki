@@ -84,9 +84,10 @@ J – junk codes (cannot be mapped due to incompatibility with OMOP model). Incl
 <p>
 R - Designates that code is Reusable; no information available on temporal context of Reuse; state of name in concept table is undetermined;
 <p>
-RF - Designates that code is Reused; concept table contains latest (Future) valid attributes (name, validity dates) provided by source
+RF -Designates that code is Reused in Future; current state of concept in concept table displays historically valid attributes (name, validity dates)  provided by source
 <p>
-RP - Designates that code is Reused; concept table contains first (Past)  valid attributes (name, validity dates) provided by source
+RP - Designates that code is Reused in Past; current state of concept in concept table displays actual valid attributes (name, validity dates) provided by source
+
    </td>
    <td>Determines if code is reused or not;
    <p> Reuse complete change of semantics of code depending on its utilization time
