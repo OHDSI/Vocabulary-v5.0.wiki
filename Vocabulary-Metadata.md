@@ -86,10 +86,10 @@ R - Designates that code is Reusable; no information available on temporal conte
 <p>
 RF - Designates that code is Reused; concept table contains latest (Future) valid attributes (name, validity dates) provided by source
 <p>
-RP - Designates that code is Reused;concept table contains first (Past)  valid attributes (name, validity dates) provided by source
+RP - Designates that code is Reused; concept table contains first (Past)  valid attributes (name, validity dates) provided by source
    </td>
    <td>Determines if code is reused or not;
-   <p> _Reuse _- complete change of semantics of code depending on its utilization time
+   <p> Reuse complete change of semantics of code depending on its utilization time
    </td>
   </tr>
 </table>
