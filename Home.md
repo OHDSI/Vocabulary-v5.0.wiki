@@ -59,3 +59,5 @@ Articles on specific topics not otherwise classified.
 ### [COVID-19 Vocabulary/ETL Instructions](https://github.com/OHDSI/Covid-19/wiki/Release)
 Instructions regarding COVID-19 terms.
 
+### [Historical Versions](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Historical-Versions)
+This page contains information on revisions, improvements and structural changes of the Standardized Vocabularies. 
