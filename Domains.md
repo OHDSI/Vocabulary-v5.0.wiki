@@ -442,10 +442,10 @@ However, for some of the categories, the assignment can be ambiguous. For these 
 
 
 
-* Condition
+* [Condition](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Condition-Domain)
 * [Currency](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Currency-Domain)
 * [Device](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Device-Domain)
-* Drug
+* [Drug](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Drug-Domain)
 * [Ethnicity](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Ethnicity-Domain)
 * [Gender](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Gender-Domain)
 * [Measurement](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Measurement-Domain)
