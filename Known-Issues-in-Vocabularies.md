@@ -10,13 +10,9 @@
 
 ## **SNOMED**
 
-1. For a substantial part of SNOMED concepts the validity dates in the concept table do not correspond to them in the sources. The possible reason is generally poor logic of date assignment in the SNOMED load_stage.
+1. In the [v20220829_major](https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20220829_1661776786) release, we revoked the "Concept poss_eq to" (Inactive possibly equivalent to active) from the list of replacement relationships. It means that "Maps to" relationships will no longer be automatically constructed based on "Concept poss_eq to". This [decision was taken](https://forums.ohdsi.org/t/confused-by-select-from-concept-synonym-where-concept-id-40355052/12863) based on multiple erroneous "Maps to" relationships, previously built from "Concept poss_eq to" (because in many cases one from many was chosen randomly). Also, we allowed 1-to-many linkage for the "Concept poss_eq to" relationship so that multiple relationships that are provided by the source will be included in the concept_relationship table, e.g. "[Integument anomalies: [ichthyosis congenita] or [Darier's] or [keratosis follicularis] or [Meige's] or [Milroy's] or [Mongolian spots] or [pseudoxanthoma elasticum] or [congenital NOS]](https://athena.ohdsi.org/search-terms/terms/40355052)" concept has [7 such links](https://github.com/OHDSI/Vocabulary-v5.0/issues/440). All historical "Maps to" relationships that were build based on "Concept poss_eq to" are preserved for now but will be tagged for removal in a later clean-up job.
 
-2. A [substantial part of concepts](https://github.com/OHDSI/Vocabulary-v5.0/blob/bdae92acd0c3eae7e7d81bcdc42ad290937b9aaf/working/manual_checks_after_generic.sql#L406) with replacement relationships ("Concept replaced by", "Concept same_as to", "Concept alt_to to", "Concept was_a to") do not have valid "Maps to" relationships. A possible reason is a wrong location of the "AddFreshMapsTo" function in the load_stages or conflicting function vs load_stage logic.
-
-3. In the [v20220829_major](https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20220829_1661776786) release, we revoked the "Concept poss_eq to" (Inactive possibly equivalent to active) from the list of replacement relationships. It means that "Maps to" relationships will no longer be automatically constructed based on "Concept poss_eq to". This [decision was taken](https://forums.ohdsi.org/t/confused-by-select-from-concept-synonym-where-concept-id-40355052/12863) based on multiple erroneous "Maps to" relationships, previously built from "Concept poss_eq to" (because in many cases one from many was chosen randomly). Also, we allowed 1-to-many linkage for the "Concept poss_eq to" relationship so that multiple relationships that are provided by the source will be included in the concept_relationship table, e.g. "[Integument anomalies: [ichthyosis congenita] or [Darier's] or [keratosis follicularis] or [Meige's] or [Milroy's] or [Mongolian spots] or [pseudoxanthoma elasticum] or [congenital NOS]](https://athena.ohdsi.org/search-terms/terms/40355052)" concept has [7 such links](https://github.com/OHDSI/Vocabulary-v5.0/issues/440). All historical "Maps to" relationships that were build based on "Concept poss_eq to" are preserved for now but will be tagged for removal in a later clean-up job.
-
-4. We've missed a small part of the deStandardization/mapping of historical and vaccine administration concepts (and probably some other groups). It mostly happens due to discrepancies in the hierarchy (most of the concepts derive from a single ancestor within a group, but a small portion of them are floating in SNOMED without a good hierarchy and should be pulled out manually, which inevitably results in missing concepts).
+2. We've missed a small part of the deStandardization/mapping of historical and vaccine administration concepts (and probably some other groups). It mostly happens due to discrepancies in the hierarchy (most of the concepts derive from a single ancestor within a group, but a small portion of them are floating in SNOMED without a good hierarchy and should be pulled out manually, which inevitably results in missing concepts).
 
 
 
@@ -776,3 +772,39 @@ The Vocabulary Team usually includes such concepts in the nearest scheduled CPT4
    </td>
   </tr>
 </table>
+
+## **CMS Place of Service**
+
+
+
+1. Since the vocabulary release [v20240830](https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20240830_1725004358.000000) one CMS Place of Service code appears to be reused: 
+
+<table>
+  <tr>
+   <td>
+<strong>concept_id</strong>
+   </td>
+   <td><strong>concept_code</strong>
+   </td>
+   <td><strong>Old concept name</strong>
+   </td>
+   <td><strong>New concept name</strong>
+   </td>
+   <td><strong>Reused code effective date</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>8970
+   </td>
+   <td>27
+   </td>
+   <td>Inpatient Long-term Care
+   </td>
+   <td>Outreach Site/ Street
+   </td>
+   <td>2023-10-01
+   </td>
+  </tr>
+</table>
+
+Unless the code reuse handling approach is implemented in OMOP, we preserve reused codes with old semantics.
