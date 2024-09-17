@@ -17,7 +17,7 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [*CDM](Vocab.-CDM) | OMOP Common DataModel | on demand | support not needed |
 | [CDT](Vocab.-CDT) | Current Dental Terminology (ADA) | on demand |
 | [*CGI](Vocab.-CGI) | Cancer Genome Interpreter (Pompeu Fabra University) | on demand |
-| [CIEL](Vocab.-CIEL) | Columbia International eHealth Laboratory (Columbia University) | on demand | Andrew Kanther |
+| [CIEL](Vocab.-CIEL) | Columbia International eHealth Laboratory (Columbia University) | on demand | Andrew Kanter |
 | [CIM10](Vocab.-CIM10) | International Classification of Diseases, Tenth Revision, French Edition (atih) | August 2024 | Irina Zherko |
 | [*CIViC](Vocab.-CIViC) | Clinical Interpretation of Variants in Cancer (civicdb.org) | on demand |
 | [*ClinVar](Vocab.-ClinVar) | ClinVar (NCBI) | on demand |
