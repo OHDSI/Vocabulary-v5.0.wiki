@@ -1,7 +1,11 @@
 <h1>Vocabulary Metadata</h1>
 
+[concept_metadata table](#concept_metadata)  
+[concept_relationship_metadata table](#concept_relationship_metadata)  
+[Visualized-metadata](#visualized-metadata)  
+[DDL](#DDL)  
 
-<h1>Description</h1>
+<h1 id="description">Description</h1>
 
 
 <p>
@@ -14,7 +18,11 @@ For Vocabularies, additional metadata is introduced, which is stored in two tabl
 <li>concept_relationship_metadata (stores metadata for a relationship between two concepts)
 </li>
 </ul>
-<h1>concept_metadata table</h1>
+<h1 id="metadata-tables">Metadata tables</h1>
+
+
+<h2 id="concept_metadata-table">concept_metadata table</h2>
+<a id="concept_metadata"></a>
 
 
 <p>
@@ -59,14 +67,15 @@ The link between the concept table and the concept_metadata table is carried out
    </td>
    <td>Yes
    </td>
-   <td>NULL, A, SA, SC, M, J<br><br>
-<p>A – attribute of a clinical event rather than event itself (e.g. Dose Form, Brand Name) in a reference terminology (e.g., RxNorm Extension). Non-standard by design. 
+   <td>NULL, A, SA, SC, M, J
 <p>
-SA – attribute of a clinical event in a source vocabulary. Should be mapped to A in the reference terminology. 
+A – attribute of a clinical event rather than event itself (e.g. Dose Form, Brand Name) in a reference terminology (e.g., RxNorm Extension). Non-standard by design.
 <p>
-SC – source classification term in traditionally non-standard vocabularies. 
+SA – attribute of a clinical event in a source vocabulary. Should be mapped to A in the reference terminology.
 <p>
-M – metadata (e.g. SNOMED relationships and models). 
+SC – source classification term in traditionally non-standard vocabularies.
+<p>
+M – metadata (e.g. SNOMED relationships and models).
 <p>
 J – junk codes (cannot be mapped due to incompatibility with OMOP model). Include flavors of NULL, codes not in scope, etc.
    </td>
@@ -80,24 +89,24 @@ J – junk codes (cannot be mapped due to incompatibility with OMOP model). Incl
    </td>
    <td>Yes
    </td>
-   <td><p>NULL - reuse either not assessed or not detected
+   <td>NULL - reuse either not assessed or not detected
 <p>
 R - Designates that code is Reusable; no information available on temporal context of Reuse; state of name in concept table is undetermined;
 <p>
-RF -Designates that code is Reused in Future; current state of concept in concept table displays historically valid attributes (name, validity dates)  provided by source
+RF -Designates that code is Reused in Future; current state of concept in concept table displays historically valid attributes (name, validity dates) provided by source
 <p>
 RP - Designates that code is Reused in Past; current state of concept in concept table displays actual valid attributes (name, validity dates) provided by source
-
    </td>
    <td>Determines if code is reused or not;
-   <p> Reuse complete change of semantics of code depending on its utilization time
+<p>
+Reuse complete change of semantics of code depending on its utilization time
    </td>
   </tr>
 </table>
 
 
-<h1>concept_relationship_metadata table</h1>
-
+<h2 id="concept_relationship_metadata-table">concept_relationship_metadata table</h2>
+<a id="concept_relationship_metadata"></a>
 
 <p>
 The concept_relationship_metadata table stores metadata for each relationship between concepts from the concept_relationship table.
@@ -161,12 +170,13 @@ Table 2. Structure of the concept_relationship_metadata table
    </td>
    <td>Yes
    </td>
-   <td><p>eq - equivalent [exactMatch],</p>
-<p>up-  uphill [broadMatch],</p>
-<p>down - downhill [narrowMatch]
-
+   <td>eq - equivalent [exactMatch],
+<p>
+up-  uphill [broadMatch]
+<p>
+down - downhill [narrowMatch]
    </td>
-   <td> Measure of mapping precision
+   <td>measure of mapping precision
    </td>
   </tr>
   <tr>
@@ -177,8 +187,12 @@ Table 2. Structure of the concept_relationship_metadata table
    <td>Yes
    </td>
    <td>1, 2, 3, NULL
+<p>
+Indicator of logical group of relationships designed to minimize unnecessary Variabe-Value permutations or strictly link several Variables(Events);
    </td>
-   <td>Indicator of logic group of relationships designed to minimize unnecessary Variable-Value permutations or strictly link several Variables(Events); 
+   <td>1, 2, 3, NULL
+<p>
+Indicator of logical group of relationships designed to minimize unnecessary Variabe-Value permutations or strictly link several Variables(Events);
    </td>
   </tr>
   <tr>
@@ -188,9 +202,11 @@ Table 2. Structure of the concept_relationship_metadata table
    </td>
    <td>Yes
    </td>
-   <td> <p>Libraries and referense sets: UMLS, MEDDRA - SNOMED, OHDSI; etc</p> <p>Tools: USAGI, BuilderRxE, LLM; etc</p>
+   <td>Libraries and referense sets: UMLS, MEDDRA - SNOMED, OHDSI; etc
+<p>
+Tools: USAGI, BuilderRxE, LLM; etc
    </td>
-   <td>Indicator of what library(-ies) and or tool(s)  was/were used to automate mapping;
+   <td>Indicator of what library(-ies) and/or tool(s) was/were used to automate mapping;
    </td>
   </tr>
   <tr>
@@ -212,15 +228,19 @@ Table 2. Structure of the concept_relationship_metadata table
    </td>
    <td>Yes
    </td>
-   <td> 
-<p>AM-lib_C - stands for automapping via library, curated;</p>
-<p>AM-lib_U - stands for automapping via library, uncurated;</p>
-<p>AM-tool_C - stands for automapping via tool, curated;</p>
-<p>AM-tool_U - stands for automapping via tool, uncurated;</p>
-<p>MM_C - stands for manual mapping, curated;</p> 
-<p>MM_U - stands for manual mapping, uncurated;</p>
-<p>NULL- mapping approach is not specified, likely manual;</p>
-
+   <td>AM-lib_C - stands for automapping via library, curated;
+<p>
+AM-lib_U - stands for automapping via library, uncurated;
+<p>
+AM-tool_C - stands for automapping via tool, curated;
+<p>
+AM-tool_U - stands for automapping via tool, uncurated;
+<p>
+MM_C - stands for manual mapping, curated;
+<p>
+MM_U - stands for manual mapping, uncurated;
+<p>
+NULL- mapping approach is not specified, likely manual;
    </td>
    <td>Indicator of mapping approach with its curation status (controlled/curated or uncontrolled/uncurated).
    </td>
@@ -246,16 +266,26 @@ Table 2. Structure of the concept_relationship_metadata table
    </td>
    <td>OZ; AD; VK, etc.
    </td>
-   <td>The person who performed the mapping review.
+   <td>The person who performed the review.
    </td>
   </tr>
 </table>
 
 
-<h1>DDL</h1>
+<h1></h1>
+
+
+<h1 id="visualized-metadata">Visualized metadata</h1>
+<a id="visualized-metadata"></a>
+
+</p>
+<h1 id="ddl">DDL</h1>
+<a id="concept_relationship_metadata"></a>
 
 
 <p>
-The DDL script to create concept_metadata and concept_relationship metadata tables can be found in the GitHub repository:<br>
-<a href="https://github.com/OHDSI/Vocabulary-v5.0/blob/reuse_metadata/working/DevV5_Metadata_DDL.sql">DevV5_Metadata_DDL.sql at OHDSI/Vocabulary-v5.0 </a>
+The DDL script to create concept_metadata and concept_relationship metadata tables can be found in the GitHub repository:
+</p>
+<p>
+<a href="https://github.com/OHDSI/Vocabulary-v5.0/blob/reuse_metadata/working/DevV5_Metadata_DDL.sql">DevV5_Metadata_DDL.sql at OHDSI/Vocabulary-v5.0</a>
 </p>
