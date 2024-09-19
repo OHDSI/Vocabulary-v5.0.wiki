@@ -296,9 +296,7 @@ The DDL script to create concept_metadata and concept_relationship metadata tabl
 
 
 <p>
-Metadata can be downloaded from the release page in the assets section.  
+Metadata can be downloaded from the release page in the assets section: <a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20240830_1725004358.000000">Release notes v20240830</a>  
+
 Metadata is in the form of CSV files that can be imported into a database.
-</p>
-<p>
-<a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20240830_1725004358.000000">Release notes v20240830</a>
 </p>
