@@ -13,6 +13,7 @@ Quick access:
 * [Vocabularies](Standardized-Vocabularies)
 * [Vocabulary Statistics](Vocabulary-Statistics)
 * [Vocabulary Development Process](Vocabulary-development-process)
+* [Vocabulary Metadata](Vocabulary-Metadata)
 * [Quality Assurance and Control](Quality-assurance-and-control)
 * [Known Issues in Vocabularies](Known-Issues-in-Vocabularies)
 * [Articles](Articles)
