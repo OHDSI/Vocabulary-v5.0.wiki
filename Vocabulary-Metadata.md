@@ -4,6 +4,7 @@
 [concept_relationship_metadata table](#concept_relationship_metadata)  
 [Visualized-metadata](#visualized-metadata)  
 [DDL](#DDL)  
+[Download Metadata](#download-metadata)  
 
 <h1 id="description">Description</h1>
 
@@ -288,4 +289,16 @@ The DDL script to create concept_metadata and concept_relationship metadata tabl
 </p>
 <p>
 <a href="https://github.com/OHDSI/Vocabulary-v5.0/blob/reuse_metadata/working/DevV5_Metadata_DDL.sql">DevV5_Metadata_DDL.sql at OHDSI/Vocabulary-v5.0</a>
+</p>
+
+<h1 id="download">Download Metadata</h1>
+<a id="download-metadata"></a>
+
+
+<p>
+Metadata can be downloaded from the release page in the assets section.  
+Metadata is in the form of CSV files that can be imported into a database.
+</p>
+<p>
+<a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20240830_1725004358.000000">Release notes v20240830</a>
 </p>
