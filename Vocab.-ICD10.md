@@ -459,5 +459,5 @@ For each Concept, the Domain is inferred from the Target Concept it is mapped to
 <strong>Concept Relationships</strong>
 </p>
 <p>
-In most cases, mappings are reused from ICD10. In the case of manual mappings consistency is supported through CDE.
+In most cases, mappings are reused from ICD10. In the case of manual mappings consistency is supported through the CDE.
 </p>
