@@ -42,7 +42,7 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [DPD](Vocab.-DPD) | Drug Product Database (Health Canada) | on demand |
 | [DRG](Vocab.-DRG) | Diagnosis-related group (CMS) | on demand |
 | [*Drug Type](Vocab.-Drug_Type) | OMOP Drug Exposure Type | retired | support not needed |
-| [*EDI](Vocab.-EDI) | Korean Electronic Data Interchange code system (HIRA) | on demand | Seng Chan You |
+| [EDI](Vocab.-EDI) | Korean Electronic Data Interchange code system (HIRA) | on demand | Seng Chan You |
 | [*EphMRA ATC](Vocab.-EphMRA_ATC) | Anatomical Classification of Pharmaceutical Products (EphMRA) | on demand |
 | [*Episode](Vocab.-Episode) | OMOP Episode | on demand |
 | [*Episode Type](Vocab.-Episode_Type) | OMOP Episode Type | retired | support not needed |
