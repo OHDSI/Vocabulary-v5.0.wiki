@@ -7,3 +7,4 @@ All source files are provided by STATISTICS KOREA.
 
 ## Standard Concepts
 KCD7 concepts are Non-standard as they are being mapped to Standard Concepts.
+Please, visit the [ICD10 page](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-ICD10) to learn more about the KCD7 transformation process.
