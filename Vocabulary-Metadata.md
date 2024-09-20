@@ -23,7 +23,6 @@ For Vocabularies, additional metadata is introduced, which is stored in two tabl
 
 
 <h2 id="concept_metadata-table">concept_metadata table</h2>
-<a id="concept_metadata"></a>
 
 
 <p>
