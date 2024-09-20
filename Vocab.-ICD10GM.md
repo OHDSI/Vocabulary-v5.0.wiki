@@ -9,7 +9,7 @@ If you use this material in scientific publications, please cite according to th
 Please note:
 The creation is done using the machine-readable version of the German Institute for Medical Documentation and Information (DIMDI). („Die Erstellung erfolgt unter Verwendung der maschinenlesbaren Fassung des Deutschen Instituts für Medizinische Dokumentation und Information (DIMDI).“)
 
-Existing matching codes in ICD10 (WHO) have been used for
+Existing matching codes in [ICD10 (WHO)](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-ICD10) have been used for
 
   * applying English translation and
   * mapping to standard concepts
