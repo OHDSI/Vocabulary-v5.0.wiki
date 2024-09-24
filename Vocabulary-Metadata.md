@@ -1,6 +1,7 @@
 <h1>Vocabulary Metadata</h1>
+<h2>Content</h2>  
 
-[concept_metadata table](#concept_metadata)  
+[Description](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocabulary-Metadata/_edit#description)
 [concept_relationship_metadata table](#concept_relationship_metadata)  
 [Visualized-metadata](#visualized-metadata)  
 [DDL](#DDL)  
@@ -276,8 +277,8 @@ NULL- mapping approach is not specified, likely manual;
 
 
 <h1 id="visualized-metadata">Visualized metadata</h1>
-<a id="visualized-metadata"></a>
-
+<img src="https://github.com/OHDSI/Vocabulary-v5.0/blob/reuse_metadata/wiki_imgs/Metadata/concept_relationship_metadata.png" title="metadata 1">
+<img src="https://github.com/OHDSI/Vocabulary-v5.0/blob/reuse_metadata/wiki_imgs/Metadata/metadata_mapping.png" title="metadata 2">
 </p>
 <h1 id="ddl">DDL</h1>
 <a id="concept_relationship_metadata"></a>
@@ -295,7 +296,8 @@ The DDL script to create concept_metadata and concept_relationship metadata tabl
 
 
 <p>
-Metadata can be downloaded from the release page in the assets section: <a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20240830_1725004358.000000">Release notes v20240830</a>  
+Metadata can be downloaded from the release page in the assets section: 
+<a href="[https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20240830_1725004358.000000">Release notes v20240830](https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20240830_1725004358.000000#assets)</a>  
 
 Metadata is in the form of CSV files that can be imported into a database.
 </p>
