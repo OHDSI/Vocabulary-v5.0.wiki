@@ -1,8 +1,4 @@
-<h1>Vocabulary Metadata</h1>
-
-
 <h1>Content</h1>
-
 
 <p>
 <a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocabulary-Metadata/#description">Description</a>
