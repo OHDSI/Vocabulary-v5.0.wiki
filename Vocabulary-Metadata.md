@@ -1,13 +1,28 @@
 <h1>Vocabulary Metadata</h1>
-<h2>Content</h2>  
 
-[Description](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocabulary-Metadata/_edit#description)
-[concept_relationship_metadata table](#concept_relationship_metadata)  
-[Visualized-metadata](#visualized-metadata)  
-[DDL](#DDL)  
-[Download Metadata](#download-metadata)  
 
-<h1 id="description">Description</h1>
+<h1>Content</h1>
+
+
+<p>
+<a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocabulary-Metadata/#description">Description</a>
+</p>
+<p>
+<a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocabulary-Metadata/#concept_metadata-table">concept metadata table</a>
+</p>
+<p>
+<a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocabulary-Metadata/#concept_relationship_metadata-table">concept_relationship metadata table</a>
+</p>
+<p>
+<a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocabulary-Metadata/#visualized-metadata">Visualized metadata</a>
+</p>
+<p>
+<a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocabulary-Metadata/#ddl">DDL</a>
+</p>
+<p>
+<a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocabulary-Metadata/#download-metadata">Download Metadata</a>
+</p>
+<h1>Description</h1>
 
 
 <p>
@@ -20,10 +35,10 @@ For Vocabularies, additional metadata is introduced, which is stored in two tabl
 <li>concept_relationship_metadata (stores metadata for a relationship between two concepts)
 </li>
 </ul>
-<h1 id="metadata-tables">Metadata tables</h1>
+<h1>Metadata tables</h1>
 
 
-<h2 id="concept_metadata-table">concept_metadata table</h2>
+<h2>concept_metadata table</h2>
 
 
 <p>
@@ -106,8 +121,8 @@ Reuse complete change of semantics of code depending on its utilization time
 </table>
 
 
-<h2 id="concept_relationship_metadata-table">concept_relationship_metadata table</h2>
-<a id="concept_relationship_metadata"></a>
+<h2>concept_relationship_metadata table</h2>
+
 
 <p>
 The concept_relationship_metadata table stores metadata for each relationship between concepts from the concept_relationship table.
@@ -276,12 +291,18 @@ NULL- mapping approach is not specified, likely manual;
 <h1></h1>
 
 
-<h1 id="visualized-metadata">Visualized metadata</h1>
+<h1>Visualized metadata</h1>
+
+
+<p>
 <img src="https://github.com/OHDSI/Vocabulary-v5.0/blob/reuse_metadata/wiki_imgs/Metadata/concept_relationship_metadata.png" title="metadata 1">
+</p>
+<p>
 <img src="https://github.com/OHDSI/Vocabulary-v5.0/blob/reuse_metadata/wiki_imgs/Metadata/metadata_mapping.png" title="metadata 2">
 </p>
-<h1 id="ddl">DDL</h1>
-<a id="concept_relationship_metadata"></a>
+<p>
+
+<h1>DDL</h1>
 
 
 <p>
@@ -290,14 +311,17 @@ The DDL script to create concept_metadata and concept_relationship metadata tabl
 <p>
 <a href="https://github.com/OHDSI/Vocabulary-v5.0/blob/reuse_metadata/working/DevV5_Metadata_DDL.sql">DevV5_Metadata_DDL.sql at OHDSI/Vocabulary-v5.0</a>
 </p>
-
-<h1 id="download">Download Metadata</h1>
-<a id="download-metadata"></a>
+<h1>Download Metadata</h1>
 
 
 <p>
 Metadata can be downloaded from the release page in the assets section: 
-<a href="[https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20240830_1725004358.000000">Release notes v20240830](https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20240830_1725004358.000000#assets)</a>  
+</p>
+<ul>
 
+<li><a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20240830_1725004358.000000#assets">Release notes v20240830</a>
+</li>
+</ul>
+<p>
 Metadata is in the form of CSV files that can be imported into a database.
 </p>
