@@ -39,10 +39,10 @@ Upcoming changes in future releases that could affect ETL or studies.
 This page contains information on specific domains.
 
 ### [Vocabularies](wiki/Standardized-Vocabularies)
-_This page is under construction. In future, it will contain links to documentation on specific vocabularies_
+This page contains links to documentation on specific vocabularies.
 
 ### [Vocabulary Metadata](wiki/Vocabulary-Metadata)
-This page contains information on metadata elements related to vocabulary content
+This page contains information on metadata elements related to vocabulary content.
 
 ### [Vocabulary Statistics](wiki/Vocabulary-Statistics)
 This page is a current snapshot of the content of each vocabulary in numbers (domains, classes, relationships).
