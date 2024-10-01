@@ -35,6 +35,9 @@ Release notes (automatically generated) provide information about changes in pas
 ### [Upcoming Changes](wiki/Upcoming-changes)
 Upcoming changes in future releases that could affect ETL or studies.
 
+### [Quality Management System reports](wiki/Quality-Management-System-reports)
+The reports on adherence to the OHDSI Vocabulary Principles.
+
 ### [Domains](wiki/Domains)
 This page contains information on specific domains.
 
