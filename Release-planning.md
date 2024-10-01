@@ -265,7 +265,7 @@ The following table outlines the vocabularies included in each release as per th
   <tr>
    <td>Community contribution
    </td>
-   <td>Route simplification and relationships*
+   <td>Route Domain refinement*
    </td>
   </tr>
   <tr>
