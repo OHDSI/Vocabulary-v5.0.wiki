@@ -263,6 +263,12 @@ The following table outlines the vocabularies included in each release as per th
    </td>
   </tr>
   <tr>
+   <td>Post-coordination rollback
+   </td>
+   <td>-
+   </td>
+  </tr>
+  <tr>
    <td>Community contribution
    </td>
    <td>Route Domain refinement*
