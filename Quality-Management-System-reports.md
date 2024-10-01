@@ -9,7 +9,7 @@ There are two types of reports:
 
 
 
-* **The short report** contains brief principles problem description, examples and statistics on the Vocabulary Principles at the time of the current release, as well as the dynamics of changes compared to previous releases.
+* **The short report** contains a brief principles problem description, examples, and statistics on the Vocabulary Principles at the time of the current release, as well as the dynamics of changes compared to previous releases.
 * **The detailed reports** that are published for some of the key principles. In these documents, users can find our investigation on each of the vocabulary principles: problem description, examples, and detailed statistics.
 
 
@@ -37,7 +37,7 @@ The reports are updated with each release and published in the Assets section of
 
 
 1. [Report on vocabulary principles (short)](https://github.com/OHDSI/Vocabulary-v5.0/releases/download/v20240830_1725004358.000000/Report_on_vocabulary_principles_short_v20240830.pdf)
-2. Unique Standard Concepts principle detailed report _(coming soon…)_
-3. Pre-defined Domains principle detailed report _(coming soon…)_
-4. Comprehensive Coverage principle detailed report _(coming soon…)_
-5. Polyhierarchy principle detailed report _(coming soon…)_
+2. [Unique Standard Concepts principle detailed report](https://github.com/OHDSI/Vocabulary-v5.0/releases/download/v20240830_1725004358.000000/Report_on_unique_standard_concept_principle_v20240830.pdf)
+3. [Pre-defined Domains principle detailed report](https://github.com/OHDSI/Vocabulary-v5.0/releases/download/v20240830_1725004358.000000/Report_on_pre-defined_domain_principle_v20240830.pdf)
+4. Comprehensive Coverage principle detailed report *(coming soon…)*
+5. Polyhierarchy principle detailed report *(coming soon…)*
