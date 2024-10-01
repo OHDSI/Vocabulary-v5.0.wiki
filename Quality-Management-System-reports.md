@@ -37,7 +37,7 @@ The reports are updated with each release and published in the Assets section of
 
 
 1. [Report on vocabulary principles (short)](https://github.com/OHDSI/Vocabulary-v5.0/releases/download/v20240830_1725004358.000000/Report_on_vocabulary_principles_short_v20240830.pdf)
-2. [Unique Standard Concepts principle detailed report](https://github.com/OHDSI/Vocabulary-v5.0/releases/download/v20240830_1725004358.000000/Report_on_unique_standard_concept_principle_v20240830.pdf)
-3. [Pre-defined Domains principle detailed report](https://github.com/OHDSI/Vocabulary-v5.0/releases/download/v20240830_1725004358.000000/Report_on_pre-defined_domain_principle_v20240830.pdf)
-4. Comprehensive Coverage principle detailed report *(coming soon…)*
-5. Polyhierarchy principle detailed report *(coming soon…)*
+2. [Report on the Unique Standard Concepts principle](https://github.com/OHDSI/Vocabulary-v5.0/releases/download/v20240830_1725004358.000000/Report_on_unique_standard_concept_v20240830.pdf)
+3. [Report on the Pre-defined Domains principle](https://github.com/OHDSI/Vocabulary-v5.0/releases/download/v20240830_1725004358.000000/Report_on_pre-defined_domain_principle_v20240830.pdf)
+4. Report on the Comprehensive Coverage principle *(coming soon…)*
+5. Report on the Polyhierarchy principle *(coming soon…)*
