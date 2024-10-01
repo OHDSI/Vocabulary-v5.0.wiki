@@ -5,13 +5,13 @@ This page provides you with the planned maintenance and improvement activities a
 
 
 <p>
-<a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Release-planning/_edit#principles">Principles</a>
+<a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Release-planning/#principles">Principles</a>
 </p>
 <p>
-<a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Release-planning/_edit#activities-per-releases">Activities per releases</a>
+<a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Release-planning/#activities-per-releases">Activities per releases</a>
 </p>
 <p>
-<a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Release-planning/_edit#improvement-activities">Improvement activities</a>
+<a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Release-planning/#improvement-activities">Improvement activities</a>
 </p>
 <h2><strong>Principles</strong></h2>
 
