@@ -1,6 +1,6 @@
 # Quality Management System reports
 
-Here we present the reports on adherence to the OHDSI Vocabulary Principles. A detailed principles description can be found on the GitHub [wiki](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Introduction#principles) page.  
+Here we present the reports on adherence to the [OHDSI Vocabulary Principles](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Introduction#principles). A detailed principles description can be found on the GitHub [wiki](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Introduction#principles) page.  
 
 
 ## Report types
