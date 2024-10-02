@@ -490,7 +490,7 @@ Complex contribution for August 2025 will be prioritized and selected in July 20
   <tr>
    <td>CIEL
    </td>
-   <td>Refresh + modifications (Andy Kanther)
+   <td>Refresh + modifications (Andrew Kanter)
    </td>
   </tr>
   <tr>
