@@ -14,6 +14,7 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [CAP](Vocab.-CAP) | CAP electronic Cancer Checklists (College of American Pathologists) | on demand |
 | [CCAM](Vocab.-CCAM) | Common Classification of Medical Acts (CEAP) | on demand |
 | [*CCS](Vocab.-CCS) | Clinical Classifications Software for ICD-9-CM (HCUP) | on hold |
+| [CDISC](https://github.com/OHDSI/Vocabulary-v5.0/wiki/CDISC) | Clinical Data Interchange Standards Consortium | on demand | Irina Zherko, Vlad Korsik
 | [*CDM](Vocab.-CDM) | OMOP Common DataModel | on demand | support not needed |
 | [CDT](Vocab.-CDT) | Current Dental Terminology (ADA) | on demand |
 | [*CGI](Vocab.-CGI) | Cancer Genome Interpreter (Pompeu Fabra University) | on demand |
