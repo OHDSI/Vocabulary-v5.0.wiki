@@ -10,7 +10,7 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [APC](Vocab.-APC) | Ambulatory Payment Classification (CMS) | on demand |
 | [ATC](Vocab.-ATC) | WHO Anatomic Therapeutic Chemical Classification | August 2024 | Anton Tatur |
 | [BDPM](Vocab.-BDPM) | Public Database of Medications (Social-Sante) | on demand |
-| [*Cancer Modifier](Vocab.-Cancer_Modifier) | Diagnostic Modifiers of Cancer (OMOP) | on demand |
+| [Cancer Modifier](Vocab.-Cancer_Modifier) | Diagnostic Modifiers of Cancer (OMOP) | on demand |
 | [CAP](Vocab.-CAP) | CAP electronic Cancer Checklists (College of American Pathologists) | on demand |
 | [CCAM](Vocab.-CCAM) | Common Classification of Medical Acts (CEAP) | on demand |
 | [*CCS](Vocab.-CCS) | Clinical Classifications Software for ICD-9-CM (HCUP) | on hold |
@@ -73,7 +73,7 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [*ISBT Attribute](Vocab.-ISBT_Attribute) | Information Standard for Blood and Transplant 128 Product Attribute (ICCBBA) | on demand |
 | [*JAX](Vocab.-JAX) | The Clinical Knowledgebase (The Jackson Laboratory) | on demand |
 | [*JMDC](Vocab.-JMDC) | Japan Medical Data Center Drug Code (JMDC) | on demand | Dmitry Dymshyts |
-| [*KCD7](Vocab.-KCD7) | Korean Standard Classfication of Diseases and Causes of Death, 7th Revision (STATISTICS KOREA) | on demand |
+| [KCD7](Vocab.-KCD7) | Korean Standard Classfication of Diseases and Causes of Death, 7th Revision (STATISTICS KOREA) | on demand |
 | [*KDC](Vocab.-KDC) | Korean Drug Code (HIRA) | on demand |
 | [*KNHIS](Vocab.-KNHIS) | Korean Payer (KNHIS) | on demand |
 | [*Korean Revenue Code](Vocab.-Korean_Revenue_Code) | Korean Revenue Code (KNHIS) | on demand |
