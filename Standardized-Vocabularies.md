@@ -25,7 +25,7 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [*CMS Place of Service](Vocab.-CMS_Place_of_Service) | Place of Service Codes for Professional Claims (CMS) | on demand |
 | [*Cohort](Vocab.-Cohort) | Legacy OMOP HOI or DOI cohort | on demand | support not needed |
 | [*Cohort Type](Vocab.-Cohort_Type) | OMOP Cohort Type | retired | support not needed |
-| [*Concept Class](Vocab.-Concept_Class) | OMOP Concept Class | on demand | Timur Vakhitov |
+| [Concept Class](Vocab.-Concept_Class) | OMOP Concept Class | on demand | Aliaksei Katyshou |
 | [*Condition Status](Vocab.-Condition_Status) | OMOP Condition Status | on demand |
 | [*Condition Type](Vocab.-Condition_Type) | OMOP Condition Occurrence Type | retired | support not needed |
 | [*COSMIC](Vocab.-COSMIC) | Catalogue of Somatic Mutations in Cancer (Sanger Institute) | on hold |
@@ -35,11 +35,11 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [*CTD](Vocab.-CTD) | Comparative Toxicogenomic Database (NCSU) | on demand |
 | [Currency](Vocab.-Currency) | International Currency Symbol (ISO 4217) | on demand | support not needed |
 | [CVX](Vocab.-CVX) | CDC Vaccine Administered CVX (NCIRD) | August 2024 | Maria Rogozhkina | 
-| [*DA_France](Vocab.-DA_France) | Disease Analyzer France (IQVIA) | on demand |
+| [DA_France](Vocab.-DA_France) | Disease Analyzer France (IQVIA) | on demand |
 | [*Death Type](Vocab.-Death_Type) | OMOP Death Type | retired | support not needed |
 | [*Device Type](Vocab.-Device_Type) | OMOP Device Type | retired | support not needed |
 | [dm&d](Vocab.-dm&d) | Dictionary of Medicines and Devices (NHS) | on demand |
-| [*Domain](Vocab.-Domain) | OMOP Domain | on demand | Timur Vakhitov |
+| [Domain](Vocab.-Domain) | OMOP Domain | on demand | Aliaksei Katyshou |
 | [DPD](Vocab.-DPD) | Drug Product Database (Health Canada) | on demand |
 | [DRG](Vocab.-DRG) | Diagnosis-related group (CMS) | on demand |
 | [*Drug Type](Vocab.-Drug_Type) | OMOP Drug Exposure Type | retired | support not needed |
@@ -79,8 +79,8 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [*Korean Revenue Code](Vocab.-Korean_Revenue_Code) | Korean Revenue Code (KNHIS) | on demand |
 | [*Language](Vocab.-Language) | Language (OMOP) | on demand |
 | [LOINC](Vocab.-LOINC) | Logical Observation Identifiers Names and Codes (Regenstrief Institute) | August 2024 | Maria Rogozhkina |
-| [*LPD_Australia](Vocab.-LPD_Australia) | Longitudinal Patient Data Australia (IQVIA) | on demand |
-| [*LPD_Belgium](Vocab.-LPD_Belgium) | Longitudinal Patient Data Belgium (IQVIA) | on demand |
+| [LPD_Australia](Vocab.-LPD_Australia) | Longitudinal Patient Data Australia (IQVIA) | on demand |
+| [LPD_Belgium](Vocab.-LPD_Belgium) | Longitudinal Patient Data Belgium (IQVIA) | on demand |
 | [*MDC](Vocab.-MDC) | Major Diagnostic Categories (CMS) | on demand |
 | [MedDRA](Vocab.-MedDRA) | Medical Dictionary for Regulatory Activities (MSSO) | August 2024 | Mikita Salavei |
 | [*Medicare Specialty](Vocab.-Medicare_Specialty) | Medicare provider/supplier specialty codes (CMS) | on demand |
@@ -96,7 +96,7 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [*NDFRT](Vocab.-NDFRT) | National Drug File - Reference Terminology (VA) | on demand |
 | [*Nebraska Lexicon](Vocab.-Nebraska_Lexicon) | Nebraska Lexicon (UNMC) | on demand |
 | [*NFC](Vocab.-NFC) | New Form Code (EphMRA) | on demand |
-| [*None](Vocab.-None) | OMOP Standardized Vocabularies | on demand |  Timur Vakhitov |
+| [*None](Vocab.-None) | OMOP Standardized Vocabularies | on demand |  Aliaksei Katyshou |
 | [*Note Type](Vocab.-Note_Type) | OMOP Note Type | retired | support not needed |
 | [*NUCC](Vocab.-NUCC) | National Uniform Claim Committee Health Care Provider Taxonomy Code Set (NUCC) | on demand |
 | [*Observation Type](Vocab.-Observation_Type) | OMOP Observation Type | retired | support not needed |
@@ -118,7 +118,7 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [*Provider](Vocab.-Provider) | OMOP Provider | on demand |
 | [*Race](Vocab.-Race) | Race and Ethnicity Code Set (USBC) | on demand |
 | [*Read](Vocab.-Read) | NHS UK Read Codes Version 2 (HSCIC) | August 2024 | Maria Rogozhkina |
-| [*Relationship](Vocab.-Relationship) | OMOP Relationship | on demand |
+| [Relationship](Vocab.-Relationship) | OMOP Relationship | on demand |
 | [Revenue Code](Vocab.-Revenue_Code) | UB04/CMS1450 Revenue Codes (CMS) | on demand |
 | [RxNorm](Vocab.-RxNorm) | RxNorm (NLM) | August 2024 |  Oleg Zhuk |
 | [*RxNorm Extension](Vocab.-RxNorm_Extension) | RxNorm Extension (OMOP) | August 2024 (part of RxNorm update) |
@@ -143,5 +143,5 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [VANDF](Vocab.-VANDF) | Veterans Health Administration National Drug File (VA) | August 2023 |Varvara Savitskaya|
 | [*Visit](Vocab.-Visit) | OMOP Visit | on demand |
 | [*Visit Type](Vocab.-Visit_Type) | OMOP Visit Type | retired | support not needed |
-| [*Vocabulary](Vocab.-Vocabulary) | OMOP Vocabulary list | on demand | Timur Vakhitov |
+| [Vocabulary](Vocab.-Vocabulary) | OMOP Vocabulary list | on demand | Aliaksei Katyshou |
 
