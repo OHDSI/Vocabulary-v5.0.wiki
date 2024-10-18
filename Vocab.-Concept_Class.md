@@ -37,7 +37,7 @@ All concepts in the Concept Class vocabulary are non-Standard.
 <p>
 All concepts in the Concept Class vocabulary belong to the Metadata domain.
 </p>
-<h2><strong>Concept Relationships</strong></h2>
+<h3><strong>Concept Relationships</strong></h3>
 
 
 <p>
