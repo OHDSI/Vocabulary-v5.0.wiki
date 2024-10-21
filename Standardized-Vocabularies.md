@@ -136,7 +136,7 @@ The table below lists all the vocabularies available in the OMOP Standardized Vo
 | [*UB04 Pri Typ of Adm](Vocab.-UB04_Pri_Typ_of_Adm) | UB04 Claim Inpatient Admission Type Code (CMS) | on demand |
 | [*UB04 Pt dis status](Vocab.-UB04_Pt_dis_status) | UB04 Patient Discharge Status Code (CMS) | on demand |
 | [*UB04 Typ bill](Vocab.-UB04_Typ_bill) | UB04 Type of Bill - Institutional (USHIK) | on demand |
-| [*UCUM](Vocab.-UCUM) | Unified Code for Units of Measure (Regenstrief Institute) | on demand |
+| [UCUM](Vocab.-UCUM) | Unified Code for Units of Measure (Regenstrief Institute) | on demand |
 | [UK Biobank](Vocab.-UK_Biobank) | UK Biobank | on demand |
 | [*US Census](Vocab.-US_Census) | Census regions of the United States (USCB) | on demand |
 | [*VA Class](Vocab.-VA_Class) | VA National Drug File Class (VA) | on demand |
