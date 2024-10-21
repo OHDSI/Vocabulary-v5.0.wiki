@@ -1,3 +1,5 @@
+<h1><strong>OMOP Genomic</strong></h1>
+
 <h2><strong>Overview</strong></h2>
 
 
@@ -176,7 +178,9 @@ All concepts belong to the Measurement domain.
 
 <p>
 Based on knowledge about the processes of transcription and translation, the following hierarchy of concepts was introduced in OMOP Genomic:
+<p>
 <img src="https://github.com/OHDSI/Vocabulary-v5.0/blob/OMOP_Genomic_feb_2024/wiki_imgs/OMOP_genomic_relationships.png" width="30%" alt="Please check the wiki_imgs folder" title="image_tooltip">
+</p>
 </p>
 <h2><strong>Instructions for ETL</strong></h2>
 
