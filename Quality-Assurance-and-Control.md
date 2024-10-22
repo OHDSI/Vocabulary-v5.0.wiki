@@ -3,9 +3,9 @@ This document summarizes the current quality assurance and control process for v
 
 _Authors_: Christian Reich, Anna Ostropolets, Alexander Davydov
 
-_Version_: 1.1
+_Version_: 1.2
 
-_Date last updated_: 06/02/23
+_Date last updated_: 10/22/24
 
 
 ## Overview
@@ -20,6 +20,7 @@ Currently, quality is managed through four distinct mechanisms:
 - **Quality control scripts.** These scripts contain tests to detect deviations from the rules of how the content of the vocabulary tables is expected to behave. Currently, these are part of the intermediate check (check\_stage\_table) and final check (get\_checks) scripts (see below). Intermediate checks are mostly conformance checks. Some of drug input table checks are also logic (integrity) checks. Final checks are logic checks.
 - **Quality enforcing scripts.** These scripts enforce rules and overwrite content if it deviates. These are realized in the generic\_update script (see below).
 - **Manual content check.** Before the release, semantic content and the integrity of refresh is compared to the current version of the Vocabularies and delta is checked by the team against a number of criteria and conventions.
+- **Assessment of compliance with principles.** We assess comprehensive coverage, predefined domains, unique standard concept and other Vocabularies' principles.
 
 ## Quality control scripts
 
@@ -270,3 +271,7 @@ Because mapping of vaccines is complex a full manual review is needed. Vaccines 
 This check controls that all replacement links are repeated with the "Maps to" link that are used in ETL.
 
 Now it's not resolved in SNOMED and some other places and requires additional attention. Review p.5 of "What's New" chapter [here](https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20220829_1661776786).
+
+## Quality Reports
+
+Along with quality assurance and control, we assess compliance of the OHDSI Vocabularies with the set of pre-defined [principles](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Introduction#principles). We published associated reports with each release. More details can be found [here](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Quality-Management-System-reports).
