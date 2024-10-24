@@ -131,7 +131,7 @@ There are several categories of status:
 | [RxNorm Extension](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-RxNorm_Extension) | RxNorm Extension (OMOP) | Active, OHDSI-built | Last updated 2024 | Feb 2025 (part of RxNorm update) | Oleg Zhuk |
 | [\*SMQ](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-SMQ) | Standardised MedDRA Queries (MSSO) | retired |  | refresh not needed | \- |
 | [SNOMED](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-SNOMED) | Systematic Nomenclature of Medicine \- Clinical Terms (IHTSDO) | Active | Last refreshed 2024 | Aug 2025 (refresh) | Masha Khitrun |
-| [\SNOMED Veterinary](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-SNOMED_Veterinary) | SNOMED Veterinary (VTSL) | Active, outdated | Last refresh 2019 |  | Julie Green |
+| [SNOMED Veterinary](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-SNOMED_Veterinary) | SNOMED Veterinary (VTSL) | Active, outdated | Last refresh 2019 |  | Julie Green |
 | [\*Specimen Type](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Specimen_Type) | OMOP Specimen Type | retired |  | refresh not needed | \- |
 | [SOPT](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-SOPT) | Source of Payment Typology (PHDSC) | Active | Last updated 2021 |  |  |
 | [\*SPL](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-SPL) | Structured Product Labeling (FDA) | Active | Last updated 2024 | Feb 2025 (refresh) | Oleg Zhuk |
