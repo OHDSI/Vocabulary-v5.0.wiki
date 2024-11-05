@@ -30,7 +30,7 @@ There are several categories of status:
 | [CIM10](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CIM10) | International Classification of Diseases, Tenth Revision, French Edition  | Active | Last refresh 2022 | Feb 2025 (mapping propagation | Irina Zherko |
 | [\*CIViC](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CIViC) | Clinical Interpretation of Variants in Cancer (civicdb.org) | Active | Last refresh 2022 |  |  |
 | [ClinVar](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-ClinVar) | ClinVar (NCBI) | Active | Last refresh 2020 |  |  |
-| [\*CMS Place of Service](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CMS_Place_of_Service) | Place of Service Codes for Professional Claims (CMS) | Source is stable | Last refresh 2009 | Refresh not needed | \- |
+| [\*CMS Place of Service](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CMS_Place_of_Service) | Place of Service Codes for Professional Claims (CMS) | Administrative vocabulary | Last refresh 2024 | Refresh not needed | \- |
 | [\*CO-CONNECT](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CO-CONNECT) | The COVID-Curated and Open aNalysis aNd rEsearCh plaTform (University of Nottingham) | Active | Last refresh 2023 | Feb 2025 (mapping propagation) |  |
 | [\*Cohort](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Cohort) | Legacy OMOP HOI or DOI cohort | Administrative vocabulary |  |  | Aliaksei Katyshou |
 | [\*Cohort Type](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Cohort_Type) | OMOP Cohort Type | Administrative vocabulary |  |  | Aliaksei Katyshou |
@@ -133,6 +133,7 @@ There are several categories of status:
 | [SNOMED](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-SNOMED) | Systematic Nomenclature of Medicine \- Clinical Terms (IHTSDO) | Active | Last refreshed 2024 | Aug 2025 (refresh) | Masha Khitrun |
 | [SNOMED Veterinary](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-SNOMED_Veterinary) | SNOMED Veterinary (VTSL) | Active, outdated | Last refresh 2019 |  | Julie Green |
 | [\*Specimen Type](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Specimen_Type) | OMOP Specimen Type | retired |  | refresh not needed | \- |
+| [Specialty](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Specialty) | OMOP Specialty | Administrative vocabulary |  |  |  |
 | [SOPT](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-SOPT) | Source of Payment Typology (PHDSC) | Active | Last updated 2021 |  |  |
 | [\*SPL](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-SPL) | Structured Product Labeling (FDA) | Active | Last updated 2024 | Feb 2025 (refresh) | Oleg Zhuk |
 | [\*Sponsor](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Sponsor) | Sponsor \- institution or individual financing healthcare transactions | Administrative vocabulary |  |  | Aliaksei Katyshou |
