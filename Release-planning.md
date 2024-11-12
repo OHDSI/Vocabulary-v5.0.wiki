@@ -465,7 +465,7 @@ The following table outlines the vocabularies included in each release as per th
 * <strong>Route Domain refinement</strong> (simplification and relationships) has been selected as a complex contribution for February 2025 release. It had been previously ratified with the community. More information <a href="https://forums.ohdsi.org/t/new-routes-and-de-standardization-of-old-snomed-routes/20488/22">here</a>.
 </p>
 <p>
-Complex contribution for August 2025 will be prioritized and selected in July 2025. The full list of the current complex contributions (planned or in progress) include:
+Complex contribution for August 2025 will be prioritized and selected in February 2025. The full list of the current complex contributions (planned or in progress) include:
 </p>
 
 <table>
