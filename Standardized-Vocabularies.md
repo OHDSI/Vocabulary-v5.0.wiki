@@ -28,7 +28,7 @@ There are several categories of status:
 | [\*CGI](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CGI) | Cancer Genome Interpreter (Pompeu Fabra University) | Abandoned | Last refresh 2018 |  |  |
 | [CIEL](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CIEL) | Columbia International eHealth Laboratory (Columbia University) | Active, outdated | Last refresh 2015 |  | Andrew Kanter |
 | [CIM10](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CIM10) | International Classification of Diseases, Tenth Revision, French Edition  | Active | Last refresh 2022 | Feb 2025 (mapping propagation | Irina Zherko |
-| [\*CIViC](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CIViC) | Clinical Interpretation of Variants in Cancer (civicdb.org) | Active | Last refresh 2022 |  |  |
+| [CIViC](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CIViC) | Clinical Interpretation of Variants in Cancer (civicdb.org) | Active | Last refresh 2022 |  |  |
 | [ClinVar](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-ClinVar) | ClinVar (NCBI) | Active | Last refresh 2020 |  |  |
 | [\*CMS Place of Service](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CMS_Place_of_Service) | Place of Service Codes for Professional Claims (CMS) | Administrative vocabulary | Last refresh 2024 | Refresh not needed | \- |
 | [\*CO-CONNECT](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CO-CONNECT) | The COVID-Curated and Open aNalysis aNd rEsearCh plaTform (University of Nottingham) | Active | Last refresh 2023 | Feb 2025 (mapping propagation) |  |
@@ -124,7 +124,7 @@ There are several categories of status:
 | [\*Procedure Type](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Procedure_Type) | OMOP Procedure Occurrence Type | retired |  | refresh not needed | \- |
 | [\*Provider](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Provider) | OMOP Provider | Administrative vocabulary |  |  | Aliaksei Katyshou |
 | [\*Race](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Race) | Race and Ethnicity Code Set (USBC) | Administrative vocabulary |  |  | Aliaksei Katyshou |
-| [\Read](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Read) | NHS UK Read Codes Version 2 (HSCIC) | Active | Last updated 2024 | Feb 2025 (mapping propagation) | Maria Rogozhkina |
+| [Read](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Read) | NHS UK Read Codes Version 2 (HSCIC) | Active | Last updated 2024 | Feb 2025 (mapping propagation) | Maria Rogozhkina |
 | [Relationship](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Relationship) | OMOP Relationship | Administrative vocabulary |  |  |  |
 | [Revenue Code](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Revenue_Code) | UB04/CMS1450 Revenue Codes (CMS) |  |  |  |  |
 | [\RxNorm](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-RxNorm) | RxNorm (NLM) | Active | Last refreshed 2024 | Feb 2025 (refresh) | Oleg Zhuk |
