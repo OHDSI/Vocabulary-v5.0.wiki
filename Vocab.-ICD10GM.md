@@ -1,6 +1,6 @@
 ## ICD10-GM
 
-The ICD10 German Modification is maintained by the [DIMDI](https://www.dimdi.de/dynamic/de/klassifikationen/icd/icd-10-gm/) and the source material was provided under these [licensing conditions](https://www.dimdi.de/static/.downloads/deutsch/downloadbedhilfe.pdf).
+The ICD10 German Modification is maintained by the [BfArM](https://www.bfarm.de/DE/Kodiersysteme/Klassifikationen/ICD/ICD-10-GM/_node.html) and the source material was provided under these [licensing conditions](https://www.bfarm.de/SharedDocs/Downloads/DE/Kodiersysteme/downloadbedingungen-2024.pdf?__blob=publicationFile).
 
 It was created using stacked versions ranging from year 2000 to 2020 provided by Dresden University. Codes were versionized over the course of these yearly versions leading to initially over 500 deprecated codes in the vocabulary (i.e. not valid in the latest version, but valid in previous versions).
 
