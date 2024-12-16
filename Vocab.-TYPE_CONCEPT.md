@@ -129,7 +129,7 @@ The individual Type Concepts are defined as following:
 | Randomization record |  | 
 | Reference lab | Laboratory results received from a Reference Lab other than the institutions own laboratory | 
 | Registry | Records from a (disease specific) registry, normally receiving data from multiple institutions | 
-| Standard algorithm | A record calculated by an algorithm (e.g. era constructor) that is standardized for the OMOP CDM | 
+| Standard algorithm | A record calculated by an algorithm (e.g., era constructor or calculation of BMI) that is standardized for use in the OMOP CDM | 
 | Standard algorithm from claims |  | 
 | Standard algorithm from EHR |  | 
 | Survey | A survey in general | 
