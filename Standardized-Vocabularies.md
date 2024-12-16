@@ -75,7 +75,7 @@ There are several categories of status:
 | [ICD9CM](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-ICD9CM) | International Classification of Diseases, Ninth Revision, Clinical Modification, Volume 1 and 2 (NCHS) | Resource is stable | Last update 2024 | Feb 2025 (mapping propagation) |  |
 | [ICD9Proc](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-ICD9Proc) | International Classification of Diseases, Ninth Revision, Clinical Modification, Volume 3 (NCHS) | Resource is stable | Last update 2021 |  |  |
 | [ICD9ProcCN](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-ICD9ProcCN) | International Classification of Diseases, Ninth Revision, Chinese Edition, Procedures (CAMS) | Resource is stable | Last update 2020 |  |  |
-| [ICDO3](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-ICDO3) | International Classification of Diseases for Oncology, Third Edition (WHO) | Active | Last refresh 2021 |  | Oncology WG(Peter Prinsen) |
+| [ICDO3](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-ICDO3) | International Classification of Diseases for Oncology, Third Edition (WHO) | Active | Last refresh 2021 |  | Oncology WG (Peter Prinsen) |
 | [\*Indication](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Indication) | Indications and Contraindications (FDB) | Abandoned | Last refresh 2015 |  |  |
 | [\*ISBT](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-ISBT) | Information Standard for Blood and Transplant 128 Product (ICCBBA) | Abandoned | Last refresh 2021 |  |  |
 | [\*ISBT Attribute](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-ISBT_Attribute) | Information Standard for Blood and Transplant 128 Product Attribute (ICCBBA) | Abandoned | Last refresh 2021 |  |  |
@@ -139,7 +139,7 @@ There are several categories of status:
 | [\*Sponsor](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Sponsor) | Sponsor \- institution or individual financing healthcare transactions | Administrative vocabulary |  |  | Aliaksei Katyshou |
 | [\*Supplier](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Supplier) | OMOP Supplier | Administrative vocabulary |  |  | Aliaksei Katyshou |
 | [\*SUS](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-SUS) | Table of Procedures, Drugs, Orthoses, Protheses and Special Materials (Brazilian Unified Health System) | Abandoned | Last updated 2028 |  |  |
-| [\*Type Concept](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Type_Concept) | OMOP Type Concept | Administrative vocabulary |  |  | Aliaksei Katyshou |
+| [Type Concept](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Type_Concept) | OMOP Type Concept | Administrative vocabulary |  |  | Aliaksei Katyshou |
 | [\*UB04 Point of Origin](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-UB04_Point_of_Origin) | UB04 Claim Source Inpatient Admission Code (CMS) | Source is stable | Last refresh \<2018 |  |  |
 | [\*UB04 Pri Typ of Adm](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-UB04_Pri_Typ_of_Adm) | UB04 Claim Inpatient Admission Type Code (CMS) | Source is stable | Last refresh \<2018 |  |  |
 | [\*UB04 Pt dis status](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-UB04_Pt_dis_status) | UB04 Patient Discharge Status Code (CMS) | Source is stable | Last refresh \<2018 |  |  |
