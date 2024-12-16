@@ -1,4 +1,5 @@
 Here you can find information about how to contribute your content to the OHDSI Vocabularies.
+The contributions will be incorporated in the next release if they are submitted and approved at least 2 months before the target release date. 
 
 
 ## Part 1: simple use-cases
