@@ -1,10 +1,10 @@
 This document is intended to be used for adding new complex vocabularies to the OHDSI Standardized Vocabularies or refreshing existing ones.
 
-_Authors: Oleg Zhuk, Anna Ostropolets._
+_Authors: Oleg Zhuk, Anna Ostropolets, Alexander Davydov._
 
-_Version: 0.1_
+_Version: 0.2_
 
-_Date of last modification: 03/12/2024_
+_Date of last modification: 24/12/2024_
 
 ## Adding a vocabulary
 
@@ -115,11 +115,16 @@ and more.
 
 Once you create this function and execute it, you will be able to inspect CONCEPT and CONCEPT_RELATIONSHIP. If at this point you need to modify something in your scripts or stage tables, you will need to clean stage tables and revert basic tables to their native state.
 
-We use [this function](https://github.com/OHDSI/Vocabulary-v5.0/blob/master/working/fast_recreate_schema.sql) to erase all changes and get a copy of native basic tables from the reference schema. You can use it as well or erase tables manually.
+We use the [fast_recreate_schema function](https://github.com/OHDSI/Vocabulary-v5.0/blob/master/working/fast_recreate_schema.sql) to erase all changes and get a copy of native basic tables from the reference schema. You can use it as well or erase tables manually.
 
 ### Step 4: QA/QC p.II
 
 This part of QA is done semi-automatically:
-- execute [get_checks](https://github.com/OHDSI/Vocabulary-v5.0/blob/master/working/packages/QA_TESTS/create_qa_tests.sql) function to automatically check the compliance of the resulting basic tables to the OMOP rules. The execution time may vary, it is a heavy query
-- check high-level statistics (other functions from [this folder](https://github.com/OHDSI/Vocabulary-v5.0/tree/master/working/packages/QA_TESTS))
-- run [manual_checks_after_generic](https://github.com/OHDSI/Vocabulary-v5.0/blob/master/working/manual_checks_after_generic_update.sql) to review everything manually. 
+- execute [get_checks](https://github.com/OHDSI/Vocabulary-v5.0/blob/master/working/packages/QA_TESTS/create_qa_tests.sql) function to automatically check the compliance of the resulting basic tables to the OMOP rules. The execution time may vary, it is a heavy query.
+- run the [get summary](https://github.com/OHDSI/Vocabulary-v5.0/blob/master/working/packages/QA_TESTS/create_qa_tests.sql) function to generate high-level statistics between the development and devv5 schema for concept and concept-relationships tables.
+- run other functions from [this folder](https://github.com/OHDSI/Vocabulary-v5.0/tree/master/working/packages/QA_TESTS) to review other statistical checks.
+- run [manual_checks_after_generic](https://github.com/OHDSI/Vocabulary-v5.0/blob/master/working/manual_checks_after_generic_update.sql) to manually review the changes.
+
+***
+
+To run the scripts described above you can adapt [this code template](https://github.com/OHDSI/Vocabulary-v5.0/blob/master/working/vocabulary%20run%20and%20QA%20template.sql)
