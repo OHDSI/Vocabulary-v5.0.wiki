@@ -1,5 +1,618 @@
-<h1><strong>2024 August Release</strong></h1>
+<h1><strong>2025 February Release. </strong></h1>
 
+<p>
+Two major changes are expected in this release: 
+</p>
+
+
+1. First, according to the <a href="https://forums.ohdsi.org/t/vocab-wg-oct-29-meeting-labs-and-conditions-postcoordination/22619/3">Committee</a> decision, concepts representing evaluation findings (e.g. Neutropenia or Elevated PSA) have been reconsidered: </li>
+<ul>
+<li>All pre-coordinated SNOMED concepts falling into the hierarchy of Evaluation Findings will undergo a revision of their Domain assignment as either Condition or Measurement.</li>
+
+<li>The source concepts mapped to pre-coordinated SNOMED Condition concepts will assume the same Domain as per mapping rules.</li>
+
+<li>The source concepts that have equivalent pre-coordinated SNOMED Measurement concepts (carrying the semantics of both lab test and its result ) will be mapped to these and assume the same Domain as per mapping rules.</li>
+
+<li>In cases, when there are no pre-coordinated SNOMED Measurement concepts, the source concepts will be mapped to post-coordinated SNOMED Measurement (analyte) concepts and adequate value concepts (the result).</li>
+</ul>
+
+2. After extensive discussion, the Committee came up with the decision to roll back the mapping of CPT4 and HCPCS procedure codes to the Visit domain. These concepts are standard and belong to the Procedure or Observation domain according to their semantics. A new relationship is implemented to link CPT4 and HCPCS concepts to the Visit domain. Therefore, it will still be possible to use relationships to Visits, but with the help of a different relationship_id (Has asso visit).</li>
+
+
+## 1. New Content Addition
+<h3><strong>New Vocabulary(ies)</strong></h3>
+
+
+<h4>
+    <strong>EORTC QLQ</strong></h4>
+
+
+<p>
+In partnership with the European Organisation for Research and Treatment of Cancer (EORTC), we introduce new vocabulary to support source-level analytics coming from EORTC Quality of life surveys. The content was sourced from the EORTC QLQ via the Item Library Website and was limited to clinically validated items.
+</p>
+<ul>
+
+<li>Concepts’ level overview:</li> 
+<ul>
+ 
+<li>Source and Transformation: Names come directly from the source. Concept Codes are made up of multiple components, including the item library id, the acronym of the concept class, and the entity's position within its specific concept class.</li>
+ 
+<li>New concept_class_id’s, specific for EORTC QLQ instrumentary, such as EORTC QLQ C30, and disease-specific modules(e.g. EORTC QLQ CR29). They are added to the Measurement, Observation, and Meas Value domains.</li>
+ 
+<li>Most of the concepts are non-standard, and classificational entries serving as intra-vocabulary groupers are added as exceptions for Time, Symptom, and Response Scales as well as for Questions to ease the navigation within terminology.</li> 
+</ul>
+
+<li>Relationships‘ level overview:</li> 
+<ul>
+ 
+<li>Structured relationships within the vocabulary include hierarchical and associative types, e.g. “Is a/Subsumes” and “Scale of/Has Scale”.</li>
+ 
+<li>There are no relationships to other vocabularies</li> 
+</ul></li> 
+</ul>
+<h2><strong>2. Vocabularies version refresh</strong></h2>
+
+
+
+<table>
+  <tr>
+   <td><strong>Vocabulary</strong>
+   </td>
+   <td><strong>Vocabulary Module</strong>
+   </td>
+   <td><strong>Version </strong>
+   </td>
+  </tr>
+  <tr>
+   <td>ATC 
+   </td>
+   <td>NA
+   </td>
+   <td>2024-12-27
+   </td>
+  </tr>
+  <tr>
+   <td>LOINC 
+   </td>
+   <td>NA
+   </td>
+   <td>2.78 Aug 2024
+   </td>
+  </tr>
+  <tr>
+   <td>SNOMED 
+   </td>
+   <td>SNOMED CT International
+   </td>
+   <td>2024-08-01
+   </td>
+  </tr>
+  <tr>
+   <td>SNOMED 
+   </td>
+   <td>SNOMED CT US Edition
+   </td>
+   <td>2024-09-01
+   </td>
+  </tr>
+  <tr>
+   <td>SNOMED 
+   </td>
+   <td>SNOMED CT UK Edition
+   </td>
+   <td>2024-10-01
+   </td>
+  </tr>
+  <tr>
+   <td>MedDRA 
+   </td>
+   <td>NA
+   </td>
+   <td>2024-12-19
+   </td>
+  </tr>
+  <tr>
+   <td>HCPCS 
+   </td>
+   <td>NA
+   </td>
+   <td>January 2025 
+   </td>
+  </tr>
+  <tr>
+   <td>CPT4 
+   </td>
+   <td>NA
+   </td>
+   <td>2024AB UMLS
+   </td>
+  </tr>
+  <tr>
+   <td>ICD10PCS
+   </td>
+   <td>NA
+   </td>
+   <td>2025 
+   </td>
+  </tr>
+  <tr>
+   <td>CVX
+   </td>
+   <td>NA
+   </td>
+   <td>2024-09-05
+   </td>
+  </tr>
+  <tr>
+   <td>RxNorm
+   </td>
+   <td>NA
+   </td>
+   <td>2024-12-02
+   </td>
+  </tr>
+  <tr>
+   <td>SNOMED Veterinary
+   </td>
+   <td>NA
+   </td>
+   <td>2025-01-01
+   </td>
+  </tr>
+</table>
+
+
+<h2><strong>3. Concept-level changes overview</strong></h2>
+<details>
+<summary>Click here to expand</summary>
+
+<h3><strong>3.1. Lifecycle attributes changes</strong></h3>
+
+
+<ul>
+
+<li>Six <strong>HCPCS </strong>codes (G9247, G2077, G9246, G2076, M1259, M1260) significantly changed their source long descriptions and are considered <strong><em>reused.</em></strong></li>
+</ul>
+<p>
+NB! According to our current policy, we do not update the names of the reused codes. The whole list can be found on the <a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Known-Issues-in-Vocabularies">Known Issues</a> page.
+</p>
+<p>
+
+### <strong>3.2. Concept names</strong>
+</p>
+<ul>
+
+<li>One <strong>NUCC </strong>concept <em>246Q00000X </em>was assigned with the source-asserted name: <em>‘Pathology Specialist/Technologist’</em> instead of<em> ‘Pathology Technician’</em></li>
+
+<li>One <strong>UCUM </strong>concept name was corrected: <em>ml/cm [H2O], milliliter per centimeter of water</em></ul>
+
+<h3><strong>3.3. Domain changes</strong></h3>
+
+</li> 
+<ul>
+ 
+<li>Domain assignment of <strong>SNOMED</strong> concepts related to ‘Evaluation Findings’ has been revised. These concepts have been assigned with the Condition or Measurement domain as per the <a href="https://forums.ohdsi.org/t/vocab-wg-oct-29-meeting-labs-and-conditions-postcoordination/22619/3">Committee's</a> decision.</ul>
+<p>
+
+### <strong>3.4. Synonym changes</strong>
+</p></li> 
+</ul>
+
+<li>The <strong>LOINC Consumer Name</strong> file has been added and implemented in the concept_synonym table. Please find more details in the vocabulary-centric version.</li>
+
+<li><strong>SNOMED </strong>concept synonyms in <strong>Spanish </strong>have been implemented.</li>
+</ul>
+</details>
+<h2><strong>4. Relationship-level changes overview</strong></h2>
+<details>
+<summary>Click here to expand</summary>
+<p>
+
+### <strong>4.1. Vertical (hierarchical) relationships:</strong>
+</p>
+<ul>
+
+<li><strong><em>CPT4 - SNOMED</em></strong> hierarchy has been expanded. We embedded more than 2k CPT4 codes into the SNOMED hierarchy. <br>‘CPT4 - SNOMED cat’ relationships will continue to contribute to the hierarchy. After extensive testing, we concluded that their exclusion from the hierarchy leaves many standard procedure codes outside the concepts_ancestor. </li>
+
+<li><strong><em>ICD10PCS - SNOMED</em> </strong>hierarchy has been improved in its preciseness. More than 8k erroneous ‘Is a’ links have been deprecated.</li>
+
+<li><strong><em>LOINC-SNOMED hierarchy </em></strong>has been expanded.</li>
+</ul>
+<p>
+
+### <strong>4.2. Horizontal (non-hierarchical/ mappings) relationships:</strong>
+</p>
+<ul>
+
+<li><strong><em>SNOMED</em></strong>:</li>
+
+<li>Mapping of SNOMED concepts representing ‘Evaluation Findings’ to post-coordinated measurement and value pairs has been deprecated.</li>
+
+<li><strong><em>HCPCS and CPT4:</em></strong></li>
+
+<li>Mapping of HCPCS and CPT4 concepts to the Visit domain has been deprecated. Instead, we introduce a new relationship ‘Has associated visit’ (relationship_id = ‘Has asso visit’) to link concepts with the semantics of visit, and the corresponding concepts in the Visit domain/ ETL may use these relationships if transformation logic requires such precision to create visits from procedure codes.</li>
+
+<li><strong><em>ICD Family of vocabularies</em></strong> (ICD10, ICD10CM, ICD9CM, ICD10GM, ICD10CN, CIM10, and KCD7<strong>: </strong>existing mappings have been updated either due to community contribution or following the SNOMED update.</li>
+
+<li><strong><em>Other vocabularies (CC)</em></strong>: new mapping has been added as a part of the Community Contribution Initiative for ICD10PCS.</li>
+</ul>
+</details>
+<p>
+<h3> For more advanced users, we have created a more detailed, vocabulary-focused version of the upcoming changes. Please find it below:</h3>
+<details>
+<summary>Click here to expand</summary>
+<h1><strong>Feb 2025 release. Vocabulary-centric version</strong></h1>
+
+<h3><strong>ATC</strong></h3>
+<p>
+<ul>
+<li>The ATC vocabulary has been updated to the December 2024 version.
+</p>
+
+<li>New Additions: 92 new ATC codes have been added.</li>
+
+<li>We continue refining the drugs with multiple ATC codes. We reviewed all RxNorm/RxNorm Extension concepts associated with five or more ATC codes. Unnecessary and redundant mappings were removed, resulting in cleaner ATC - RxNorm relationships. </li>
+
+<li>All multivitamin preparations and combinations of different amino acids for parenteral nutrition were remapped to A11AA03 and B05BA10, respectively.</li>
+
+<li>New QA: Additional validation checks were implemented based on information retrieved from the UMLS API. We use ATC codes assigned by UMLS to check a drug's corresponding 4th level of ATC. In case of a mismatch, concepts are subjected to review.</li></ul>
+<p>
+<h3><strong>CVX</strong></h3>
+<p>
+<ul>
+<li>CVX vocabulary has been updated with its CVX 20240905 version.</li> 
+
+<li>6 new concepts have been added.</li>
+</ul>
+<p>
+<h3><strong>CPT4</strong></h3>
+<p>
+<ul>
+<li>CPT4 has been updated to the 2024AB UMLS version.</li>
+
+<li>27 historical CPT4 concepts have been added following the <a href="https://github.com/OHDSI/Vocabulary-v5.0/issues/75">Community request</a>.</li>
+
+<li>One immunization code for the Chikungunya virus vaccine (90593) has been added but remains unmapped due to the absence of a proper CVX or RxNorm target.</li>
+
+<li>Mapping to Visit rollback: CPT4 concepts, previously mapped to Visit concepts, are back to being Standard concepts in the Procedure or Observation domains. The rollback of mapping should simplify the usage of CPT4 and HCPCS concepts.</li>
+
+<li>A new type of relationship has been created: ‘Has associated visit’ (relationship_id = ‘Has asso visit’) which connects CPT4 concepts with the semantics of visit and the corresponding concepts in the Visit domain:
+
+<table>
+  <tr>
+   <td>
+<strong>CPT4 concept</strong></li>
+</ol>
+   </td>
+   <td><strong>standard_concept</strong>
+   </td>
+   <td><strong>relationship_id</strong>
+   </td>
+   <td><strong>Visit concept</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>59850, Induced abortion, by 1 or more intra-amniotic injections (amniocentesis-injections), including hospital admission and visits, delivery of fetus and secundines
+   </td>
+   <td>S
+   </td>
+   <td>Has asso visit
+   </td>
+   <td>A0, Hospital
+   </td>
+  </tr>
+  <tr>
+   <td>99504, Home visit for mechanical ventilation care
+   </td>
+   <td>S
+   </td>
+   <td>Has asso visit
+   </td>
+   <td>OMOP4822459, Home Visit
+   </td>
+  </tr>
+</table>
+
+
+<p>
+This relationship can be used to construct Visit records from CPT4 and HCPCS concepts.
+</p></ul>
+<p>
+<h3><strong>HCPCS</strong></h3>
+<p>
+<ul>
+<li>HCPCS has been updated to the January 2025 version.</li>
+
+<li>Mapping to Visit rollback: HCPCS concepts, previously mapped to Visit concepts, are back to being Standard concepts in the Procedure or Observation domains. The rollback of mapping should simplify the usage of CPT4 and HCPCS concepts.</li>
+
+<li>A new type of relationship has been created: ‘Has associated visit’ (relationship_id = ‘Has asso visit’) which connects HCPCS concepts with the semantics of visit and the corresponding concepts in the Visit domain:
+
+<table>
+  <tr>
+   <td>
+<strong>HCPCS concept</strong></li>
+</ol>
+   </td>
+   <td><strong>standard_concept</strong>
+   </td>
+   <td><strong>relationship_id</strong>
+   </td>
+   <td><strong>Visit concept</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>G9478, Services performed by other qualified therapist in the hospice setting, each 15 minutes
+   </td>
+   <td>S
+   </td>
+   <td>Has asso visit
+   </td>
+   <td>34, Hospice
+   </td>
+  </tr>
+  <tr>
+   <td>S9109, Congestive heart failure telemonitoring, equipment rental, including telescale, computer system and software, telephone connections, and maintenance, per month
+   </td>
+   <td>S
+   </td>
+   <td>Has asso visit
+   </td>
+   <td>OMOP5556618, Telehealth
+   </td>
+  </tr>
+</table>
+
+
+<p>
+
+This relationship can be used to construct Visit records from CPT4 and HCPCS concepts.
+</p>
+</ul>
+<p>
+<h3><strong>ICD10PCS</strong></h3>
+<p>
+<ul>
+<li>ICD10PCS has been updated to the 2025 version of the source.</li>
+
+<li>Mappings of 22 ICD10PCS codes to Standard concepts in the Drug domain have been added. </li>
+
+<li>8k imprecise ‘Is a’ relationships from ICD10PCD to SNOMED have been deprecated, resulting in a cleaner hierarchy in the Procedural domain.</li>
+</ul>
+<p>
+<h3><strong>ICD Family</strong></h3>
+<p>
+We continue mapping harmonization across vocabularies by refactoring groups of concepts and adjusting grouping criteria in the Common Data Environment for the ICD family. Some previously integrated groups have been split to enhance the granularity of mappings.
+ICD family has been affected by the post-coordination rollback. A group of concepts representing the evaluation findings (eg. E78.41, Elevated Lipoprotein(a)) has been remapped to pre-coordinated standard concepts in SNOMED.
+<p>
+<ul>
+<li><strong>ICD10CM: </strong>
+Existing mappings have been updated following:</li>
+<ol>
+<li>SNOMED update</li>
+<li>Community contribution integration</li>
+</ol>
+<p>
+<li><strong>ICD10: </strong>
+Existing mappings have been updated following the SNOMED update.
+</p></li>
+<p>
+<li><strong>ICD9CM:</strong>
+Existing mappings have been updated following the:
+</li>   
+<ol>
+<li>SNOMED update</li>
+<li>Community contribution integration</li>   
+</ol>
+<p>
+<li><strong>ICD10GM:</strong>
+Existing mappings have been updated following the SNOMED update.</li>
+</p>
+<li><strong>ICD10CN:</strong>
+Existing mappings have been updated following the SNOMED update.</li>
+</p>
+<p>
+<li><strong>KCD7:</strong>
+Existing mappings have been updated following the SNOMED update.</li>
+</p>
+<p>
+<li><strong>CIM10:</strong>
+Existing mappings have been updated following the SNOMED update.</li>
+</p>
+</ul>
+<p>
+<h3><strong>LOINC</strong></h3>
+<p>
+<ul>
+<li>LOINC vocabulary has been updated with its 2.78 Aug 2024 version.</li>
+
+<li>We continue the expansion of the LOINC - SNOMED hierarchy. In this release, we added more links between LOINC and SNOMED in the Lab tests area.</li>
+
+<li>The LOINC Consumer Name file has been utilized in the concept_synonym table. As a result, common synonyms for the LOINC Lab tests are available in the concept_synonym table:</li>
+
+
+<table>
+  <tr>
+   <td><strong>concept code</strong>
+   </td>
+   <td><strong>concept name</strong>
+   </td>
+   <td><strong>concept synonym</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>32318-8
+   </td>
+   <td>Glucose [Moles/volume] in Specimen
+   </td>
+   <td>Glucose, Specimen
+   </td>
+  </tr>
+  <tr>
+   <td>5183-9
+   </td>
+   <td>Hepatitis A virus Ab [Units/volume] in Serum or Plasma by Immunoassay
+   </td>
+   <td>Hepatitis A virus (HAV) antibody, Blood
+   </td>
+  </tr>
+</table>
+</ul>
+
+<p>
+<h3><strong>MedDRA</strong></h3>
+<p>
+<ul>
+<li>MedDRA has been updated according to the source version 27.1, effective September 2024.</li>
+
+<li>The MedDRA-SNOMED / OMOP Extension hierarchy has been expanded.</li>
+
+<li>A total of 1050 PT concepts and 12 LLTs have been mapped to concepts in standard vocabularies, primarily SNOMED.</li>
+
+<li>MedDRA has been almost unaffected by the rollback of postcoordination. The reason is a clear distinction between the precoordinated Measurement results (eg. 10005760, Blood pressure systolic increased) and Conditions (eg. 10027905, Monocytopenia) in the vocabulary.</li>
+
+<li>About 300 previously existing MedDRA-SNOMED mappings were manually reviewed to select the best mapping candidate, considering new suggested candidates from various sources, particularly UMLS, and the deprecation of some old concepts. </li>
+
+</ul>
+<p>
+<h3><strong>SNOMED</strong></h3>
+<p>
+<ul>
+<li>SNOMED has been updated according to the following versions of its modules:</li> 
+<ul>
+ 
+<li>2024-08-01 SNOMED CT International;</li>
+ 
+<li>2024-09-01 SNOMED CT US Edition;</li>
+ 
+<li>2024-10-01 SNOMED CT UK Edition.</li> 
+</ul>
+
+<li>Following the <a href="https://forums.ohdsi.org/t/vocab-wg-oct-29-meeting-labs-and-conditions-postcoordination/22619/3">Committee’s resolution</a>, we extensively reviewed concepts representing Evaluation Findings. These concepts became standard and, depending on their semantics, were assigned the condition or measurement domain. </li>
+
+<li>Mapping of SNOMED Evaluation Findings to the respective measurements and their values has been deprecated.</li>
+
+<li>Concept synonyms in Spanish have been introduced per the Community request.</li></ul>
+<p>
+<h3><strong>Read</strong></h3>
+<p>
+<ul>
+<li>Minor changes related to mapping improvement have been performed.</li>
+
+</ul>
+<p>
+<li><strong>RxNorm/RxNorm Extension</strong></li>
+<p>
+<ul>
+<li>The vocabularies have been updated to the December 2024 version.</li>
+</ul>
+<p>
+<h3><strong>NDC/SPL</strong></h3>
+<p>
+<ul>
+<li>The vocabulary has been updated to the February 2024 version.</li>
+</ul>
+<p>
+<h3><strong>UCUM</strong></h3>
+<p>
+<ul>
+<li>One concept has been added as per the Community’s request: <em>{RU}/mL, relative units per milliliter</em></li>
+
+<li>One concept name has been corrected: <em>ml/cm [H2O], milliliter per centimeter of water</em></li>
+</ul>
+<p>
+<h3><strong>Source Vocabularies</strong></h3>
+<p>
+The following source vocabularies have been updated:
+</p><ul>
+
+<li>CIEL</li>
+
+<li>ICD9Proc</li>
+
+<li>MeSH</li>
+
+<li>OPCS4</li>
+
+<li>UK Biobank</li>
+
+<li>CDISC</li>
+
+<li>EDI</li>
+
+<li>CO-CONNECT TWINS</li>
+
+<li>GRR</li>
+
+<li>OMOP Invest Drugs</li>
+</ul>
+<p>
+All vocabularies have included mapping improvements.
+</p>
+<h3><strong>Community Contributions</strong></h3>
+</p>
+<ul>
+<li><strong><em>Hierarchy of Routes by Theresa Burkard</em></strong>
+<p>
+Two new concepts for the Implant and Injectable routes have been added to the OMOP Extension. The relationship<em> ‘Has route of administration’</em> was leveraged to link Dose Forms to the Route concepts. These changes allow simplified calculation of DDD, based on the use of route information in the data.
+</p></li>
+<p>
+<li><strong><em>HemOnc update by Robert Miller, Jeremy Warner, and Alexander Davydov</em></strong>
+<p>
+The HemOnc vocabulary has been updated according to the source version of 2024-12-19. The release adds approximately 3500 new Regimens, 750 new Regimen classes, and more than 200k new relationships.
+</p></li>
+<p>
+<li><strong><em>SNOMED Veterinary update by Julie Green</em></strong>
+<p>
+SNOMED Veterinary has been updated according to the source version of 2025-01-01. This is the first update of Veterinary SNOMED since 2019!
+</p></li>
+<p>
+<li><strong><em>ICD Family of vocabularies</em></strong> (ICD10, ICD10CM, ICD9CM, ICD10GM, ICD10CN, CIM10, and KCD7<strong>: </strong>existing mappings have been updated due to Community Contribution.</li>
+<p>
+<li><strong><em>Other vocabularies</em></strong>: new mapping has been added as a part of the Community Contribution Initiative for ICD10PCS.</li></ul>
+<p></ul>
+<h3><strong>Metadata</strong></h3>
+<p>
+In this release, we have renamed relationship_id predicate values in the relationship metadata table to correspond with the SSSOM format and the output of USAGI:
+<table>
+  <tr>
+   <td>
+<strong>Previous relationship_id predicate value</strong>
+</p></li>
+</ol>
+   </td>
+   <td><strong>New relationship_id predicate value</strong>
+</p>
+   </td>
+  </tr>
+  <tr>
+   <td>eq - equivalent
+</p>
+   </td>
+   <td>[exactMatch]
+</p>
+   </td>
+  </tr>
+  <tr>
+   <td>up - uphill
+</p>
+   </td>
+   <td>[broadMatch]
+</p>
+   </td>
+  </tr>
+  <tr>
+   <td>down - downhill
+</p>
+   </td>
+   <td>[narrowMatch]
+</p>
+   </td>
+  </tr>
+</table>
+</ol>
+</p>
+<h1><strong>2024 August Release</strong></h1>
+<details>
 
 <h2><strong>1. OMOP Structural changes overview</strong></h2>
 <h3><strong>Vocabulary modeling overview</strong></h3>
