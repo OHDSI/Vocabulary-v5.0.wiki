@@ -1,4 +1,4 @@
-<h1><strong>2025 February Release. </strong></h1>
+<h1><strong>2025 February Release</strong></h1>
 
 <p>
 Two major changes are expected in this release: 
