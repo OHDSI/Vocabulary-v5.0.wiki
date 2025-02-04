@@ -226,11 +226,11 @@ NB! According to our current policy, we do not update the names of the reused co
 
 <li><strong><em>SNOMED</em></strong>:</li>
 
-<li>Mapping of SNOMED concepts representing ‘Evaluation Findings’ to post-coordinated measurement and value pairs has been deprecated.</li>
+Mapping of SNOMED concepts representing ‘Evaluation Findings’ to post-coordinated measurement and value pairs has been deprecated.</li>
 
 <li><strong><em>HCPCS and CPT4:</em></strong></li>
 
-<li>Mapping of HCPCS and CPT4 concepts to the Visit domain has been deprecated. Instead, we introduce a new relationship ‘Has associated visit’ (relationship_id = ‘Has asso visit’) to link concepts with the semantics of visit, and the corresponding concepts in the Visit domain/ ETL may use these relationships if transformation logic requires such precision to create visits from procedure codes.</li>
+Mapping of HCPCS and CPT4 concepts to the Visit domain has been deprecated. Instead, we introduce a new relationship ‘Has associated visit’ (relationship_id = ‘Has asso visit’) to link concepts with the semantics of visit, and the corresponding concepts in the Visit domain/ ETL may use these relationships if transformation logic requires such precision to create visits from procedure codes.</li>
 
 <li><strong><em>ICD Family of vocabularies</em></strong> (ICD10, ICD10CM, ICD9CM, ICD10GM, ICD10CN, CIM10, and KCD7<strong>: </strong>existing mappings have been updated either due to community contribution or following the SNOMED update.</li>
 
@@ -611,8 +611,8 @@ In this release, we have renamed relationship_id predicate values in the relatio
 </table>
 </ol>
 </p>
+</details>
 <h1><strong>2024 August Release</strong></h1>
-<details>
 
 <h2><strong>1. OMOP Structural changes overview</strong></h2>
 <h3><strong>Vocabulary modeling overview</strong></h3>
