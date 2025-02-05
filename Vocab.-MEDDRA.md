@@ -22,12 +22,15 @@ Pharmaceuticals for Human Use (ICH).
 <li><a
 href="https://www.meddra.org/how-to-use/support-documentation/english">MedDRA
 Support Documentation</a>:
-<li>MedDRA Term Selection: Points to Consider Release 4.21
-<li>Redline of Changes to MedDRA Term Selection: Points to Consider Release 4.21
-<li>MedDRA Data Retrieval and Presentation: Points to Consider Release 3.21
-<li>Introductory Guide MedDRA Version 25.0
-<li>Introductory Guide for Standardised MedDRA Queries (SMQs) Version 25.0
-<li>Distribution File Format Version 25.0
+
+* What’s New MedDRA Version 27.1
+
+* Introductory Guide MedDRA Version 27.1
+
+* Introductory Guide for Standardised MedDRA Queries (SMQs) Version 27.1
+
+* Distribution File Format Version 27.1
+
 <li><a
 href="http://mssotools.com/mssoweb/mdb/english_intguide_appendix_B.htm">MedDRA
 Concept Description</a>
@@ -359,7 +362,7 @@ toxicity)'
 </table>
 <h4><strong>Concept Relationships</strong></h4>
 <p>
-Relationships are defined within MedDRA and between MedDRA and SNOMED.
+Relationships are defined within MedDRA and between MedDRA and OMOP Standard Vocabularies (most commonly SNOMED).
 </p>
 <h4><strong>1. Internal MedDRA relationships</strong></h4>
 <p>
@@ -378,8 +381,6 @@ maximum specificity.
    </td>
    <td><strong>To</strong>
    </td>
-   <td><strong>Count</strong>
-   </td>
   </tr>
   <tr>
    <td>Is a
@@ -388,8 +389,6 @@ maximum specificity.
    </td>
    <td>Ancestor MedDRA Class
    </td>
-   <td>90521
-   </td>
   </tr>
   <tr>
    <td>Subsumes
@@ -397,8 +396,6 @@ maximum specificity.
    <td>Ancestor MedDRA Class
    </td>
    <td>Descendant MedDRA Class
-   </td>
-   <td>99001
    </td>
   </tr>
   <tr>
@@ -409,9 +406,7 @@ maximum specificity.
    </td>
    <td>SMQ
    </td>
-   <td>16633
-   </td>
-  </tr>
+   </tr>
 </table>
 <h4><strong>2. External MedDRA relationships</strong></h4>
 <p>
