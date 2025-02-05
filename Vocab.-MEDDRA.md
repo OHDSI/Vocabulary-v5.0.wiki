@@ -67,93 +67,11 @@ hlgt_code, soc_code from 1_low_level_term, 1_pref_term, 1_hlt_pref_term,
 </p>
 <h4><strong>Domains and Concept Classes</strong></h4>
 <p>
-The majority of MedDRA concepts are in the “Condition” domain (counts: 07/2022).
+The majority of MedDRA concepts are in the “Condition” domain. Others domains: Measurement, Procedure and Observation. 
 </p>
-<table>
-  <tr>
-   <td><strong>Domain</strong>
-   </td>
-   <td><strong>Count</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>Condition
-   </td>
-   <td>86011
-   </td>
-  </tr>
-  <tr>
-   <td>Measurement
-   </td>
-   <td>11685
-   </td>
-  </tr>
-  <tr>
-   <td>Procedure
-   </td>
-   <td>8307
-   </td>
-  </tr>
-  <tr>
-   <td>Observation
-   </td>
-   <td>2298
-   </td>
-  </tr>
-</table>
 <p>
-The MedDRA concepts are composed from the following Concept Classes.
+The MedDRA concepts are composed from the following Concept Classes: SOC(System Organ Class - the highest level of MedDRA hierarchy), HLGT (High-Level Group Terms), HLT (High-Level Terms), PT (Preferred Terms), LLT (Lowest Level Terms)    
 </p>
-<table>
-  <tr>
-   <td><strong>Class</strong>
-   </td>
-   <td><strong>Count</strong>
-   </td>
-   <td><strong>Notes</strong>
-   </td>
-  </tr>
-  <tr>
-   <td>SOC
-   </td>
-   <td>27
-   </td>
-   <td>System Organ Class - the highest level of MedDRA hierarchy
-   </td>
-  </tr>
-  <tr>
-   <td>HLGT
-   </td>
-   <td>352
-   </td>
-   <td>High-Level Group Terms
-   </td>
-  </tr>
-  <tr>
-   <td>HLT
-   </td>
-   <td>1810
-   </td>
-   <td>High-Level Terms
-   </td>
-  </tr>
-  <tr>
-   <td>PT
-   </td>
-   <td>25433
-   </td>
-   <td>Preferred Terms
-   </td>
-  </tr>
-  <tr>
-   <td>LLT
-   </td>
-   <td>80679
-   </td>
-   <td>Lowest Level Terms
-   </td>
-  </tr>
-</table>
 <p>
 MedDRA domain and concept classes were assigned pursuant to the following
 criteria:
@@ -502,41 +420,21 @@ that they are mapped to the respective Standard concepts defined by the
 vocabulary team. Technically, they have single (1-to-1) or several (1-to-many)
 “Maps to” relationships in the concept_relationship_table. The purpose of
 External MedDRA relationships to SNOMED is to map them with Standard concepts
-(such as SNOMED) and use them for analysis in OHDSI models. In July 2022 all
-possible ‘MedDRA-SNOMED eq’ were replaced by valid ‘Maps to / Maps to value’
-SNOMED mapping.
+(such as SNOMED) and use them for hierarchy construction and data analysis in OHDSI models. 
 </p>
 <p>
 Current external MedDRA relationships:
 </p>
-<table>
-  <tr>
-   <td>Relationship
-   </td>
-   <td>Count
-   </td>
-  </tr>
-  <tr>
-   <td>Maps to
-   </td>
-   <td>13599
-   </td>
-  </tr>
-  <tr>
-   <td>Maps to value
-   </td>
-   <td>840
-   </td>
-  </tr>
-  <tr>
-   <td>MedDRA-HOI (health outcomes of interest)
-   </td>
-   <td>363
-   </td>
-  </tr>
-</table>
+
+* Maps to / Maps to value to OMOP standard vocabulary (most commonly SNOMED)
+
+* Is a / Subsumes between MedDRA and SNOMED / OMOP extension only
 <p>
-<img width="890" alt="MedDRA classification" src="https://user-images.githubusercontent.com/87034017/177256592-4e43e1be-f517-47bc-aef0-2e850e36ca28.png">
+<p>
+In case of complete semantic correspondence between the MedDRA and SNOMED concepts, the MedDRA concept is positioned above the SNOMED concept when constructing the hierarchy. In case of incomplete correspondence, various scenarios are possible, where the MedDRA concept in the hierarchy can be either higher (downhill mapping to SNOMED) or lower (uphill mapping to SNOMED) than the corresponding SNOMED concept. See the schema attached.
+</p>
+
+<img width="890" alt="MedDRA classification" src="https://github.com/user-attachments/assets/7ffe2d18-f6bd-43de-bc66-4a2d98df2d24">
 
 </p>
 <h3><strong>Instructions for ETL</strong></h3>
@@ -547,4 +445,10 @@ CONCEPT_RELATIONSHIP table ("Maps to" and occasionally "Maps to value" records).
 Most of them are mapped to single SNOMED Concepts, generating one-to-one records
 in the CONCEPT_RELATIONSHIP table, but some of them create multiple records or
 have mappings to other domains.
+</p>
+<p>
+When using MedDRA concepts to construct concept sets based on the MedDRA-SNOMED hierarchy, there might be cases where not all underlying child concepts from SNOMED are fully included. In such instances, it is recommended to conduct additional checks for the potential inclusion of additional SNOMED concepts when constructing the final concept set.
+</p>
+<p>
+Using MedDRA concepts as classification is available for PT and LLT concepts with valid “Maps to” links (and ‘Is a / Subsumes’ links accordingly constructed on their basis). Other PT and LLT MedDRA concepts without corresponding “Maps to” links are considered non-standard (previously they were classification concepts).
 </p>
