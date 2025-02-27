@@ -1,4 +1,4 @@
-#### Authors: Alexander Davydov, Anna Ostropolets, Oleg Zhuk, Anton Tatur, Vlad Korsik, Polina Talapova, Christian Reich.
+#### Authors: Anton Tatur, Oleg Zhuk, Anna Ostropolets, Vlad Korsik, Polina Talapova, Alexander Davydov, Christian Reich.
 
 
 # ATC overview
@@ -8,8 +8,7 @@ In OHDSI Standardized Vocabularies, the Anatomical Therapeutic Chemical (ATC) Cl
 
 ## ATC use cases
 
-ATC can be used to support mapping of source drugs into OHDSI Vocabularies standard counterparts or to retrieve standard drugs within drug hierarchy.
-
+ATC can be used in two situations: (i) as a categorization of drugs instead of a concept set and (ii) as source codes. The latter is because ATC 5th class codes are mostly ingredients (but not all!), and ATC is the most established international drug vocabular, many data assets use it for defining prescription or administered drugs.
 
 ### Using ATC for ETL
 
@@ -61,7 +60,7 @@ You’d then select all descendants of these two codes in Atlas or query concept
 
 **Use case 2:** to get all ingredients for an ATC code
 
-ATC codes are directly mapped to Ingredients. , there are four types of relationships between ATC codes and ingredients: ATC - RxNorm pr lat, ATC - RxNorm sec lat, ATC - RxNorm pr up, and ATC - RxNorm sec up (explained below).
+ATC class 5 codes are directly mapped to Ingredients. , there are four types of relationships between ATC codes and ingredients: ATC - RxNorm pr lat, ATC - RxNorm sec lat, ATC - RxNorm pr up, and ATC - RxNorm sec up (explained below).
 
 
 <table>
@@ -182,9 +181,10 @@ concept_id
 </table>
 
 
-
-
-* Some 5th Classes ('combinations' or 'various' classes), include their 4th-level class name first. Deprecated or updated codes are marked with “[D]” or “[U]”.
+* Some 5th Classes ('combinations' or 'various' classes), include their 4th-level class name first. 
+Original name: A01AA30 - combinations
+OMOPized name: A01AA30 - caries prophylactic agents - combinations; local oral
+* Deprecated or updated codes are marked with “[D]” or “[U]”.
 
 
 ### OMOP Conversion of ATC Administration Routes
@@ -716,4 +716,4 @@ Main ATC-specific relationships
 </ul>
    </td>
   </tr>
-</table>
+</table>A01AA30	[caries prophylactic agents - combinations; local oral](https://athena.ohdsi.org/search-terms/terms/21600009)
