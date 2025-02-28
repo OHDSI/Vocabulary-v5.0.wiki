@@ -516,17 +516,87 @@
    <td>2023-07-01
    </td>
   </tr>
+ <tr>
+   <td>44786452
+   </td>
+   <td>G9247
+   </td>
+   <td>Patient had at least one medical visit in each 6 month period of the 24 month measurement period, with a minimum of 60 days between medical visits (Deprecated)
+   </td>
+   <td>Patient had two eligible encounters at least 90 days apart or one eligible encounter and one hiv viral load test at least 90 days apart
+   </td>
+   <td>2025-01-01
+   </td>
+  </tr>
+<tr>
+   <td>40217329
+   </td>
+   <td>G2077
+   </td>
+   <td>Periodic assessment; assessing periodically by qualified personnel to determine the most appropriate combination of services and treatment (provision of the services by a medicare-enrolled opioid treatment program); list separately in (Deprecated)
+   </td>
+   <td>Periodic assessment; assessing periodically by an otp practitioner and includes a review of moud dosing, treatment response, other substance use disorder treatment needs, responses and patient-identified goals, and other relevant physical and psychiatric treatment needs and goals; assessment may be informed by administration of a standardized, evidence-based social determinants of health risk assessment to identify unmet health-related social needs, or the need and interest for harm reduction interventions and recovery support services (provision of the services by a medicare-enrolled opioid treatment program); list separately in addition to each primary code
+   </td>
+   <td>2025-01-01
+   </td>
+  </tr>
+<tr>
+   <td>44786451
+   </td>
+   <td>G9246
+   </td>
+   <td>Patient did not have at least one medical visit in each 6 month period of the 24 month measurement period, with a minimum of 60 days between medical visits (Deprecated)
+   </td>
+   <td>Patient did not have two eligible encounters at least 90 days apart or one eligible encounter and one hiv viral load test at least 90 days apart
+   </td>
+   <td>2025-01-01
+   </td>
+  </tr>
+<tr>
+   <td>40217330
+   </td>
+   <td>G2076
+   </td>
+   <td>Intake activities, including initial medical examination that is a complete, fully documented physical evaluation and initial assessment by a program physician or a primary care physician, or an authorized healthcare professional under the (Deprecated)
+   </td>
+   <td>Intake activities, including initial medical examination that is conducted by an appropriately licensed practitioner and preparation of a care plan, which may be informed by administration of a standardized, evidence-based social determinants of health risk assessment to identify unmet health-related social needs, and that includes the patient's goals and mutually agreed-upon actions for the patient to meet those goals, including harm reduction interventions; the patient's needs and goals in the areas of education, vocational training, and employment; and the medical and psychiatric, psychosocial, economic, legal, housing, and other recovery support services that a patient needs and wishes to pursue, conducted by an appropriately licensed/credentialed personnel (provision of the services by a medicare-enrolled opioid treatment program); list separately in addition to each primary code
+   </td>
+   <td>2025-01-01
+   </td>
+  </tr>
+<tr>
+   <td>1552693
+   </td>
+   <td>M1259
+   </td>
+   <td>Patients listed on the kidney-pancreas transplant waitlist or who received a living donor transplant within the first year following initiation of dialysis (Deprecated)
+   </td>
+   <td>Patient status documented within the first year of initiating dialysis
+   </td>
+   <td>2025-01-01
+   </td>
+  </tr>
+<tr>
+   <td>1552694
+   </td>
+   <td>M1260
+   </td>
+   <td>Patients who were not listed on the kidney-pancreas transplant waitlist or patients who did not receive a living donor transplant within the first year following initiation of dialysis (Deprecated)
+   </td>
+   <td>Patient status not documented within the first year of initiating dialysis
+   </td>
+   <td>2025-01-01
+   </td>
+  </tr>
 </table>
 </details>
-
 Unless the code reuse handling approach is implemented in OMOP, we preserve reused codes with old semantics.
 
 HCPCS code ‘J9321, Injection, pemetrexed (sandoz) not therapeutically equivalent to j9305, 10 mg’ was added on 2023-07-01 and subsequently deleted as a duplicate of code J9297. On 2024-01-01 this concept code was reused and assigned with another description: ‘‘J9321, Injection, epcoritamab-bysp, 0.16 mg’. As the previous concept code was initially added by mistake as duplicative and deleted by the source in the scope of the same source version, we assumed that it was not widely presented in the raw data and that new brand-specific concept code would be more actively used. In this case, we do not preserve the old code description as an exception to our general logic.
 
 
-2. The idea of mapping the concepts associated with death of a patient to the CDM table ‘Death’ is now being discussed in the [Community](https://forums.ohdsi.org/t/death-mapping-to-the-cdm-table/17811) and has not been addressed yet.
-3. In 2014 concepts belonging to HCPCS Class (which essentially were[ Berenson-Eggers Type of Service (BETOS)](http://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/MedicareFeeforSvcPartsAB/downloads/betosdesccodes.pdf) codes) were dropped from the sources and subsequently deprecated, thus currently HCPCS doesn’t have any internal hierarchy in Athena. The idea is being discussed to use [Restructured BETOS Classification System](https://data.cms.gov/provider-summary-by-type-of-service/provider-service-classifications/restructured-betos-classification-system) for the creation of a new HCPCS hierarchy.
-4. Our aim is to build a unique hierarchy of Procedures with HCPCS concepts being embedded into the hierarchy of SNOMED/OMOP Extension. This work is being made manually and at the moment is only partially completed:
+2. In 2014 concepts belonging to HCPCS Class (which essentially were[ Berenson-Eggers Type of Service (BETOS)](http://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/MedicareFeeforSvcPartsAB/downloads/betosdesccodes.pdf) codes) were dropped from the sources and subsequently deprecated, thus currently HCPCS doesn’t have any internal hierarchy in Athena. The idea is being discussed to use [Restructured BETOS Classification System](https://data.cms.gov/provider-summary-by-type-of-service/provider-service-classifications/restructured-betos-classification-system) for the creation of a new HCPCS hierarchy.
+3. Our aim is to build a unique hierarchy of Procedures with HCPCS concepts being embedded into the hierarchy of SNOMED/OMOP Extension. This work is being made manually and at the moment is only partially completed:
 
 <table>
   <tr>
@@ -559,8 +629,8 @@ HCPCS code ‘J9321, Injection, pemetrexed (sandoz) not therapeutically equivale
 
 
 
-5. HCPCS concepts that represent Medical Specialties are to be mapped to the respective domain and deStandardized.
-6. The problem of CPT4/HCPCS Modifiers reorganization is under [discussion](https://forums.ohdsi.org/t/cpt4-and-hcpcs-procedure-modifiers/5160/11). 
+4. HCPCS concepts that represent Medical Specialties are to be mapped to the respective domain and deStandardized.
+5. The problem of CPT4/HCPCS Modifiers reorganization is under [discussion](https://forums.ohdsi.org/t/cpt4-and-hcpcs-procedure-modifiers/5160/11). 
 
 
 ## CPT4
