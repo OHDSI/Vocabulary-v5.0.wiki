@@ -53,6 +53,7 @@ There are several categories of status:
 | [DRG](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-DRG) | Diagnosis-related group (CMS) | Source is stable | Last refresh 2011 |  |  |
 | [\*Drug Type](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Drug_Type) | OMOP Drug Exposure Type | retired |  | refresh not needed | \- |
 | [EDI](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-EDI) | Korean Electronic Data Interchange code system (HIRA) | Active | Last refresh 2024 |  | Seng Chan You |
+| [EORTC QLQ](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-EORTC_QLQ) | European Organization for Research and Treatment of Cancer Quality of Life questionnaires | Active | Last refresh 2025 |  | Vlad Korsik, Maria Rogozhkina |
 | [\*EphMRA ATC](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-EphMRA_ATC) | Anatomical Classification of Pharmaceutical Products (EphMRA) | Abandoned | Last refresh 2016 |  |  |
 | [\*Episode](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Episode) | OMOP Episode | Administrative vocabulary |  |  | Aliaksei Katyshou |
 | [\*Episode Type](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Episode_Type) | OMOP Episode Type | retired |  | refresh not needed | \- |
