@@ -186,14 +186,14 @@ concept_code
 </table>
 
 
-
-
 * Influenza A viruses are very adaptable, and each year a new product is developed by the pharmaceutical industry for use during flu season. Therefore, the same CPT4 Concept may be mapped to different drugs depending on the year.
 * Some CPT4 concepts are attributable to the historical vaccines that are no longer approved by FDA and no longer have a corresponding RxNorm code.
 * Some vaccines against COVID-19 are not assigned RxNorm codes yet.
 
 In these cases, we perform mapping to standard CVX codes.
 
+#### CPT4 to Visit relationships
+OMOP-created relationship ‘Has associated visit’ (relationship_id = ‘Has asso visit’) is intended to link CPT4 concepts with the semantics of visit, and the corresponding concepts in the Visit domain. ETL may use these relationships if transformation logic requires such precision to create visits from procedure codes.
 
 ### **Hierarchy**
 
