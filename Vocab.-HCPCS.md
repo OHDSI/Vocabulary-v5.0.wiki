@@ -50,10 +50,13 @@ Whether HCPCS concepts could be semantically mapped to Standard vocabularies, th
 Most mappings establish one-to-one equivalence between the Concepts. However, some HCPCS Concepts are pre-coordinated (consist of several semantic components), contain negations, declarations about conditions at an unspecified time in the past (e.g. medical history of), declarations about people other than the patient (e.g. family history), lab test findings, mixed mother/child conditions or Observations. All these cases are properly handled as described in the [Mapping description](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:mapping).
 
 ### HCPCS Drug mapping
-Since most of HCPCS Drug codes are product-specific, we map them to the particular Branded Drugs in RxNorm. In case when one HCPCS code is assigned to several brands or several drug forms we use more general ancestor RxNorm concepts. Each HCPCS Drug concept name contains a billing unit, which essentially is a part of an administered dose. Since RxNorm concepts do not address doses that are administered to patients, but describe dosage forms of marketed pharmaceuticals, in most of cases doses in the source and the target concepts are not equal. See detailed information at the [Find-A-Code website](https://www.findacode.com/articles/inappropriate-use-of-units-costs-practice-over-800-000-33987.html).  
+Since most of the HCPCS Drug codes are product-specific, we map them to the particular Branded Drugs in RxNorm. When one HCPCS code is assigned to several brands or drug forms, we use more general ancestor RxNorm concepts. Each HCPCS Drug concept name contains a billing unit, which essentially is a part of an administered dose. Since RxNorm concepts do not address doses administered to patients, but describe dosage forms of marketed pharmaceuticals, in most cases, doses in the source and the target concepts are not equal. See detailed information at the [Find-A-Code website](https://www.findacode.com/articles/inappropriate-use-of-units-costs-practice-over-800-000-33987.html).  
 
 ### Hierarchy
-Currently Standard HCPCS cocncepts are being embedded into SNOMED/OMOP Extension hierarchy. All hierarchical relationships are built manually. We don't create hierarchical relationships for non-Standard mapped concepts.
+Currently Standard HCPCS concepts are being embedded into SNOMED/OMOP Extension hierarchy. All hierarchical relationships are built manually. We don't create hierarchical relationships for non-Standard mapped concepts.
+
+### HCPCS to Visit relationships
+OMOP-created relationship ‘Has associated visit’ (relationship_id = ‘Has asso visit’) is intended to link HCPCS concepts with the semantics of visit, and the corresponding concepts in the Visit domain. ETL may use these relationships if transformation logic requires such precision to create visits from procedure codes.
 
 ## Instructions for ETL
 All non-Standard HCPCS concepts have to be mapped to the corresponding Standard Concepts using the CONCEPT_RELATIONSHIP table ("Maps to" and occasionally "Maps to value" records). 
