@@ -293,7 +293,7 @@ The following table outlines the vocabularies included in each release as per th
   <tr>
    <td>SNOMED Int
    </td>
-   <td>Refresh (March 2025 version)
+   <td>Refresh (February 2025 version)
    </td>
   </tr>
   <tr>
