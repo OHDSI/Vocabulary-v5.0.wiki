@@ -476,12 +476,6 @@ Complex contribution for August 2025 will be prioritized and selected in Februar
    </td>
   </tr>
   <tr>
-   <td>Route simplification and relationships 
-   </td>
-   <td>Create new simple model for routes, link specific SNOMED routes to the new routes (Theresa Bukard)
-   </td>
-  </tr>
-  <tr>
    <td>SNOMED Veterinary
    </td>
    <td>Refresh and de-coupling with SNOMED (Julie Green)
@@ -491,12 +485,6 @@ Complex contribution for August 2025 will be prioritized and selected in Februar
    <td>CIEL
    </td>
    <td>Refresh + modifications (Andrew Kanter)
-   </td>
-  </tr>
-  <tr>
-   <td>HemOnc
-   </td>
-   <td>Oncology vocabulary with mixed domains (Jeremy Warner)
    </td>
   </tr>
   <tr>
