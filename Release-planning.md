@@ -475,10 +475,28 @@ Complex contribution for August 2025 will be prioritized and selected in Februar
    <td><strong>Content</strong>
    </td>
   </tr>
-  <tr>
-   <td>SNOMED Veterinary
+   <tr>
+   <td>dm+d
    </td>
-   <td>Refresh and de-coupling with SNOMED (Julie Green)
+   <td>Refresh of UK drug vocabulary (Dani Prieto-Alhambra)
+   </td>
+  </tr>
+ <tr>
+   <td>HELIOS
+   </td>
+   <td>Incorporation of Singapore survey vocabulary (Esmond Urwin)
+   </td>
+  </tr>
+  <tr>
+    <td>Thai Medicines Terminology
+    </td>
+    <td>Incorporation of Thailand drug vocabulary (Gyeol Song)
+    </td>
+   </tr>
+  <tr>
+   <td>DPC and YJ
+   </td>
+   <td>Incorporation of Japan drug and condition vocabularies (Asao Keiko)
    </td>
   </tr>
   <tr>
@@ -524,7 +542,6 @@ Complex contribution for August 2025 will be prioritized and selected in Februar
    </td>
   </tr>
 </table>
-
 
 <p>
 In addition to selecting one primary contribution for the release, we will also continuously support stewards with developing complex contributions throughout the year subject to resource availability. 
