@@ -1,8 +1,8 @@
 # RxNorm Extension
 RxNorm Extension is an OHDSI resource to represent international drugs in a structure adapted from RxNorm.
-This describes the process, rules and resulting structure of incorporating international drug vocabularies into an overall RxNorm-like system, called RxNorm Extension. 
+This describes the process, rules, and resulting structure of incorporating international drug vocabularies into an overall RxNorm-like system, called RxNorm Extension. 
 
-Drug vocabularies contain drug products and their components. Only about a third of these products are identical in the drug markets of individual countries or jurisdictions of a drug marketing approval agency. Even if the active ingredients are the same, they can differ in their Drug Strengths, Drug Forms, Brand Names, package sizes and manufacturers or distributors.
+Drug vocabularies contain drug products and their components. Only about a third of these products are identical in the drug markets of individual countries or jurisdictions of a drug marketing approval agency. Even if the active ingredients are the same, they can differ in their Drug Strengths, Drug Forms, Brand Names, package sizes, and manufacturers or distributors.
 
 Therefore, these vocabularies need to be incorporated into the existing Drug Domain in such a way that all existing drugs and their components are correctly mapped, and the missing ones added as new concepts. This includes a life cycle for each Concept, allowing to generation, deprecation and update over time.
 
@@ -67,9 +67,9 @@ To add a Concept that does not have an equivalent:
 
 * It should be recorded as a standard Concept (standard_concept = 'S'), with the exception of Brand Names, which should be recorded as a non-standard Concepts.
 * It should have hierarchical and lateral relationships in the same manner as RxNorm Concepts do.
-* It should form relationship to relevant drug classes. The relationship_id of these relationship do not have to follow the RxNorm standard, as it differs for every drug class. Classes are most often defined for Ingredients, but some non-Ingredients may directly designate a Concept Class and “jump over” the Ingredient or even Drug Forms or Drug Components. They will be inferred automatically.
+* It should form a relationship to relevant drug classes. The relationship_id of these relationships does not have to follow the RxNorm standard, as it differs for every drug class. Classes are most often defined for Ingredients, but some non-Ingredients may directly designate a Concept Class and “jump over” the Ingredient or even Drug Forms or Drug Components. They will be inferred automatically.
 
-Units used in the strength determination are not added. They must be mapped to a Standard UCUM Concept instead. If a unit is not present in the UCUM vocabulary it has to be added.
+Units used in the strength determination are not added. They must be mapped to a Standard UCUM Concept instead. If a unit is absent in the UCUM vocabulary, it has to be added.
 
 ### Implementation
 
@@ -81,9 +81,9 @@ Concepts belonging to source drug vocabularies have 'Maps to' relations to stand
 
 Equivalence relationship to valid non-standard concepts (like Brand Names and Dose forms) is indicated by entry in CONCEPT_RELATIONSHIP table with RELATIONSHIP_ID = 'Source - RxNorm eq'. Such relations are built for attributes like Dose Forms and Brand Names.
 
-Relationships between Drug Products or derivatives (Drug Forms and Components) are connected through CONCEPT_RELATIONSHIP_STAGE records with the the following relationship_id values: 
+Relationships between Drug Products or derivatives (Drug Forms and Components) are connected through CONCEPT_RELATIONSHIP_STAGE records with the following relationship_id values: 
 
-| Concept Class 1 | Concept Class 1 | Relationship |
+| Concept Class 1 | Concept Class 2 | Relationship |
 | ----- | ----- | ----- |
 | Brand Name | Branded Drug | Brand name of | 
 | Brand Name | Branded Drug Comp | Brand name of | 
@@ -189,9 +189,9 @@ Relationships between Drug Products or derivatives (Drug Forms and Components) a
 | Quant Clinical Drug | Marketed Product | Contained in | 
 | Supplier | Marketed Product | Supplier of | 
 
-Name of the Branded and Clinical Pack concepts is built by combining names of the contents.
+Name of the Branded and Clinical Pack concepts are built by combining the names of the contents.
 
-Relationships between any Drug Concept Class and a Classfication Concept Class is recorded through the “Drug has drug class” and “Drug class of drug” generic relationship pair. 
+Relationships between any Drug Concept Class and a Classification Concept Class is recorded through the “Drug has drug class” and “Drug class of drug” generic relationship pair. 
 
 ### Inferring of missing Concept Classes
 
@@ -199,7 +199,7 @@ After RxNorm Extension Standard concept with the fullest attribute set is create
 
 | Concept Class | Defined by |
 | ----- | ----- |
-Clinical Drug Component | Ingredient-strength. Note that Clinical Components are always single-Ingredient. This is in contrast to all other Concept Classes | 
+Clinical Drug Component | Ingredient-strength. Note that Clinical Components are always single-ingredient. This is in contrast to all other Concept Classes | 
 | Branded Drug Component | Ingredient-strength(s), Brand Name | 
 | Clinical Drug Form | Ingredient(s), Dose Form | 
 | Branded Drug Form | Ingredient(s), Dose Form, Brand Name | 
