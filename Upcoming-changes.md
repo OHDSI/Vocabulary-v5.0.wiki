@@ -1,3 +1,347 @@
+<h1><strong>2025 August Release</strong></h1>
+
+<h2>1. New content addition</h2>
+
+<ul>
+
+<li>New source vocabulary <strong>SINGAPORE COHORTS</strong> will be introduced as a part of the Community Contribution initiative.</li>
+
+<li>A list of standard concepts for <strong>Race and Ethnicity</strong> vocabularies will be added as a part of the initiative to collect races and ethnicities across the Community.</li>
+</ul>
+<h2>2. Vocabulary version refresh</h2>
+
+
+<table>
+  <tr>
+   <td><strong>Vocabulary</strong>
+   </td>
+   <td><strong>Vocabulary Module</strong>
+   </td>
+   <td><strong>Version</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>CPT4
+   </td>
+   <td>NA
+   </td>
+   <td>2025AA UMLS
+   </td>
+  </tr>
+  <tr>
+   <td>CVX
+   </td>
+   <td>NA
+   </td>
+   <td>2025-05-02
+   </td>
+  </tr>
+  <tr>
+   <td>dm+d
+   </td>
+   <td>NA
+   </td>
+   <td>6.0.0, 2025-06-02
+   </td>
+  </tr>
+  <tr>
+   <td>HCPCS 
+   </td>
+   <td>NA
+   </td>
+   <td>July 2025
+   </td>
+  </tr>
+  <tr>
+   <td>ICD10CM
+   </td>
+   <td>NA
+   </td>
+   <td>2026
+   </td>
+  </tr>
+  <tr>
+   <td>ICD10PCS
+   </td>
+   <td>NA
+   </td>
+   <td>2026 
+   </td>
+  </tr>
+  <tr>
+   <td>LOINC 
+   </td>
+   <td>NA
+   </td>
+   <td>2.80, June 2025
+   </td>
+  </tr>
+  <tr>
+   <td>MedDRA
+   </td>
+   <td>NA
+   </td>
+   <td>28.0, March 2025
+   </td>
+  </tr>
+  <tr>
+   <td>NUCC
+   </td>
+   <td>NA
+   </td>
+   <td>25.0
+   </td>
+  </tr>
+  <tr>
+   <td>RxNorm
+   </td>
+   <td>NA
+   </td>
+   <td>2025-06-02
+   </td>
+  </tr>
+  <tr>
+   <td>SNOMED 
+   </td>
+   <td>SNOMED CT International
+   </td>
+   <td>2025-02-01
+   </td>
+  </tr>
+  <tr>
+   <td>SNOMED 
+   </td>
+   <td>SNOMED CT US Edition
+   </td>
+   <td>2025-03-01
+   </td>
+  </tr>
+  <tr>
+   <td>SNOMED 
+   </td>
+   <td>SNOMED CT UK Edition
+   </td>
+   <td>2025-04-09
+   </td>
+  </tr>
+</table>
+
+
+<h2>3. Concept-level changes</h2>
+
+<p>
+No major concept-level changes are expected during this release.
+</p>
+<h2>4. Relationship-level changes</h2>
+
+<details>
+<summary>Click here to expand</summary>
+<p>
+<ul>
+
+<li>To ensure better mapping consistency, we will no longer maintain legacy replacement links in SNOMED. Starting from this release, there will be only one replacement link per upgraded concept - the latest one provided by the source. This will prevent us from redundant multiple mappings following the multiple replacement links and allow us to establish fully automated, smooth mapping propagation without manual curation of the replacement relationships.</li>
+</ul>
+</p>
+</details>
+
+<p>
+<h3> For more advanced users, we have created a more detailed, vocabulary-focused version of the upcoming changes. Please find it below:</h3>
+<details>
+<summary>Click here to expand</summary>
+<h1><strong>2025 August Release. Vocabulary-centric version</strong></h1>
+
+
+<ol>
+
+<h3><strong>CPT4</strong></h3>
+<ul>
+<li>CPT4 will be updated according to the <strong>2025AA </strong>version of UMLS</li>
+
+<li>Four immunization codes <em>(90382, 90612, 90613, 90635)</em> effective from July 2025 will be added manually and mapped to the standard concepts in the Drug domain.</li>
+</ul>
+<h3><strong>CVX</strong></h3>
+<ul>
+<li>CVX vocabulary will be updated with the <strong>May 02, 2025 version</strong>: 5 new concepts will be added.</li>
+</ul>
+<h3><strong>HCPCS</strong></h3>
+<ul>
+<li>HCPCS will be updated to the<strong> July 2025</strong> version of the source:</li>
+
+<li>66 concepts will be added as standard</li>
+
+<li>62 drug concepts will be added as non-standard and mapped to the standard concepts in the Drug domain.</li>
+</ul>
+<h3><strong>ICD10PCS</strong></h3>
+<ul>
+<li>ICD10PCS will be updated to the <strong>2026 </strong>version of the source:</li>
+
+<li>194 concepts will be added as standard</li>
+
+<li>18 drug concepts will be added as non-standard and mapped to the standard concepts in the Drug domain.</li>
+</ul>
+<h3><strong>LOINC</strong></h3>
+<ul>
+<li>LOINC vocabulary has been updated to its <strong>2.80 June 2025</strong> version.</li>
+
+<li>We continue the expansion of the LOINC - SNOMED hierarchy. In this release, we added more links between LOINC and SNOMED in the Lab tests area, including COVID-19. </li>
+</ul>
+<h3><strong>MedDRA</strong></h3>
+<ul>
+<li>MedDRA will be updated to source <strong>version 28.0</strong>.</li>
+
+<li>Approximately 2,000 concepts within the MedDRA-SNOMED / OMOP Extension hierarchy will undergo changes, primarily affecting those with `concept_class_id LLT`, due to identified discrepancies.</li>
+
+<li>Around 100 concepts will be remapped as a result of the SNOMED update.</li>
+</ul>
+<h3><strong>NUCC</strong></h3>
+<ul>
+<li>Following the Community request, NUCC will be updated to <strong>version 25.0</strong>. 25 new concepts will be added.</li>
+</ul>
+<h3><strong>RxNorm and RxNorm Extension</strong></h3>
+<ul>
+<li>RxNorm will be updated to the <strong>June 2025</strong> version of the source.</li>
+
+<li>159 deprecated RxNorm concepts, which previously lacked replacement links, will be mapped to their standard equivalents in the RxNorm Extension (RxE) vocabulary.</li>
+
+</ul>
+<h3><strong>SNOMED package</strong></h3>
+<ul>
+<li>SNOMED has been updated according to the following versions of its modules:
+<ul>
+ 
+<li>2025-02-01 SNOMED CT International;</li>
+ 
+<li>2025-03-01 SNOMED CT US Edition;</li>
+ 
+<li>2025-04-09 SNOMED CT UK Edition.</li> 
+</ul>
+
+<li>To ensure better mapping consistency, from this release, we will maintain and propagate only one replacement link per upgraded concept, the latest one provided by the source. This will prevent us from redundant multiple mappings following the multiple replacement links and allow us to establish fully automated, smooth mapping propagation without manual curation of the replacement relationships.</li>
+
+<li>15k of SNOMED drug concepts will be mapped to the standard equivalents in the Drug domain.</li>
+</ul>
+<h3><strong>ICD Family</strong></h3>
+<p>
+<ul>
+<li><strong>ICD10CM </strong></li>
+<p>
+<ul>
+<li>The vocabulary will be updated to the 2026 version.</li>
+<li>Existing mappings have been updated following the:</li>
+<ol>
+<li>SNOMED update</li>
+<li>Community Contribution integration</li>
+</ol>
+</ul>
+<p>
+<li><strong>ICD10</strong></li>
+</p>
+<ul>
+<li>Existing mappings will be updated following the:</li>
+<ol>
+<li>SNOMED update</li>
+<li>Community Contribution integration</li>
+</ol>
+</ul>
+<p>
+<li><strong>ICD9CM</strong></li>
+</p>
+<ul>
+<li>Existing mappings will be updated following the:</li>
+<ol>
+<li>SNOMED update</li>
+<li>Community contribution integration</li>   
+</ol>
+</ul>
+<p>
+<li><strong>ICD10GM</strong></li>
+</p>
+<ul>
+<p>
+Existing mappings will be propagated following the SNOMED update.
+</p>
+</ul>
+<p>
+<li><strong>ICD10CN:</strong></li>
+</p>
+<ul>
+<p>
+Existing mappings will be propagated following the SNOMED update.
+</p>
+</ul>
+<p>
+<li><strong>KCD7</strong></li>
+</p>
+<ul>
+<p>
+Existing mappings will be propagated following the SNOMED update.
+</p>
+</ul>
+<p>
+<li><strong>CIM10:</strong></li>
+</p>
+<ul>
+<p>
+Existing mappings will be propagated following the SNOMED update.
+</p>
+</ul>
+</ul>
+<p>
+<h3><strong>Source vocabularies</strong></h3>
+</p>
+<p>
+Mapping of the following source vocabularies will be updated:
+</p>
+<ul>
+
+<li>CIEL</li>
+
+<li>ICD9Proc</li>
+
+<li>MeSH</li>
+
+<li>OPCS4</li>
+
+<li>UK Biobank</li>
+
+<li>CDISC</li>
+
+<li>CO-CONNECT TWINS</li>
+
+<li>GRR</li>
+
+<li>OMOP Invest Drugs</li>
+
+<li>SNOMED Veterinary</li>
+
+<li>AMT</li>
+
+<li>HemOnc</li>
+
+<li>ICDO3</li>
+
+<li>LPD_Australia</li>
+
+<li>SUS</li>
+
+<li>Read</li>
+</ul>
+<p>
+All vocabularies will include mapping improvements.
+</p>
+
+<strong><h2>Community Contribution</h2></strong>
+
+<p>
+In Aug 2025, we expect the following Contributions to be implemented:
+</p>
+<ul>
+<li><strong><em>dm+d update by Dani Prieto Alhambra, University of Oxford and Erasmus MC, and SciForce team</em></strong></li>
+Extensive refactoring of the machinery and the first vocabulary update since May 2023.
+<li><strong><em>SINGAPORE COHORTS source vocabulary introduction by the team of Nanyang Technological University in association with Esmond Urwin and Phil Quinlan, University of Nottingham</em></strong></li>
+
+</details>
+
 <h1><strong>2025 February Release</strong></h1>
 
 <p>
