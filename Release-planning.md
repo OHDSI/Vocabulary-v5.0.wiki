@@ -462,10 +462,10 @@ The following table outlines the vocabularies included in each release as per th
 
 
 <p>
-* <strong>Route Domain refinement</strong> (simplification and relationships) has been selected as a complex contribution for February 2025 release. It had been previously ratified with the community. More information <a href="https://forums.ohdsi.org/t/new-routes-and-de-standardization-of-old-snomed-routes/20488/22">here</a>.
+* <strong>Route Domain refinement</strong> (simplification and relationships) has been selected as a complex contribution for the February 2025 release. <strong>dm+d refresh</strong> (Dani Prieto-Alhambra) has been selected as a complex contribution for the August 2025 release.
 </p>
 <p>
-Complex contribution for August 2025 will be prioritized and selected in February 2025. The full list of the current complex contributions (planned or in progress) include:
+Complex contribution for February 2026 will be prioritized and selected in September 2025. The full list of the current complex contributions (planned or in progress) include:
 </p>
 
 <table>
@@ -475,19 +475,8 @@ Complex contribution for August 2025 will be prioritized and selected in Februar
    <td><strong>Content</strong>
    </td>
   </tr>
-   <tr>
-   <td>dm+d
-   </td>
-   <td>Refresh of UK drug vocabulary (Dani Prieto-Alhambra)
-   </td>
   </tr>
  <tr>
-   <td>HELIOS
-   </td>
-   <td>Incorporation of Singapore survey vocabulary (Esmond Urwin)
-   </td>
-  </tr>
-  <tr>
     <td>Thai Medicines Terminology
     </td>
     <td>Incorporation of Thailand drug vocabulary (Gyeol Song)
@@ -539,6 +528,12 @@ Complex contribution for August 2025 will be prioritized and selected in Februar
    <td>JMDC
    </td>
    <td>Refresh of Japan drug vocabulary refresh (Dmitry Dymshyts)
+   </td>
+  </tr>
+  <tr>
+   <td>RxNorm Extension drugs
+   </td>
+   <td>Adding new RxE standard codes based on Z index (Marcel De Wilde)
    </td>
   </tr>
 </table>
