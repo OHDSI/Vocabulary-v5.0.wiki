@@ -1,6 +1,6 @@
 Find below the members of the OHDSI Vocabulary Team, including the core team at Odysseus-EPAM. These are the people who take care of the OHDSI Standardized Vocabularies that you can download from ATHENA. Except for Aliaksei, who is a professional developer and database administrator, the vocabulary team consists of medical professionals with a profound knowledge of medical informatics and terminology.
 
-Name | github handle | Area of Expertise
+Name | github handle and email | Area of Expertise
 -- | -- | --
 Anna Ostropolets <img src="https://drive.google.com/uc?export=view&id=19UA_jlgKBK76Mi7vZZP_QmfT70qQx1tf" alt="Anna Ostropolets" width="100" height="100"> | [aostropolets](https://github.com/aostropolets) ostropolets@ohdsi.org | Anna **leads the Vocabulary Working Group** & pushes **Vocabularies Improvement Initiative** together with the Team. She also contributes to drug space. Want to complaint about RxNorm Extension or ATC? Find her on Forums or Teams.
 Vlad Korsik <img src="https://drive.google.com/uc?export=view&id=1sNMOpaTJ890WN8f2XfLzloLbC_ExQCWL" alt="Vlad Korsik" width="100" height="100">| [vladkorsik](https://github.com/vladkorsik) korsik@ohdsi.org | Vlad is OHDSI **Vocabulary Team Lead**. He is the master of Oncology concepts and takes a fair share in making Genomic vocabularies available. He also knows everything about caveats of mapping your source vocabularies and data into OMOP CDM and OHDSI Standardized Vocabularies. Wake him up at night and he will tell you all about mappings and data standardization.
