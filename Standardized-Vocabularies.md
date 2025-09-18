@@ -3,7 +3,6 @@ The table below lists all the vocabularies available in the OHDSI Standardized V
 There are several categories of status:
 
 * Active: vocabulary can be used, date indicates the last refresh  
-* Active, outdated: vocabulary can be used, known to be out-of-date  
 * Retired: is not used in OMOP CDM, legacy  
 * Abandoned: vocabulary is out-of-date, use with caution  
 * Source is stable: The source stopped refreshing, and we have the most up-to-date content (regardless of the date of the last refresh)   
@@ -15,7 +14,7 @@ There are several categories of status:
 | :---- | :---- | :---- | :---- | :---- | :---- |
 | [ABMS](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-ABMS) | Provider Specialty (American Board of Medical Specialties) | Source is stable | Last refresh 2018 | Refresh not needed | \- |
 | [\*AMIS](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-AMIS) | Medicinal Products Information System (DIMDI) | Abandoned | Last refresh 2016 |  |  |
-| [AMT](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-AMT) | Australian Medicines Terminology (NEHTA) | Active | Last refresh 2021 |  |  |
+| [AMT](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-AMT) | Australian Medicines Terminology (NEHTA) | Abandoned | Last refresh 2021 |  |  |
 | [APC](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-APC) | Ambulatory Payment Classification (CMS) | Source is stable | Last refresh 2018 |  |  |
 | [ATC](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-ATC) | WHO Anatomic Therapeutic Chemical Classification | Active | Last refresh Feb 2025 | Aug 2025 (refresh) | Anton Tatur |
 | [BDPM](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-BDPM) | Public Database of Medications (Social-Sante) | Abandoned | Last refresh 2019 |  |  |
@@ -28,8 +27,8 @@ There are several categories of status:
 | [\*CGI](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CGI) | Cancer Genome Interpreter (Pompeu Fabra University) | Abandoned | Last refresh 2018 |  |  |
 | [CIEL](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CIEL) | Columbia International eHealth Laboratory (Columbia University) | Active, outdated | Last refresh 2015 | Aug 2025 (mapping propagation) | Andrew Kanter |
 | [CIM10](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CIM10) | International Classification of Diseases, Tenth Revision, French Edition  | Active | Last refresh 2022 | Aug 2025 (mapping propagation | Anton Tatur |
-| [CIViC](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CIViC) | Clinical Interpretation of Variants in Cancer (civicdb.org) | Active | Last refresh 2022 |  |  |
-| [ClinVar](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-ClinVar) | ClinVar (NCBI) | Active | Last refresh 2020 |  |  |
+| [CIViC](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CIViC) | Clinical Interpretation of Variants in Cancer (civicdb.org) | Active | Last refresh 2022 |  | Oncology WG |
+| [ClinVar](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-ClinVar) | ClinVar (NCBI) | Active | Last refresh 2020 |  | Oncology WG |
 | [\*CMS Place of Service](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CMS_Place_of_Service) | Place of Service Codes for Professional Claims (CMS) | Administrative vocabulary | Last refresh 2024 | Refresh not needed | \- |
 | [\*CO-CONNECT](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CO-CONNECT) | The COVID-Curated and Open aNalysis aNd rEsearCh plaTform (University of Nottingham) | Active | Last refresh 2023 | Aug 2025 (mapping propagation) |  |
 | [\*Cohort](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Cohort) | Legacy OMOP HOI or DOI cohort | Administrative vocabulary |  |  | Aliaksei Katyshou |
@@ -44,10 +43,10 @@ There are several categories of status:
 | [\*CTD](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CTD) | Comparative Toxicogenomic Database (NCSU) | Active | Last refresh 2020 |  |  |
 | [Currency](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Currency) | International Currency Symbol (ISO 4217\) | Source is stable | Last refresh 2008 |  | support not needed |
 | [CVX](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CVX) | CDC Vaccine Administered CVX (NCIRD) | Active | Last refresh Feb 2025 | Aug 2025 (refresh) | Maria Rogozhkina |
-| [DA\_France](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-DA_France) | Disease Analyzer France (IQVIA) | Active | Last refresh 2022 |  |  |
+| [DA\_France](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-DA_France) | Disease Analyzer France (IQVIA) | Abandoned | Last refresh 2022 |  |  |
 | [\*Death Type](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Death_Type) | OMOP Death Type | retired |  | refresh not needed | \- |
 | [\*Device Type](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Device_Type) | OMOP Device Type | retired |  | refresh not needed | \- |
-| [dm\&d](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-dm&d) | Dictionary of Medicines and Devices (NHS) | Active | Last refresh 2024 |  |  |
+| [dm\&d](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-dm&d) | Dictionary of Medicines and Devices (NHS) | Active | Last refresh 2025 |  |  |
 | [Domain](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Domain) | OMOP Domain | Administrative vocabulary |  |  | Aliaksei Katyshou |
 | [DPD](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-DPD) | Drug Product Database (Health Canada) | Abandoned | Last refresh 2017 |  |  |
 | [DRG](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-DRG) | Diagnosis-related group (CMS) | Source is stable | Last refresh 2011 |  |  |
@@ -60,7 +59,7 @@ There are several categories of status:
 | [\*ETC](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-ETC) | Enhanced Therapeutic Classification (FDB) | Abandoned | Last refresh 2015 |  |  |
 | [Ethnicity](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Ethnicity) | OMOP Ethnicity | Administrative vocabulary |  |  | Aliaksei Katyshou |
 | [\*GCN\_SEQNO](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-GCN_SEQNO) | Clinical Formulation ID (FDB) | Abandoned | Last refresh 2015 |  |  |
-| [Gemscript](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Gemscript) | Gemscript (Resip) | Active | Last refresh 2021 |  |  |
+| [Gemscript](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Gemscript) | Gemscript (Resip) | Abandoned | Last refresh 2021 |  |  |
 | [Gender](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Gender) | OMOP Gender | Administrative vocabulary |  |  | Aliaksei Katyshou |
 | [\*GGR](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-GGR) | Commented Drug Directory (BCFI) | Active | Last refresh 2022 |  |  |
 | [\*GPI](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-GPI) | Medi-Span Generic Product Identifier (Wolters Kluwer Health) | Abandoned | Last refresh 2017 |  |  |
@@ -80,7 +79,7 @@ There are several categories of status:
 | [\*Indication](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Indication) | Indications and Contraindications (FDB) | Abandoned | Last refresh 2015 |  |  |
 | [\*ISBT](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-ISBT) | Information Standard for Blood and Transplant 128 Product (ICCBBA) | Abandoned | Last refresh 2021 |  |  |
 | [\*ISBT Attribute](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-ISBT_Attribute) | Information Standard for Blood and Transplant 128 Product Attribute (ICCBBA) | Abandoned | Last refresh 2021 |  |  |
-| [\*JAX](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-JAX) | The Clinical Knowledgebase (The Jackson Laboratory) | Active | Last refresh 2020 |  |  |
+| [\*JAX](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-JAX) | The Clinical Knowledgebase (The Jackson Laboratory) | Abandoned | Last refresh 2020 |  |  |
 | [\*JMDC](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-JMDC) | Japan Medical Data Center Drug Code (JMDC) | Active | Last refresh 2020 |  | Dmitry Dymshyts |
 | [\*KCD7](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-KCD7) | Korean Standard Classfication of Diseases and Causes of Death, 7th Revision (STATISTICS KOREA) | Active | Last refresh 2020 | Aug 2025 (mapping propagation) | Seng Chan You |
 | [\*KDC](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-KDC) | Korean Drug Code (HIRA) | Active | Last refresh 2020 |  | Seng Chan You |
@@ -89,7 +88,7 @@ There are several categories of status:
 | [\*Language](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Language) | Language (OMOP) | support not needed |  |  |  |
 | [LOINC](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-LOINC) | Logical Observation Identifiers Names and Codes (Regenstrief Institute) | Active | Last refresh Feb 2025 | Aug 2025 (refresh) | Maria Rogozhkina |
 | [LPD\_Australia](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-LPD_Australia) | Longitudinal Patient Data Australia (IQVIA) | Active | Last refresh 2022 |  |  |
-| [LPD\_Belgium](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-LPD_Belgium) | Longitudinal Patient Data Belgium (IQVIA) | Active | Last refresh 2021 |  |  |
+| [LPD\_Belgium](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-LPD_Belgium) | Longitudinal Patient Data Belgium (IQVIA) | Abandoned | Last refresh 2021 |  | IQVIA |
 | [\*MDC](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-MDC) | Major Diagnostic Categories (CMS) | Resource is stable | Last refresh 2013 |  |  |
 | [MedDRA](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-MedDRA) | Medical Dictionary for Regulatory Activities (MSSO) | Active | Last refresh Feb 2025 | Aug 2025 (refresh) | Mikita Salavei |
 | [\*Medicare Specialty](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Medicare_Specialty) | Medicare provider/supplier specialty codes (CMS) | Resource is stable | Last refresh 2018 |  |  |
