@@ -20,7 +20,7 @@ There are several categories of status:
 | [BDPM](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-BDPM) | Public Database of Medications (Social-Sante) | Abandoned | Last refresh 2019 |  |  |
 | [Cancer Modifier](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Cancer_Modifier) | Diagnostic Modifiers of Cancer (OMOP) | Active | Last refresh 2022 |  |  |
 | [CAP](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CAP) | CAP electronic Cancer Checklists (College of American Pathologists) | Active | Last refresh 2020 |  |  |
-| [CCAM](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CCAM) | Common Classification of Medical Acts (CEAP) | Active | Last refresh 2020 |  |  |
+| [CCAM](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CCAM) | Common Classification of Medical Acts (CEAP) | Abandoned | Last refresh 2020 |  |  |
 | [\*CDM](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CDM) | OMOP Common DataModel | Administrative vocabulary |  |  | Aliaksei Katyshou |
 | [CDT](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CDT) | Current Dental Terminology (ADA) | Active | Last refresh 2022 |  |  |
 | [CDISC](https://github.com/OHDSI/Vocabulary-v5.0/wiki/CDISC) | Clinical Data Interchange Standards Consortium (CDISC) | Active | Last refresh 2024 |  | Irina Zherko |
@@ -40,10 +40,10 @@ There are several categories of status:
 | [\*Cost](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Cost) | OMOP Cost | Administrative vocabulary |  |  | Aliaksei Katyshou |
 | [\*Cost Type](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Cost_Type) | OMOP Cost Type | retired |  | refresh not needed | \- |
 | [CPT4](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CPT4) | Current Procedural Terminology version 4 (AMA) | Active | Last refresh 2025 | Aug 2025 (refresh) | Masha Khitrun |
-| [\*CTD](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CTD) | Comparative Toxicogenomic Database (NCSU) | Active | Last refresh 2020 |  |  |
+| [\*CTD](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CTD) | Comparative Toxicogenomic Database (NCSU) | Abandoned | Last refresh 2020 |  |  |
 | [Currency](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Currency) | International Currency Symbol (ISO 4217\) | Source is stable | Last refresh 2008 |  | support not needed |
 | [CVX](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CVX) | CDC Vaccine Administered CVX (NCIRD) | Active | Last refresh 2025 | Aug 2025 (refresh) | Maria Rogozhkina |
-| [DA\_France](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-DA_France) | Disease Analyzer France (IQVIA) | Abandoned | Last refresh 2022 |  |  |
+| [DA\_France](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-DA_France) | Disease Analyzer France (IQVIA) | Active | Last refresh 2022 |  | IQVIA |
 | [\*Death Type](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Death_Type) | OMOP Death Type | retired |  | refresh not needed | \- |
 | [\*Device Type](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Device_Type) | OMOP Device Type | retired |  | refresh not needed | \- |
 | [dm\&d](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-dm&d) | Dictionary of Medicines and Devices (NHS) | Active | Last refresh 2025 |  |  |
@@ -87,7 +87,7 @@ There are several categories of status:
 | [\*Korean Revenue Code](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Korean_Revenue_Code) | Korean Revenue Code (KNHIS) | Abandoned | Last refresh 2020 |  |  |
 | [\*Language](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Language) | Language (OMOP) | support not needed |  |  |  |
 | [LOINC](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-LOINC) | Logical Observation Identifiers Names and Codes (Regenstrief Institute) | Active | Last refresh 2025 | Aug 2025 (refresh) | Maria Rogozhkina |
-| [LPD\_Australia](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-LPD_Australia) | Longitudinal Patient Data Australia (IQVIA) | Active | Last refresh 2022 |  |  |
+| [LPD\_Australia](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-LPD_Australia) | Longitudinal Patient Data Australia (IQVIA) | Active | Last refresh 2022 |  | IQVIA  |
 | [LPD\_Belgium](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-LPD_Belgium) | Longitudinal Patient Data Belgium (IQVIA) | Abandoned | Last refresh 2021 |  | IQVIA |
 | [\*MDC](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-MDC) | Major Diagnostic Categories (CMS) | Resource is stable | Last refresh 2013 |  |  |
 | [MedDRA](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-MedDRA) | Medical Dictionary for Regulatory Activities (MSSO) | Active | Last refresh 2025 | Aug 2025 (refresh) | Mikita Salavei |
@@ -98,7 +98,7 @@ There are several categories of status:
 | [\*Multilex](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Multilex) | Multilex (FDB) | Abandoned | Last refresh 2013 |  |  |
 | [\*Multum](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Multum) | Cerner Multum (Cerner) | Abandoned | Last refresh 2013 |  |  |
 | [NAACCR](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-NAACCR) | Data Standards & Data Dictionary Volume II (NAACCR) | Active | Last refresh 2023 |  | Oncology WG (Vlad Korsik) |
-| [NCCD](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-NCCD) | Normalized Chinese Clinical Drug knowledge base (UTHealth) | Active | Last refresh 2020 |  |  |
+| [NCCD](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-NCCD) | Normalized Chinese Clinical Drug knowledge base (UTHealth) | Abandoned | Last refresh 2020 |  |  |
 | [\*NCIt](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-NCIt) | NCI Thesaurus (NCI) | Active | Last refresh 2022 |  |  |
 | [NDC](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-NDC) | National Drug Code (FDA and manufacturers) | Active | Last refresh 2025 | Aug 2025 (refresh) | Oleg Zhuk |
 | [\*NDFRT](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-NDFRT) | National Drug File \- Reference Terminology (VA) | Abandoned | Last refresh 2021 |  |  |
