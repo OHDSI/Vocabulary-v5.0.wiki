@@ -57,7 +57,7 @@ Currently, the following Vocabulary Principles are covered by the short and deta
    </td>
    <td>✓
    </td>
-   <td>✓
+   <td>
    </td>
   </tr>
   <tr>
@@ -65,7 +65,7 @@ Currently, the following Vocabulary Principles are covered by the short and deta
    </td>
    <td>✓
    </td>
-   <td>
+   <td>✓
    </td>
   </tr>
 </table>
@@ -81,14 +81,14 @@ The reports are updated with each release and published in the Assets section of
 
 
 <p>
-<strong><a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20240830_1725004358.000000">v20240830 release</a></strong>
+<strong><a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20250827_1756288395.000000">v20250827 release</a></strong>
 </p>
 <ol>
 
-<li><a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/download/v20240830_1725004358.000000/Report_on_vocabulary_principles_short_v20240830.pdf">Overall report on vocabulary principles (short)</a>
+<li><a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/download/v20250827_1756288395.000000/Overall.Report.on.Vocabilary.Principles.short.pdf">Overall report on vocabulary principles (short)</a>
 
-<li><a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/download/v20240830_1725004358.000000/Report_on_unique_standard_concept_v20240830.pdf">Report on the Unique Standard Concepts principle</a>
+<li><a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/download/v20250827_1756288395.000000/Report.on.Unique.Standard.Concept.principle.pdf">Report on the Unique Standard Concepts principle</a>
 
-<li><a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/download/v20240830_1725004358.000000/Report_on_pre-defined_domain_principle_v20240830.pdf">Report on the Pre-defined Domains principle</a>
+<li><a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/download/v20250827_1756288395.000000/Report.on.Pre-Defined.Domain.principle.pdf">Report on the Pre-defined Domains principle</a>
 
-<li><a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/download/v20240830_1725004358.000000/Report_on_comprehensive_coverage_principle_v20240830.pdf">Report on the Comprehensive Coverage principle</a>
+<li><a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/download/v20250827_1756288395.000000/Report.on.Polyhierarchy.principle.pdf">Report on the Polyhieracrhy principle</a>
