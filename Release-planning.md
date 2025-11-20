@@ -383,6 +383,94 @@ The following table outlines the vocabularies included in each release as per th
 </table>
 
 
+<p>
+<h4><strong>Complex community contributions</strong></h4>
+</p>
+<p>
+<strong>CIEL refresh</strong> (Andy Kanther) has been selected as a complex contribution for the February 2026 release.
+</p>
+<p>
+<strong>dm+d refresh</strong> (Dani Prieto-Alhambra) has been selected as a complex contribution for the August 2025 release.
+</p>
+<p>
+<strong>Route Domain refinement</strong> (simplification and relationships) has been selected as a complex contribution for the February 2025 release. 
+</p>
+<p>
+Complex contribution for August 2026 will be prioritized and selected in winter 2026. The full list of the current complex contributions (planned or in progress) include:
+</p>
+
+<table>
+  <tr>
+   <td><strong>What</strong>
+   </td>
+   <td><strong>Content</strong>
+   </td>
+  </tr>
+  </tr>
+ <tr>
+    <td>Thai Medicines Terminology
+    </td>
+    <td>Incorporation of Thailand drug vocabulary (Gyeol Song)
+    </td>
+   </tr>
+  <tr>
+   <td>DPC and YJ
+   </td>
+   <td>Incorporation of Japan drug and condition vocabularies (Asao Keiko)
+   </td>
+  </tr>
+  <tr>
+   <td>ICDO3
+   </td>
+   <td>Oncology vocabulary refresh (Peter Prinsen)
+   </td>
+  </tr>
+  <tr>
+   <td>Vaccine ontology
+   </td>
+   <td>Build a new system to classify vaccines in the OHDSI Standardized Vocabularies (Oliver He)
+   </td>
+  </tr>
+  <tr>
+   <td>ORPHANET
+   </td>
+   <td>New non-standard vocabulary for rare diseases, which can be incorporated through automated procedure using UMLS (Michele Zoch)
+   </td>
+  </tr>
+  <tr>
+   <td>Spanish Drug Agency vocabulary
+   </td>
+   <td>Incorporation of Spanish drugs into OHDSI Standardized Vocabularies (Juan Ignacio)
+   </td>
+  </tr>
+  <tr>
+   <td>DPD
+   </td>
+   <td>Canadian drug vocabulary refresh (Mahmoud Azimaee)
+   </td>
+  </tr>
+  <tr>
+   <td>JMDC
+   </td>
+   <td>Refresh of Japan drug vocabulary refresh (Dmitry Dymshyts)
+   </td>
+  </tr>
+  <tr>
+   <td>RxNorm Extension drugs
+   </td>
+   <td>Adding new RxE standard codes based on Z index (Marcel De Wilde)
+   </td>
+  </tr>
+</table>
+
+<p>
+In addition to selecting one primary contribution for the release, we will also continuously support stewards with developing complex contributions throughout the year subject to resource availability. 
+</p>
+
+
+
+
+
 <h3><strong>Roadmap 2024 Q</strong>4<strong> - 2025 Q3:</strong></h3>
 
 
@@ -791,9 +879,14 @@ The following table outlines the vocabularies included in each release as per th
   </tr>
 </table>
 
-
 <p>
-* <strong>Route Domain refinement</strong> (simplification and relationships) has been selected as a complex contribution for the February 2025 release. <strong>dm+d refresh</strong> (Dani Prieto-Alhambra) has been selected as a complex contribution for the August 2025 release.
+<h4><strong>Complex community contributions</strong></h4>
+</p>
+<p>
+<strong>dm+d refresh</strong> (Dani Prieto-Alhambra) has been selected as a complex contribution for the August 2025 release.
+</p>
+<p>
+<strong>Route Domain refinement</strong> (simplification and relationships) has been selected as a complex contribution for the February 2025 release. 
 </p>
 <p>
 Complex contribution for February 2026 will be prioritized and selected in September 2025. The full list of the current complex contributions (planned or in progress) include:
