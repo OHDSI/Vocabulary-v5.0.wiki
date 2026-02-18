@@ -1,3 +1,390 @@
+<h1>2026 February release</h1>
+<h2>New content addition</h2>
+
+<ol>
+
+<li>New source vocabulary HPO will be introduced as a part of the Community Contribution initiative.</li>
+
+<li>One standard concept will be added to Type Concept vocabulary as per the Community’s request.</li>
+
+<li>Three standard concepts will be added to OMOP Extension vocabulary as per the Community’s request.</li>
+</ol>
+<h2>Vocabulary version refresh</h2>
+
+<table>
+  <tr>
+   <td><strong>Vocabulary</strong>
+   </td>
+   <td><strong>Version </strong>
+   </td>
+  </tr>
+  <tr>
+   <td>ATC
+   </td>
+   <td>2026-02-01
+   </td>
+  </tr>
+  <tr>
+   <td>CIEL
+   </td>
+   <td>2025-11-20
+   </td>
+  </tr>
+  <tr>
+   <td>CPT4
+   </td>
+   <td>2025AB UMLS
+   </td>
+  </tr>
+  <tr>
+   <td>CVX
+   </td>
+   <td>2025-11-12
+   </td>
+  </tr>
+  <tr>
+   <td>EDI
+   </td>
+   <td>2026-01-15
+   </td>
+  </tr>
+  <tr>
+   <td>HCPCS 
+   </td>
+   <td>2026-01-01
+   </td>
+  </tr>
+  <tr>
+   <td>OMOP Extension
+   </td>
+   <td>2026-02-02
+   </td>
+  </tr>
+  <tr>
+   <td>RxNorm
+   </td>
+   <td>2026-01-05
+   </td>
+  </tr>
+  <tr>
+   <td>RxNorm Extension
+   </td>
+   <td>2026-01-14
+   </td>
+  </tr>
+  <tr>
+   <td>Type Concept
+   </td>
+   <td>2026-02-02
+   </td>
+  </tr>
+  <tr>
+   <td>VANDF/VA Class
+   </td>
+   <td>2026-01-05
+   </td>
+  </tr>
+</table>
+
+<h2>Concept-level changes</h2>
+
+<ul>
+
+<li>During the release, we will perform large-scale deduplication of RxNorm Extension concepts within the vocabulary itself, as well as mapping duplicates between RxNorm Extension and RxNorm. This will lead to de-standartization of 27k RxNorm Extension concepts.</li>
+
+<li>We will revise the concept name processing for the ATC 5th classes (<em>see vocabulary-centric version below</em>). </li>
+</ul>
+
+<h2>Relationship-level changes</h2>
+<ul>
+<li> During RxNorm Extension deduplication, we will map de-standardized concepts to their standard equivalents. Using our function <i>AddPropagatedHierarchyMapsTo</i>, we will also restore hierarchical relationships so that deduplication will not result in the appearance of new orphans.
+</ul>
+<h3> For more advanced users, we have created a more detailed, vocabulary-focused version of the upcoming changes. Please find it below:</h3>
+
+<details>
+<summary>Click here to expand</summary>
+<h1><strong>2026 February Release. Vocabulary-centric version</strong></h1>
+
+
+
+<h2><strong>ATC</strong></h2>
+
+<ul>
+<li>The Anatomical Therapeutic Chemical (ATC) classification will be updated to its <strong>February 2026</strong> source version. This update will include the addition of 99 classificational concepts: 96 new ATC 5th level concepts and 3 new ATC 4th level concepts.</li>
+</ul>
+<ul>
+<li>A revision of how concept names are processed for ATC 5th classes will be implemented:</li>
+<ol>
+<li><strong>Source-Provided Routes:</strong> The administration routes explicitly provided by the source will be retained in the concept name.</li>
+
+<li><strong>Hierarchical Route Assignment (Unambiguous Cases):</strong> For ATC concepts lacking a specified route, we will assign a route where the hierarchy allows for an unambiguous determination.</li> 
+<ul> 
+<li><em>Example:</em> ATC 5th codes nested under <em>A01AB, ‘Anti-infectives and antiseptics for local oral treatment’</em>, will be automatically assigned the ‘<strong><em>local oral</em></strong>’ administration route.</li> 
+</ul>
+
+<li><strong>No Route Assignment (Ambiguous Cases):</strong> If the concept's hierarchy does not allow for a clear determination of the administration route, this information will not be added to the concept name.</li> 
+<ul>
+ 
+<li><em>Example:</em> The ATC 4th concept <em>C04AX, Other peripheral vasodilators,</em> includes both orally and parenterally administered drugs. Therefore, the route will not be specified for the subordinate ATC 5th concepts unless it is provided by the source.</li> 
+</ul> </ol>
+</ul>
+<ul>
+<li><strong>Route Combination Transformation Change:</strong> Effective with this release, the source-asserted route combination of ‘oral, parenteral’ will <strong>no longer</strong> be transformed to ‘systemic’. This change will result in corresponding updates to the concept names.
+</ul>
+<table>
+  <tr>
+   <td>
+<strong>ATC class</strong></li>
+</ul>
+   </td>
+   <td><strong>Current concept name</strong>
+   </td>
+   <td><strong>New concept name</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>L04AA06
+   </td>
+   <td>mycophenolic acid; systemic
+   </td>
+   <td>mycophenolic acid; oral, parenteral
+   </td>
+  </tr>
+  <tr>
+   <td>N03AA02
+   </td>
+   <td>phenobarbital; systemic
+   </td>
+   <td>phenobarbital; oral, parenteral
+   </td>
+  </tr>
+</table>
+
+
+<h2><strong>CPT4</strong></h2>
+
+
+<ul>
+
+<li>CPT4 will be updated according to the <strong>2025AB </strong>version of UMLS. This refresh will not include any new concepts.</li>
+
+<li>Deprecated by the source concepts mapped to standard and de-standardized will be invalidated <em>(invalid_reason = ‘D’)</em>.</li>
+
+<li>We will refine the concept names assignment for Therapeutic Drug Assays as follows:</li>
+</ul>
+
+<table>
+  <tr>
+   <td><strong>concept_code</strong>
+   </td>
+   <td><strong>Current concept name</strong>
+   </td>
+   <td><strong>New concept name</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>80150
+   </td>
+   <td>Amikacin
+   </td>
+   <td>Measurement of amikacin
+   </td>
+  </tr>
+  <tr>
+   <td>80169
+   </td>
+   <td>Everolimus
+   </td>
+   <td>Measurement of everolimus
+   </td>
+  </tr>
+</table>
+
+
+<h2><strong>CVX</strong></h2>
+
+
+<ul>
+
+<li>CVX vocabulary will be updated with the <strong>November 12, 2025 version</strong>: 2 new concepts will be added.</li>
+</ul>
+<h2><strong>EDI</strong></h2>
+
+
+<ul>
+
+<li>EDI will be refreshed to its <strong>January 2026</strong> version of the source, and 4,7k concepts will be added.</li>
+</ul>
+<h2><strong>HCPCS</strong></h2>
+
+
+<ul>
+
+<li>HCPCS will be updated to the<strong> January 2026</strong> version of the source. 236 new concepts will be added: 138 concepts will be added as standard, 98 concepts will be added as non-standard and mapped to the standard concepts in the respective domain.</li>
+
+<li>Deprecated by the source concepts mapped to standard and de-standardized will be invalidated <em>(invalid_reason = ‘D’)</em>.</li>
+</ul>
+<h2><strong>OMOP Extension</strong></h2>
+
+
+<ul>
+
+<li>During the Feb 2026 release, we will update OMOP Extension with the following changes implemented:</li>
+
+<li>10 OMOP Extension concepts in the Staging/Scales concept class will be de-standardized and mapped to the standard SNOMED equivalents. </li>
+
+<li><em>3 standard concepts</em> will be added at the Community’s request:</li>
+</ul>
+
+<table>
+  <tr>
+   <td><strong>concept_id</strong>
+   </td>
+   <td><strong>concept_name</strong>
+   </td>
+   <td><strong>domain_id</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>723167
+   </td>
+   <td>BRVA OD chart agnostic, letters read, distance or near, with or without pinhole
+   </td>
+   <td>Measurement
+   </td>
+  </tr>
+  <tr>
+   <td>723168
+   </td>
+   <td>BRVA OS chart agnostic, letters read, distance or near, with or without pinhole
+   </td>
+   <td>Measurement
+   </td>
+  </tr>
+  <tr>
+   <td>723169
+   </td>
+   <td>BRVA OU chart agnostic, letters read, distance or near, with or without pinhole
+   </td>
+   <td>Measurement
+   </td>
+  </tr>
+</table>
+
+
+<h2><strong>RxNorm and RxNorm Extension</strong></h2>
+
+
+<ul>
+
+<li>RxNorm will be updated to the <strong>January 2026</strong> version of the source.</li>
+
+<li>27k RxNorm Extension concepts will be de-standardized and mapped as a result of large-scale deduplication of RxNorm Extension.</li>
+</ul>
+<h2><strong>Type Concept</strong></h2>
+
+
+<ul>
+
+<li>One standard concept will be added to Type Concept vocabulary as per the Community’s request:</li>
+</ul>
+
+<table>
+  <tr>
+   <td><strong>concept_id</strong>
+   </td>
+   <td><strong>concept_name</strong>
+   </td>
+   <td><strong>domain_id</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>723166
+   </td>
+   <td>Obituary
+   </td>
+   <td>Type Concept
+   </td>
+  </tr>
+</table>
+
+
+<h2><strong>VANDF/VA Class</strong></h2>
+
+
+<ul>
+
+<li>VANDF and VA Class vocabularies will be updated to their January 2026 version, and 1336 new VANDF concepts will be added.</li>
+
+<li>We enhanced our mapping scripts and added 3k mappings to RxNorm.</li>
+</ul>
+<h2><strong>Source vocabularies</strong></h2>
+
+Mapping of the following source vocabularies will be updated:
+
+<ul>
+
+<li>AMIS</li>
+
+<li>AMT</li>
+
+<li>BDPM</li>
+
+<li>CDISC</li>
+
+<li>CTD</li>
+
+<li>CDISC</li>
+
+<li>DA_France</li>
+
+<li>DPD</li>
+
+<li>GGR</li>
+
+<li>GRR</li>
+
+<li>Gemscript</li>
+
+<li>HemOnc</li>
+
+<li>ICD10PCS</li>
+
+<li>JMDC</li>
+
+<li>KDC</li>
+
+<li>LPD_Australia</li>
+
+<li>NCCD</li>
+
+<li>OMOP Invest Drugs</li>
+
+<li>SNOMED Veterinary</li>
+
+<li>UK Biobank</li>
+
+<li>dm+d</li>
+</ul>
+<p>
+All vocabularies will include mapping improvements.
+</p>
+<h2>Community Contribution</h2>
+
+
+<p>
+In February 2026, we expect the following Contributions to be implemented:
+</p>
+<ul>
+
+<li>CIEL update as a complex Community Contribution by Andrew Kanter and the Thesaurus Health team.</li>
+
+<li>A new HPO vocabulary (HPO v2025-11-24) will be introduced by the University of North Carolina at Chapel Hill team in collaboration with the Thesaurus Health team.</li>
+
+<li>Improvement of the ICD-family vocabularies mapping submitted by the Community members via a simple Community Contribution pipeline.</li>
+</details>
+
+
 <h1><strong>2025 August Release</strong></h1>
 
 <h2>1. New content addition</h2>
