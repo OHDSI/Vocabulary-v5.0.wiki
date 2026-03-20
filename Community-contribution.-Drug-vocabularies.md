@@ -1,17 +1,17 @@
 
 This document is intended to be used for custom drug vocabulary **development**, **refresh** or using machinery for **mapping**.
 
-_Authors:_ Anna Ostropolets, Alexander Davydov, Oleg Zhuk, Timur Vakhitov and Christian Reich
+_Authors:_ Anna Ostropolets, Alexander Davydov, Tom Seinen, Oleg Zhuk, Timur Vakhitov, Christian Reich
 
-_Version:_ 1.2
+_Version:_ 1.3
 
-_Date of last modification:_ 01/06/2024
+_Date of last modification:_ 03/20/2026
 
-_Acknowledgement:_ We want to thank the Vocabulary Committee and community (especially Tom Seinen) for feedback on this document.
+_Acknowledgement:_ We want to thank the Vocabulary Committee and community for feedback on this document.
 
 ## Scope and content of this document
 
-This document outlines a process of incorporation of a new drug vocabulary into the OHDSI Standardized Vocabularies. It involves creating new vocabulary with its codes and mapping it to a standard and creating new standard terms and relationships if drugs are absent in the OHDSI Vocabularies. Repository of added drugs including all hierarchical categories and fully integrated into RxNorm is called RxNorm Extension and is built and maintained within OHDSI.
+This document outlines a process of incorporation of a new drug vocabulary into the OHDSI Standardized Vocabularies (or using the machinery to map source drugs in a scalable fashion). It involves creating new vocabulary with its codes and mapping it to a standard and creating new standard terms and relationships if drugs are absent in the OHDSI Vocabularies. Repository of added drugs including all hierarchical categories and fully integrated into RxNorm is called RxNorm Extension and is built and maintained within OHDSI.
 
 The task of incorporating and standardizing (and maintaining that status) a source vocabulary into RxNorm Extension involves several aspects:
 
@@ -29,13 +29,26 @@ In Step II, the input files are used to map the incoming drugs using their attri
 
 **Figure 1.** Mapping or de-novo creation of a concept (vertical axis) according to its attributes (horizontal axis).
 
+
 As a result, the quality of the product heavily depends on the quality and precision of the attribute mappings fed into the system and the accuracy of the existing target RxNorm/RxNorm Extension concepts and hierarchy. If the latter deteriorates, no level of input quality can prevent the generation of issues.
 
-The "boiler", i.e., the integration into RxNorm Extension, can be also run in a"mapping only"_ mode without creating new concepts (please refer to Step 2.2). This is useful if a source vocabulary is of low quality (e.g., drug codes are only provided as abbreviated descriptions), but a high-quality vocabulary is already integrated into the system for the respective country or drug market.
+The "boiler", i.e., the integration into RxNorm Extension, can be also run in a "mapping only" mode without creating new concepts (please refer to Step 2.2). This is useful if a source vocabulary is of low quality (e.g., drug codes are only provided as abbreviated descriptions), but a high-quality vocabulary is already integrated into the system for the respective country or drug market.
 
 Finally, Step III is a vocabulary-agnostic step that includes building hierarchies, assigning concept\_id, and otherwise preparing the tables for release.
 
 In this document, we will describe the steps for a) creating a new drug vocabulary and incorporating it into the OHDSI Vocabularies, b) mapping your vocabulary to the standard terms without creating new RxNorm Extension concepts ("mapping only" mode) and c) refreshing existing drug vocabulary.
+
+## Common challenges and pitfalls
+
+When implementing a drug vocabulary, the following issues commonly arise and require special handling:
+
+- **Excipients:** There is no universal agreement on what constitutes an active ingredient versus an excipient. Some ingredients (e.g., gelatine) are considered "semi-active." As a general rule, if an ingredient can be biologically active but is not present in the preparation for its pharmaceutical properties, it should be treated as an excipient and excluded from the drug's ingredient list.
+
+- **Dose forms:** Dose forms are not used consistently across drug vocabularies. For example, RxNorm has "Cream" but also "Ophthalmic Cream", "Vaginal Cream", "Rectal Cream", "Oral Cream", and "Cutaneous Cream", making the base form ambiguous. Instead of a simple one-to-one mapping, a one-to-many mapping with precedence is required to establish matching equivalence between Forms (see Step 1.3 on mapping with precedence).
+
+- **Strength and units:** RxNorm normalizes weight units to "mg" and volume units to "mL", but other vocabularies may not. You may encounter units like "µg", "gram-%" or "volume-%". Special unit conversion factors are needed (see the `conversion_factor` field in `relationship_to_concept`). This approach becomes infeasible if units are molecule-dependent (e.g., "mol" or "equivalent").
+
+- **Ingredient forms (precise vs. standard ingredients):** Ingredients may have ambiguous chemical forms — what RxNorm calls "Ingredient" versus "Precise Ingredient" (e.g., a salt of the active compound). They must be mapped to the correct Standard RxNorm Ingredient. If no RxNorm Ingredient exists and the source vocabulary contains several forms of the same ingredient, one must be declared Standard. In rare cases, RxNorm may contain duplicate Standard Ingredients; mappings should then use precedence. Additionally, note that strength may be given for a precise ingredient rather than the standard ingredient, and ingredients presented as aqueous/spirit extracts should be considered the same entity.
 
 ## Initial development process and usage for mapping to RxNorm and RxE
 
@@ -149,6 +162,8 @@ These types of drugs require additional scrutiny when identifying their appropri
 
 ### Step 1.2: Parsing source data
 
+Such attributes may be given explicitly in a well-structured source vocabulary or have to be extracted from drug product names. In case of drug products or discrete attributes like Ingredients or Brand Names not having their own codes, new codes have to be constructed combining the word "OMOP" and a running number. The running number should be unique across all vocabularies — each time a new vocabulary is added or refreshed, the next concept code should be one greater than the last assigned (without the "OMOP" prefix).
+
 To correctly implement a vocabulary in CDM and find or build a counterpart for each source drug concept the following attributes must be extracted:
 
 1. **Ingredients** : active substance(-s) in pharmacological preparation.
@@ -185,7 +200,7 @@ You will populate:
 
 relationship\_to\_concept.concept\_code\_1 with the codes in your source vocabulary, relationship\_to\_concept.vocabulary\_id\_1 with the name/id of your vocabulary, relationship\_to\_concept.concept\_id\_2 with the concept\_id of the target mappings in RxNorm/RxNorm Extension/UCUM.
 
-relationship\_to\_concept.precedenceshould be filled for all rows and reflects your confidence level. In case mapping is 100% correct (one to one match), precedence = 1. In case when you are unsure about mapping (different salts, biological species are available), use incrementing precedence with a separate row per a mapping. This is more like 'probability of mapping' to this concept. Later BuildRxE will combine mappings in accordance with mapping precedence.
+relationship\_to\_concept.precedence should be filled for all rows and reflects your confidence level. In case mapping is 100% correct (one to one match), precedence = 1. In case when you are unsure about mapping (different salts, biological species are available), use incrementing precedence with a separate row per a mapping. This is more like 'probability of mapping' to this concept. Later BuildRxE will combine mappings in accordance with mapping precedence.
 
 relationship\_to\_concept.conversion\_factor is used to transform your units into standard units (for example, place 1000 for mappings of 'gram' to the standard UCUM unit of 'mg').
 
@@ -207,27 +222,43 @@ Ingredients, brand names, suppliers, dose forms must be mapped to RxNorm or RxNo
 
 ### Step 1.4: Fill in input tables
 
-1. Fill **drug\_concept\_stage**
+This section describes each input table, its schema, and the rules for populating it.
+
+#### 1. drug\_concept\_stage
 
 drug\_concept\_stage is an analogue of concept table and should have the information about source Drug Products (all REAL source drugs which have ingredient(s), including drug packs) and source drug attributes (ingredients, brand names, dose forms, units, suppliers).
 
 All names must be in **English**.
 
+**Table schema:**
+
+| Field | Required | Type | Description |
+|---|---|---|---|
+| concept\_name | Yes | VARCHAR(255) | An unambiguous, meaningful and descriptive name for the Concept in English |
+| domain\_id | Yes | VARCHAR(20) | A foreign key to the DOMAIN table. Standard content is 'Drug'; for non-drugs use 'Device' or 'Observation' |
+| vocabulary\_id | Yes | VARCHAR(20) | A foreign key to the VOCABULARY table. Should be identical for all records, indicating the new vocabulary being added |
+| concept\_class\_id | Yes | VARCHAR(20) | One of the RxNorm Concept Classes listed below |
+| concept\_code | Yes | VARCHAR(50) | The code in the source vocabulary. If the source does not contain a code (e.g. for ingredients or dose forms), codes will be created automatically (see OMOP-created codes in Step 1.2) |
+| source\_concept\_class\_id | No | VARCHAR(20) | Concept class as given by the source vocabulary |
+| possible\_excipient | No | VARCHAR(1) | A flag only relevant to ingredients, indicating whether they are not active ingredients and could be omitted. Currently ignored |
+| valid\_start\_date | No | DATE | Date when the Concept became valid. Default: 1970-01-01 unless the source gives an explicit date |
+| valid\_end\_date | No | DATE | Date when the Concept became invalid. Deprecated concepts use the day before the update date. Must be 2099-12-31 for all valid source concepts |
+| invalid\_reason | No | VARCHAR(1) | Flag: NULL if active, 'U' if upgraded, 'D' if deprecated |
+
 The fields are populated in the following manner:
 
-- drug\_concept\_stage.domain\_id: 'Drug' or 'Device'
-- drug\_concept\_stage.concept\_class\_id
+- drug\_concept\_stage.concept\_class\_id should be one of:
 
-- Drug Product (Branded Drug, Clinical Drug, Marketed Product etc.)
-- Dose Form
-- Brand Name
-- Ingredient
-- Supplier
-- Device (for source concepts falling outside of Drug category)
+  - Drug Product (Branded Drug, Clinical Drug, Marketed Product etc.): all source drug products as they appear in source vocabulary
+  - Dose Form: drug formulations such as cream, tablet, injectable solution
+  - Brand Name (if applicable): brand name under which the drug is sold on the market (such as Ecotrin for aspirin)
+  - Ingredient: active drug substance (compound)
+  - Supplier (if applicable): manufacturer of the drug (such as Bayer)
+  - Device (for source concepts falling outside of Drug category)
 
-It may contain Branded or Clinical Drug Forms or Components, but if not, they will be derived. Note that units should not necessarily have an entry in the drug\_concept\_stage table. Instead, they should be used as verbatim. If the precise Concept Class of a Drug Product is relevant, it can be preserved in source\_concept\_class\_id field.
+It may contain Branded or Clinical Drug Forms or Components, but if not, they will be derived. Note that units should not necessarily have a code in the drug\_concept\_stage table. Instead, their concept_codes should be the units themselves as verbatim. If the precise Concept Class of a Drug Product is relevant, it can be preserved in source\_concept\_class\_id field.
 
-Brand Names that are simple combinations of generic international name of active substance and manufacturer name (e.g. "Aspirin Bayer") should not appear as attributes for Drug Products. Manufacturer information should be stored as a concept with Supplier class.
+Brand Names that are simple combinations of generic international name of active substance and manufacturer name (e.g. "Aspirin Bayer") should not appear as attributes for Drug Products. Manufacturer information should be stored as a concept with Supplier class. 
 
 - drug\_concept\_stage.vocabulary\_id: insert name of your vocabulary
 - drug\_concept\_stage.concept\_code: insert source codes or newly created codes
@@ -235,7 +266,16 @@ Brand Names that are simple combinations of generic international name of active
 - drug\_concept\_stage.valid\_start\_date: date of source vocab release or current date
 - drug\_concept\_stage.valid\_end\_date: 2099-12-31
 
-1. Fill **internal\_relationship\_stage** ,
+#### 2. internal\_relationship\_stage
+
+This table links drug products to their attributes.
+
+**Table schema:**
+
+| Field | Required | Type | Description |
+|---|---|---|---|
+| concept\_code\_1 | Yes | VARCHAR(50) | The source code of the drug product |
+| concept\_code\_2 | Yes | VARCHAR(50) | The source code of the attribute |
 
 You need to populate internal\_relationship\_stage with the links from a drug product to:
 
@@ -246,19 +286,52 @@ You need to populate internal\_relationship\_stage with the links from a drug pr
 
 All other relationships will be derived and ignored if they exist in the table. The relationships don't need to be symmetrical, only the one initiating from the Drug Concept is required.
 
-If a drug product does not have an Ingredient attribute, it will be non-standard (as all source concepts) and not have any standard mapping target after processing. Supplier attribute will not be considered for concepts withoutds\_stage orpc\_stageentry since Marketed Product concepts can't exist without dosage information.
+If a drug product does not have an Ingredient attribute, it will be non-standard (as all source concepts) and not have any standard mapping target after processing. Supplier attribute will not be considered for concepts without ds\_stage or pc\_stage entry since Marketed Product concepts can't exist without dosage information.
 
 concept\_code\_1 for drug products and concept\_code\_2 for attributes you use here must match those in drug\_concept\_stage.
 
-1. Fill **ds\_stage** :
+#### 3. relationship\_to\_concept
 
-This table contains the dose of each ingredient in each drug, as well as the box size. For drugs which have no strength information or have only for some of the containing ingredients, the ds\_stage record must be omitted. '0' values in ds\_stage are only allowed for inert drugs.
+This table maps source attribute codes (Ingredients, Brand Names, Dose Forms, Suppliers, and Units) to existing Standard Concepts. All other relationships will be ignored.
+
+**Table schema:**
+
+| Field | Required | Type | Description |
+|---|---|---|---|
+| concept\_code\_1 | Yes | VARCHAR(50) | The source code of the attribute |
+| vocabulary\_id\_1 | Yes | VARCHAR(20) | The source vocabulary |
+| concept\_id\_2 | Yes | INTEGER | The existing target Standard Concept |
+| precedence | No | SMALLINT | Order of precedence when multiple targets exist for a source code. A missing value is interpreted as 1. Must be unique per concept\_code\_1 |
+| conversion\_factor | No | NUMERIC | Factor used to convert source units to target units (e.g., 1000 for gram → mg) |
+
+Fill relationship\_to\_concept according to the rules in Step 1.3.
+
+#### 4. ds\_stage
+
+This table contains the dose of each ingredient in each drug, as well as the box size.
+
+**Table schema:**
+
+| Field | Required | Type | Description |
+|---|---|---|---|
+| drug\_concept\_code | Yes | VARCHAR(50) | The source code of the Drug or Drug Component (Branded or Clinical) |
+| ingredient\_concept\_code | Yes | VARCHAR(50) | The source code for one of the Ingredients |
+| amount\_value | No | NUMERIC | Numeric value for absolute content (usually solid formulations) |
+| amount\_unit | No | VARCHAR(255) | Verbatim unit of the absolute content (solids) |
+| numerator\_value | No | NUMERIC | Numerator value for a concentration (usually liquid formulations) |
+| numerator\_unit | No | VARCHAR(255) | Verbatim numerator unit of a concentration |
+| denominator\_value | No | NUMERIC | Denominator value for a concentration. Should contain a number for Quantified products and NULL for everything else |
+| denominator\_unit | No | VARCHAR(255) | Verbatim denominator unit of a concentration |
+| box\_size | No | SMALLINT | Number of units per box |
+
+For drugs which have no strength information or have only for some of the containing ingredients, the ds\_stage record must be omitted. '0' values in ds\_stage are only allowed for inert drugs.
 
 Drug ingredients should match those in internal\_relationship\_stage. If ingredients are mapped to the same one in relationship\_to\_concept their dosages should be summed up as for a single ingredient before processing. A drug should not contain ingredients in solid (amount) and liquid (numerator/denominator) form. This might be caused be either source data aberration or drug pack, which must be split into separate drug products and processed in pc\_stage table. If denominator value is given, quantified drug will be created with given denominator value and unit as total volume.
 
 - Inhalers, enemas or sprays that release certain dosage of active ingredient per "puff" should also be stored in numerator/denominator form with total number of actuations as denominator (e.g. X MG / Y ACTUAT).
 - All drugs with fixed amount must have dosage in amount fields and all solutions must have dosage filled in numerator and denominator fields. When liquid drugs in data contain concentration information without volume, denominator\_value field is left empty.
-- Gases for inhalation must be put in numerator fields with % in unit field without filling denominator fields. It is the only acceptable use of percents in ds\_stage. Make sure to convert everything else to mg/ml or mg/mg.
+- Gases for inhalation must be put in numerator fields with % in unit field without filling denominator fields. It is the only acceptable use of percents in ds\_stage. 
+- Make sure to convert everything else besides gases that has % in dosage to mg/ml or mg/mg.
 - Patches, drug implants and other forms that release molecules over a period of time (even extended release tablets or capsules) may also be stored in numerator/denominator form (e.g. X MG / Y HOUR).
 - If dose form for the source concept is given as a soluble powder without a solvent (except powder inhalers), dosage is stored in amount field.
 - For drugs that are administered in a form of oral liquid (solution, suspension, syrup), denominator value of 5 ML should be kept only when we are certain that the dosage is not given "per tbsp."; if 5 ML is not an actual fixed administered dose (e.g., a sachet or vial), it should be treated as concentration (denominator\_value = NULL).
@@ -266,17 +339,63 @@ Drug ingredients should match those in internal\_relationship\_stage. If ingredi
 - Box size equal to 1 should be simply stored as NULL.
 - Drugs cannot have differing information for denominators among different ingredients, skip dosage for some ingredients or have same ingredient with different dosages
 
-This table contains the composition of a Clinical or Branded Pack (records for individual drugs): The Clinical or Branded Drug and, number of doses in each box and number of boxes in each pack. If it is a boxed Pack, it will also contain the box size since packs have no records in ds\_stage like the other drug products. Packs are allowed to have branded drugs as components, although usually Brand Name is only attributed to the pack as a whole. Supplier may only be attributed to the pack as a whole. For example, for oral contraceptive pack 1592624 {21 (desogestrel 0.15 MG / ethinyl estradiol 0.03 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack [Isibloom 28 Day] you would have three separate entries in ds\_stage: two for 'desogestrel 0.15 MG / ethinyl estradiol 0.03 MG Oral Tablet' and one for 'inert ingredients 1 MG Oral Tablet'. Pack itself will not have entries in ds\_stage.
+#### 5. pc\_stage
 
-1. Fill **pc\_stage**
+This table contains the composition of a Clinical or Branded Pack.
 
-pc\_stage is filled for every pack and shows the content of such where pack\_concept\_codeis filled with a drug\_concept\_stage.concept\_code for a pack anddrug\_concept\_code is filled with a set of drug\_concept\_stage.concept\_coderepresenting its components, where the latter are individual drugs.
+**Table schema:**
 
-For example, for oral contraceptive pack 1592624 {21 (desogestrel 0.15 MG / ethinyl estradiol 0.03 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack [Isibloom 28 Day] you would have 2 entries for two drugs with the amounts 21 and 7 respectively.
+| Field | Required | Type | Description |
+|---|---|---|---|
+| pack\_concept\_code | Yes | VARCHAR(50) | The source code of the Pack (Branded or Clinical) |
+| drug\_concept\_code | Yes | VARCHAR(50) | The component drug product in the Pack |
+| amount | No | SMALLINT | Number of units of the drug product in a pack |
+| box\_size | No | SMALLINT | Number of packs if the pack is boxed (several packs in a larger container) |
 
-1. Fill relationship\_to\_concept
+Each entry represents a Clinical or Branded Drug component, the number of doses in each box, and the number of boxes in each pack. If it is a boxed Pack, it will also contain the box size since packs have no records in ds\_stage like the other drug products. Packs are allowed to have branded drugs as components, although usually Brand Name is only attributed to the pack as a whole. Supplier may only be attributed to the pack as a whole.
 
-Fill relationship\_to\_concept according to the rules in Step 1.3
+For example, for oral contraceptive pack 1592624 {21 (desogestrel 0.15 MG / ethinyl estradiol 0.03 MG Oral Tablet) / 7 (inert ingredients 1 MG Oral Tablet) } Pack [Isibloom 28 Day]:
+- **ds\_stage** would have three entries: two for 'desogestrel 0.15 MG / ethinyl estradiol 0.03 MG Oral Tablet' and one for 'inert ingredients 1 MG Oral Tablet'. The pack itself has no entries in ds\_stage.
+- **pc\_stage** would have two entries for the two component drugs with amounts 21 and 7 respectively.
+
+Box size = 1 should be omitted.
+
+#### 6. concept\_synonym\_stage
+
+This table contains alternative names for concepts — either alternative names provided by the source or names in original languages, since drug\_concept\_stage contains English names only.
+
+**Table schema:**
+
+| Field | Type | Description |
+|---|---|---|
+| synonym\_concept\_id | INTEGER | Always an empty field in this table |
+| synonym\_name | VARCHAR(255) | Alternative name of the concept. No need to copy the entry from drug\_concept\_stage |
+| synonym\_concept\_code | VARCHAR(50) | Concept code in source vocabulary |
+| synonym\_vocabulary\_id | VARCHAR(20) | vocabulary\_id of source vocabulary |
+| language\_concept\_id | INTEGER | concept\_id for the Standard concept representing the language |
+
+#### 7. concept\_relationship\_manual
+
+This table allows manually mapping source concepts to existing standard concepts in the OMOP CDM, circumventing the standard vocabulary building process. This is useful to:
+- Represent source concepts that should map to a concept from a non-drug domain
+- Preserve relationships inside the vocabulary
+- Map concepts to standard Drug concepts outside RxNorm/RxNorm Extension logic (e.g., standard concepts in [CVX](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-CVX) vocabulary)
+- Provide manual mapping for drugs that may have poor source representation yet are usually of special interest for researchers, like insulins or vaccines
+
+**Table schema:**
+
+| Field | Required | Type | Description |
+|---|---|---|---|
+| concept\_code\_1 | Yes | VARCHAR(255) | concept\_code of the source concept in either [CONCEPT](https://ohdsi.github.io/CommonDataModel/cdm53.html#concept) or drug\_concept\_stage |
+| concept\_code\_2 | Yes | VARCHAR(255) | concept\_code of the target concept in either [CONCEPT](https://ohdsi.github.io/CommonDataModel/cdm53.html#concept) or drug\_concept\_stage |
+| vocabulary\_id\_1 | Yes | VARCHAR(20) | vocabulary\_id of the source concept |
+| vocabulary\_id\_2 | Yes | VARCHAR(20) | vocabulary\_id of the target concept |
+| relationship\_id | Yes | VARCHAR(20) | Type of relation (most usually 'Maps to'). Must be from the [RELATIONSHIP table](https://ohdsi.github.io/CommonDataModel/cdm53.html#relationship) |
+| valid\_start\_date | No | DATE | Date when the relation became valid |
+| valid\_end\_date | No | DATE | Date when the relation became invalid |
+| invalid\_reason | No | VARCHAR(1) | Non-null entry allows manual deprecation of existing relationship. Deprecated relationships absent from [CONCEPT\_RELATIONSHIP](https://ohdsi.github.io/CommonDataModel/cdm53.html#concept_relationship) will not be added |
+
+This table does not need to be symmetrical like CONCEPT\_RELATIONSHIP; complementary relationships will be built automatically. Note that concepts with equivalence mappings in this table should not have relations to attributes in other input tables.
 
 ### Step 1.5: Perform input tables checks
 
@@ -294,6 +413,26 @@ They are checking the integrity of the input, such as:
 - Solid forms (e.g. tablets and capsules) containing liquid doses
 - Ingredients used as brand names (Clopidogrel/Aspirin or Ibuprofen and Codeine)
 - Undermapping of attributes leading to duplications
+
+#### Input table quality rules
+
+In addition to the automated checks above, the following rules must be satisfied. Violations can cause processing failures or incorrect output:
+
+| Rule | Consequence if violated |
+|---|---|
+| Each record should be unique in all tables | Processing will fail |
+| Concept codes should be unique and not repeat for different products | Processing will fail |
+| Combinations of product components should be unique (Ingredient-strength(s), Dose Form, Brand Name, Quantity, Box size) | Only the highest concept code is retained; others become non-standard and are mapped to the highest |
+| Each product should have links (records in internal\_relationship\_stage) to all their Ingredients | Product will be treated as if it had only the linked Ingredients. If none are linked, the product will be processed into concept\_stage as an orphan without any related Concept Classes |
+| Ingredients should be linked to their Standard counterparts if such concepts exist | Unlinked Ingredients are treated as new Standard Ingredients, which may create duplicates |
+| Dose Forms should be linked to their valid counterparts if such concepts exist | Unlinked Dose Forms will be treated as new valid Concepts, which may create duplicates |
+| Brand Names should be linked to their valid counterparts if such concepts exist | Unlinked Brand Names will be treated as new valid Concepts, which may create duplicates |
+| All % in source dosages should be converted into mg/mL (mg) unless it is a gas | Drug would not be mapped to its Standard Concept |
+| Marketed Product (drug with a supplier in internal\_relationship\_stage) should have both dosage and Dose Form | Product will not be processed into concept\_stage |
+| Boxed drug should have both dosage and Dose Form | Product will not be processed into concept\_stage |
+| Product ingredients should match in internal\_relationship\_stage and ds\_stage | Processing will fail |
+| When mapping Ingredients, Dose Forms or other attributes to multiple targets, precedence values must be present and unique for each source concept | Processing will create orphaned meaningless branches of RxNorm Extension concepts |
+| Concepts with active 'Maps to' relations in concept\_relationship\_manual should not have entries indicating relationships with attributes | Redundant branches of RxNorm Extension or multiple mappings may be created |
 
 ## Step 2: Building intermediate stage tables (the boiler)
 
@@ -379,6 +518,3 @@ If you want to refresh your vocabulary, you will need to repeat steps Step 1-3 w
 If you do not have your schema set up, you should set it up following instructions in Step 0 (you do not need to add a row into the vocabulary table as the vocabulary is already present, please use corresponding vocabulary_id for your input tables.
 
 If you built input tables for this vocabulary before, you should re-use it, fix any bugs that have been discovered and add new content (drugs themselves, their attributes, relationships from drug to attributes and attribute mappings. Do not add extra rows if content is already present. If you didn't build the input tables, contact the Vocabulary Team.
-
-
-
