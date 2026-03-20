@@ -52,5 +52,5 @@ In AMT some original codes represent packs, OMOP-codes for their content were ge
 
 **Concepts that are non-drugs** 
 
-AMT vocabulary contains devices such as bandages, syringes, food supplements, etc. Please see for [Domain](http://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:domains) rules definition. Non-drugs don't have RxNorm or RxNorm Extension equivalents and relationships, they are presented in OMOP vocabulary as standard concepts. For example, 48846011000036103 Accu-Chek Go diagnostic strip/
+AMT vocabulary contains devices such as bandages, syringes, food supplements, etc. Please see for [Domain](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Drug-Domain) rules definition. Non-drugs don't have RxNorm or RxNorm Extension equivalents and relationships, they are presented in OMOP vocabulary as standard concepts. For example, 48846011000036103 Accu-Chek Go diagnostic strip/
 
