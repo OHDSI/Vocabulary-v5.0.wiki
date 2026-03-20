@@ -34,9 +34,7 @@ As we are only using chemical substances from CTD, the only concept class needed
 There are only mapping relationships defined for CTD.
 
 ### CTD to RxNorm
-Mappings are derived from external sources and only if no such relationships can be found, string matching is employed.
-
-The mappings establish one-to-one equivalence between the Concepts. All these cases are properly handled as described in the [Mapping description](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:mapping). 
+Mappings are derived from external sources and only if no such relationships can be found, string matching is employed. The mappings establish one-to-one equivalence between the Concepts.
 
 ### Hierarchy
 The CTD Concepts are non-Standard Concepts and therefore do not participate in the hierarchy of the CONCEPT_ANCESTOR table.
