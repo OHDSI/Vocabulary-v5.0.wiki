@@ -47,7 +47,7 @@ Drug domain Concepts should be used in the drug_concept_id of the DRUG_EXPOSURE 
 The Drug Domain consists of Source Concepts (below the horizontal line), Drugs (Standard Concepts) and Classifications (Classification Concepts). As usual, Source Concepts are non-Standard Concepts that are used as coding schemes in various databases. As such, they are mapped to Standard Concepts.
 </p>
 <p>
-Standard Concepts are based on the <a href="https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:rxnorm">RxNorm</a> and <a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-RxNorm_Extension">RxNorm Extension</a> vocabularies. All Standard RxNorm and RxNorm Extension Concepts are used in the drug_concept_id fields.
+Standard Concepts are based on the <a href="hhttps://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-RxNorm">RxNorm</a> and <a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-RxNorm_Extension">RxNorm Extension</a> vocabularies. All Standard RxNorm and RxNorm Extension Concepts are used in the drug_concept_id fields.
 </p>
 <p>
 RxNorm is the foundation for the combined Domain space. All valid RxNorm Concepts (invalid_reason is null) are used as Standard Concepts. However, RxNorm only contains Drug Concepts for products sold in the United States. All Concepts derived from international products are available in the RxNorm Extension vocabulary. Apart from the different vocabulary_id, both RxNorm and RxNorm Extension form a combined Concept space with identical rules for relationships and Concept Ancestry.
