@@ -1,0 +1,1 @@
+This page was deprecated. Please refer to https://github.com/OHDSI/Vocabulary-v5.0/wiki/Community-contribution
