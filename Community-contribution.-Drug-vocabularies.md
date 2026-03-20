@@ -178,9 +178,14 @@ Example: Oral Tablet, Transdermal System, Injectable Suspension.
 
 Example: Nurofen, Kadcyla, Prevenar 13.
 
+Brand Names that are simple combinations of generic international name of active substance and manufacturer name (e.g. "Aspirin Bayer") should not appear as attributes for Drug Products. In other words, remove those Brand Names completely.
+Please also review the Brand Names that contain dose or mention of form (such as Seroquel 1000 or Seroquel SR). We encourage harmonization of these Brand Names through removal of dose/form (Seroquel) or through mapping to a single RxNorm/RxE Brand Name in relationship_to_concept (please see the corresponding section for mapping).
+
 4. **Supplier (manufacturer) name**
 
-Example: Reckitt Benckiser, TEVA, Ratiopharm etc). Generally, local branch and general name of international entity are considered same ("Teva Europe" is the same as "Teva").
+Example: Reckitt Benckiser, TEVA, Ratiopharm etc). 
+
+Generally, local branch and general name of international entity are considered same ("Teva Europe" is the same as "Teva"). You either should harmonize these Supplier names to one or map them to one RxE Supplier.
 
 5. **Dosage/strength**  of active substance,  **total volume**  of liquid drug or  **number of actuations**  for dosed inhalers or applicators
 
@@ -219,6 +224,11 @@ Several mappings with incremental precedence should be used if:
 **Units**  should be mapped to **Standard Valid** UCUM concept with concept\_class\_id = 'Unit'. Weight units should be converted to milligram, volume units should be mapped to milliliter, molar - to millimole with the right conversion factor. It is highly desirable to only use units that are in use by Standard native RxNorm concepts. Query drug\_strength table for a distinct list.
 
 Ingredients, brand names, suppliers, dose forms must be mapped to RxNorm or RxNorm Extension vocabularies only. Units must be mapped to UCUM vocabulary.
+When mapping Supplier and Brand Name, please discard irrelevant information:
+- dosage or form in the name of Brand Name (Seroquel 1000 and Seroquel XR both map to Seroquel)
+- modifications of supplier (Teva Europe maps to Europe)
+
+**Note:** if you are using this instruction to fully process a vocabulary with new terms to be created in RxE (as opposed to mapping mode), any unmapped attributes (Dose Form, Brand Name, Ingredient, Supplier) will be created as new standard concepts. It is **critical** that you review the quality of unmapped attributes.
 
 ### Step 1.4: Fill in input tables
 
@@ -257,8 +267,6 @@ The fields are populated in the following manner:
   - Device (for source concepts falling outside of Drug category)
 
 It may contain Branded or Clinical Drug Forms or Components, but if not, they will be derived. Note that units should not necessarily have a code in the drug\_concept\_stage table. Instead, their concept_codes should be the units themselves as verbatim. If the precise Concept Class of a Drug Product is relevant, it can be preserved in source\_concept\_class\_id field.
-
-Brand Names that are simple combinations of generic international name of active substance and manufacturer name (e.g. "Aspirin Bayer") should not appear as attributes for Drug Products. Manufacturer information should be stored as a concept with Supplier class. 
 
 - drug\_concept\_stage.vocabulary\_id: insert name of your vocabulary
 - drug\_concept\_stage.concept\_code: insert source codes or newly created codes
