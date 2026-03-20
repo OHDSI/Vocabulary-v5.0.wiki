@@ -10,7 +10,7 @@ The processing script that follows these instructions can be found [here](https:
 
 ## General structure
 
-The Drug Domain should be organized in a hierarchical structure described in [Drug Domain](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:drug). This structure is based on RxNorm, which also forms the core of the content. RxNorm comprehensively describes the drug market in the United States. It may not contain products sold in the markets of other countries. It also does not contain US medical food or food supplement products.
+The Drug Domain should be organized in a hierarchical structure described in [Drug Domain](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Drug-Domain). This structure is based on RxNorm, which also forms the core of the content. RxNorm comprehensively describes the drug market in the United States. It may not contain products sold in the markets of other countries. It also does not contain US medical food or food supplement products.
 
 This structure contains at a minimum (from bottom to top): 
 | Concept Class | Composed of |
