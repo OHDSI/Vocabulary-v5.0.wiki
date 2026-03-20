@@ -5,7 +5,7 @@
 ## Sources
 The vocabulary is retrieved from the [download page](https://base-donnees-publique.medicaments.gouv.fr/telechargement.php)
 
-Overall Structure of vocabulary meets the criteria described [here](http://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:drug).
+Overall Structure of vocabulary meets the criteria described [here](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Drug-Domain).
 
 ## Transformation
 The procedures for transforming Concepts from the source to the OMOP Standard Vocabularies can be found [on the OHDSI GitHub](https://github.com/OHDSI/Vocabulary-v5.0/tree/master/BDPM).
@@ -49,7 +49,7 @@ keep only those ingredients that are standard, so in drug_strength we'll have on
 
 **7. non-drugs**
 
-identified by the rules defined [here](http://www.ohdsi.org/web/wiki/doku.php?id=documentation:vocabulary:domains)
+identified by the rules defined [here](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Drug-Domain)
 for example OLICLINOMEL N7-1000 E, émulsion pour perfusion is a parenteral nutrition that is a non-drug
 
 **8. Brand Names**
