@@ -1,6 +1,6 @@
 ## **Domains**
 
-Domains are OMOP-defined clinical entity categories that are defined for each Concept in the Standardized Vocabulary. A list of all Domains is stored in the [DOMAIN](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:cdm:domain) table. In the [CONCEPT](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:cdm:concept) table, the field domain_id of each Concept record determines the Domain the Concept belongs to.
+Domains are OMOP-defined clinical entity categories that are defined for each Concept in the Standardized Vocabulary. A list of all Domains is stored in the DOMAIN table. In the CONCEPT table, the field domain_id of each Concept record determines the Domain the Concept belongs to.
 
 All Standard and Classification Concepts (standard_concept = 'S' or 'C') have a unique Domain, while the non-standard Source Concepts (standard_concept = NULL) can have domain_id entries that represent combinations of domains.
 
