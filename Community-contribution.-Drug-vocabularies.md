@@ -221,7 +221,7 @@ Several mappings with incremental precedence should be used if:
 
 **Brand Names** are mapped to **Valid** RxNorm or RxNorm Extension concepts with concept\_class\_id = 'Brand Name' using precedence if needed.
 
-**Units**  should be mapped to **Standard Valid** UCUM concept with concept\_class\_id = 'Unit'. Weight units should be converted to milligram, volume units should be mapped to milliliter, molar - to millimole with the right conversion factor. It is highly desirable to only use units that are in use by Standard native RxNorm concepts. Query drug\_strength table for a distinct list.
+**Units**  should be mapped to **Standard Valid** UCUM concept with concept\_class\_id = 'Unit'. Weight units should be converted to milligram, volume units should be mapped to milliliter, molar - to millimole with the right conversion factor, units and international units - to units. It is highly desirable to only use units that are in use by Standard native RxNorm concepts. Query drug\_strength table for a distinct list. As a reminder, % should be reserved for gases, liquids with % should be modified to mg/ml or mg/mg in ds_stage table directly.
 
 Ingredients, brand names, suppliers, dose forms must be mapped to RxNorm or RxNorm Extension vocabularies only. Units must be mapped to UCUM vocabulary.
 When mapping Supplier and Brand Name, please discard irrelevant information:
