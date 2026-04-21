@@ -387,6 +387,9 @@ The following table outlines the vocabularies included in each release as per th
 <h4><strong>Complex community contributions</strong></h4>
 </p>
 <p>
+<strong>SNOMED and LOINC cancer stage and grade deduplication and NAACCR refresh</strong> (Oncology WG) have been selected as a complex contribution for the August 2026 release.
+</p>
+<p>
 <strong>CIEL refresh</strong> (Andy Kanther) has been selected as a complex contribution for the February 2026 release.
 </p>
 <p>
