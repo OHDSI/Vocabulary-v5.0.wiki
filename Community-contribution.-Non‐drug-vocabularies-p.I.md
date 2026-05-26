@@ -3,23 +3,23 @@ This document is intended to be used for contributing content to the OHDSI Stand
 
 _Authors:_ Anna Ostropolets, Alexander Davydov, Oleg Zhuk, Vlad Korsik, Timur Vakhitov, Christian Reich
 
-_Version:_ 1.0 
+_Version:_ 1.1 
 
-_Date of last modification:_ 06/05/2023
+_Date of last modification:_ 05/26/2026
 
 _Acknowledgement:_ We want to thank the Vocabulary Committee and community (especially Solmaz Oskoui) for feedback on this document. 
 
 ## Scope and content of this document
 
-Here, we aim to describe how you can get involved in the OHDSI Standardized Vocabularies production (hereon, community contribution).
-
-Community contribution pipeline and guidelines will be rolled out in two parts.
-
 This document (Part I) covers community contribution related to simple use cases such as addition of concepts or modification of relationships and outlines the steps for community contribution at the initial stages of Vocabularies development. Here, you will find the directions on how to submit a request, prepare files, assess their quality, and track the progress of your submission.
 
-It does NOT cover the final stage that must be performed by the Vocabulary Team (final quality assurance [QA] and release), transformation of interim tables into the production-format tables or contribution to Athena source code (to be developed later). Part II (to be developed later) will cover more complex use cases that require more robust quality assurance and/or automated or semi-automated pipelines and include construction of complex hierarchies, dependencies, complex modification of standard vocabularies, etc. Description of the quality assurance procedures performed by the Vocabulary Team and vocabulary-related documentation are not included in this document.
+It does NOT cover the final stage that must be performed by the Vocabulary Team (final quality assurance [QA] and release), transformation of interim tables into the production-format tables or contribution to Athena source code (to be developed later). Part II covers more complex use cases that require more robust quality assurance and/or automated or semi-automated pipelines and include construction of complex hierarchies, dependencies, complex modification of standard vocabularies, etc. Description of the quality assurance procedures performed by the Vocabulary Team and vocabulary-related documentation are not included in this document.
 
-The rest of the document is structured in the following way. 'Prerequisites' section points you to the resources that describe the Vocabularies in more detail and provide an overview of the current process and how community contribution fits in. 'Vocabulary development process' outlines the current process of importing, processing, and distributing vocabularies. It is followed by the description of the types of contribution ('Types of contribution'), with a specific focus on Part I followed by the directions ('Directions'). Additionally, details on how to fill the templates for each type of contribution can be found in the corresponding templates (please see 'Directions' for links).
+The rest of the document is structured in the following way. 
+* 'Prerequisites' section points you to the resources that describe the Vocabularies in more detail and provide an overview of the current process and how community contribution fits in. 
+* 'Vocabulary development process' outlines the current process of importing, processing, and distributing vocabularies. 
+* It is followed by the description of the types of contribution ('Types of contribution'), with a specific focus on Part I followed by the directions ('Directions'). 
+* Additionally, details on how to fill the templates for each type of contribution can be found in the corresponding templates (please see 'Directions' for links).
 
 ## Prerequisites
 <details>
@@ -45,8 +45,6 @@ More details on the process can be found [here](https://github.com/OHDSI/Vocabul
 </details>
 
 ## Types of contributions
-
-In this section, we will describe the use cases covered in this document followed by more detailed instructions.
 
 Part I of community contribution guidelines covers the use cases that can be viewed as one-off contribution as opposed to the those that require regular maintenance. This group of community contributions do not involve significant modification of standard vocabularies in the OHDSI Vocabularies as the latter influences the community and requires robust quality assurance and control.
 Because of that, such contributions can be submitted as user-friendly files (e.g., excel spreadsheets) and can undergo manual quality control.
@@ -188,7 +186,7 @@ Also, each template has a section for metadata about the submission and the chec
 
 Please create a sub-folder for your submission [here](https://drive.google.com/drive/u/1/folders/11tCfzMmmlqNab6mN5mmUEBv-XW00BWYl) (name it as GitHubIssueNumber\_ContributionName\_YourName) and place the filled submission there. If submission concerns modifying the content, the Vocabulary Team will get back to you. Modify and re-upload the templates if needed.
 
-[UPDATE]
+**[UPDATE]**
 Prior to submission, you should validate the content to check if it adheres to the principles. Validation templates are located [here](https://drive.google.com/drive/folders/1D7hSGKQkWgJCAKXDNOjfoFcnRca0-57w). Paste your content and metadata in corresponding template, click OHDSI Validation in the upper ribbon and select "Validate Template". It will initiate the process of validation. Examine the output and if there are no errors, select OHDSI Validation and click "Submit Final Version". It will create a submission file on the OHDSI Drive for us to review.
 
 4. See your contribution in the Vocabularies release.
