@@ -13,7 +13,7 @@ _Acknowledgement:_ We want to thank the Vocabulary Committee and community (espe
 
 This document (Part I) covers community contribution related to simple use cases such as addition of concepts or modification of relationships and outlines the steps for community contribution at the initial stages of Vocabularies development. Here, you will find the directions on how to submit a request, prepare files, assess their quality, and track the progress of your submission.
 
-It does NOT cover the final stage that must be performed by the Vocabulary Team (final quality assurance [QA] and release), transformation of interim tables into the production-format tables or contribution to Athena source code (to be developed later). Part II covers more complex use cases that require more robust quality assurance and/or automated or semi-automated pipelines and include construction of complex hierarchies, dependencies, complex modification of standard vocabularies, etc. Description of the quality assurance procedures performed by the Vocabulary Team and vocabulary-related documentation are not included in this document.
+It does NOT cover the final stage that must be performed by the Vocabulary Team (final quality assurance [QA] and release), transformation of interim tables into the production-format tables or contribution to Athena source code. [Part II](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Community-contribution) covers more complex use cases that require more robust quality assurance and/or automated or semi-automated pipelines and include construction of complex hierarchies, dependencies, complex modification of standard vocabularies, etc. 
 
 The rest of the document is structured in the following way. 
 * 'Prerequisites' section points you to the resources that describe the Vocabularies in more detail and provide an overview of the current process and how community contribution fits in. 
@@ -46,6 +46,8 @@ More details on the process can be found [here](https://github.com/OHDSI/Vocabul
 
 ## Types of contributions
 
+<details>
+
 Part I of community contribution guidelines covers the use cases that can be viewed as one-off contribution as opposed to the those that require regular maintenance. This group of community contributions do not involve significant modification of standard vocabularies in the OHDSI Vocabularies as the latter influences the community and requires robust quality assurance and control.
 Because of that, such contributions can be submitted as user-friendly files (e.g., excel spreadsheets) and can undergo manual quality control.
 
@@ -70,7 +72,7 @@ Below you can find each use case that corresponds to the template on [Google dri
 | T6 | Modifying mapping for an existing concept| concept\_relationship\_manual, metadata, checklist |
 | T7 | Promoting non-standard concepts to standard | concept\_manual, metadata |
 
-
+</details>
 
 ### Covered use cases
 
@@ -168,7 +170,7 @@ We invite those who may be interested in contributing to join the Vocabulary WG 
 
 </details>
 
-###  Directions
+##  Directions
 
 1. Open an issue on [GitHub](https://github.com/OHDSI/Vocabulary-v5.0/issues/new/choose).
 
@@ -191,4 +193,6 @@ Prior to submission, you should validate the content to check if it adheres to t
 
 4. See your contribution in the Vocabularies release.
 
-The contributions will be incorporated in the next release if they are submitted and approved at least **2 months** before the target release date (December 15th for February release and June 31st for August release). Adding content requires no review. Modifying content requires review, which depth and length depends on the complexity and volume of modification and may involve additional Vocabulary, CDM or other WG discussions. Community feedback regarding modifications will be collected to ensure that there are no competing perspectives on the contribution and there is a mutual agreement in the community regarding it.
+The contributions will be incorporated in the next release if they are submitted and approved at least **2 months** before the target release date (December 15th for February release and June 31st for August release). 
+Adding content requires no review. 
+Modifying content requires community review, which, at a minimum, includes an open review session held at a Vocabulary WG meeting (announced on forums and in MS Teams).
