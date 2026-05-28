@@ -917,16 +917,19 @@ The internal relationships between Drug Concepts are derived from RxNorm relatio
 <p>
 For a discussion of the relationships between Drugs and Classifications and within Classifications please see the individual vocabulary sections.
 </p>
+
+Aside from regular tables (CONCEPT, CONCEPT_RELATIONSHIP, CONCEPT_ANCESTOR) there are two other tables that are used to represent the drugs and support analytics: drug_strength and pack_content.
+
 <p>
-<strong>Drug Strength</strong>
+<h3><strong>Drug Strength</strong></h3>
 </p>
 <p>
-The Drug Domain has an additional DRUG_STRENGTH table defining the strength of each ingredient. This is defined for all Drug Concept Classes except Ingredient, Clinical Drug Form and Branded Drug Form, Dose Form, Brand Name and Supplier.
+The Drug Domain has an additional DRUG_STRENGTH table defining the strength of each ingredient. This is defined for all Drug Concept Classes except Ingredient, Clinical Drug Form and Branded Drug Form, Dose Form, Brand Name and Supplier. The table specified dosage of each ingredient in the drug along with box size of the drug. Dosages are structured as solid (amount_value and amount_unit) or liquid (numerator/denominator_value and _unit).
 </p>
 
-<h3><strong>PACK_CONTENT</strong></h3>
+<h3><strong>PACK CONTENT</strong></h3>
 <p>
-The PACK_CONTENT table contains structured content of drug Packs. Packs are fixed combination of Drugs (Clinical Drugs, Branded Drug, Quant Clin Drug, Quant Branded Drug, Marketed Product without box size information). For example, contraceptives contain a certain amount of progesteron drug and estrogen preparations, sufficient for a month. This table is supplemental information to support standardized analysis of drug utilization.
+The PACK_CONTENT table contains structured content of drug Packs. Packs are fixed combination of individual Drugs (Clinical Drugs, Branded Drug, Quant Clin Drug, Quant Branded Drug, Marketed Product without box size information). For example, contraceptives may contain progesteron and estrogen in different combinations within a Pack, sufficient for a month (example: {14 (Estrogens, Conjugated (USP) 0.625 MG / Medroxyprogesterone 10 MG Oral Tablet) / 14 (Estrogens, Conjugated (USP) 0.625 MG Oral Tablet) } Pack). This table is supplemental information to support standardized analysis of drug utilization.
 </p>
 <p>
 <strong>Structure of the pack_content table</strong>
