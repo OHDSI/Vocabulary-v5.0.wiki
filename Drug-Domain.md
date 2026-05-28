@@ -923,3 +923,61 @@ For a discussion of the relationships between Drugs and Classifications and with
 <p>
 The Drug Domain has an additional DRUG_STRENGTH table defining the strength of each ingredient. This is defined for all Drug Concept Classes except Ingredient, Clinical Drug Form and Branded Drug Form, Dose Form, Brand Name and Supplier.
 </p>
+
+<h3><strong>PACK_CONTENT</strong></h3>
+<p>
+The PACK_CONTENT table contains structured content of drug Packs. Packs are fixed combination of Drugs (Clinical Drugs, Branded Drug, Quant Clin Drug, Quant Branded Drug, Marketed Product without box size information). For example, contraceptives contain a certain amount of progesteron drug and estrogen preparations, sufficient for a month. This table is supplemental information to support standardized analysis of drug utilization.
+</p>
+<p>
+<strong>Structure of the pack_content table</strong>
+</p>
+<table>
+  <tr>
+   <td>Field
+   </td>
+   <td>Data Type
+   </td>
+   <td>Nullable
+   </td>
+   <td>Description
+   </td>
+  </tr>
+  <tr>
+   <td>pack_concept_id
+   </td>
+   <td>INT
+   </td>
+   <td>No
+   </td>
+   <td>The Concept representing the Pack
+   </td>
+  </tr>
+  <tr>
+   <td>drug_concept_id
+   </td>
+   <td>INT
+   </td>
+   <td>No
+   </td>
+   <td>The Concept representing the individual drug component inside the Pack.
+   </td>
+  </tr>
+  <tr>
+   <td>amount
+   </td>
+   <td>INT
+   </td>
+   <td>Yes
+   </td>
+   <td>The number of the above Drug  components in the Pack.
+  </tr>
+  <tr>
+   <td>box_size
+   </td>
+   <td>INT
+   </td>
+   <td>Yes
+   </td>
+   <td>The number of Packs in a Drug Box.
+  </tr>
+</table>
