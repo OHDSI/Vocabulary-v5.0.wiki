@@ -305,7 +305,7 @@ NULL- mapping approach is not specified, likely manual;
 The DDL script to create concept_metadata and concept_relationship metadata tables can be found in the GitHub repository:
 </p>
 <p>
-<a href="https://github.com/OHDSI/Vocabulary-v5.0/blob/reuse_metadata/working/DevV5_Metadata_DDL.sql">DevV5_Metadata_DDL.sql at OHDSI/Vocabulary-v5.0</a>
+<a href="https://github.com/OHDSI/Vocabulary-v5.0/blob/master/working/DevV5_Metadata_DDL.sql">DevV5_Metadata_DDL.sql at OHDSI/Vocabulary-v5.0</a>
 </p>
 <h1>Download Metadata</h1>
 
