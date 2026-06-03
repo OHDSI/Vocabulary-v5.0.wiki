@@ -79,9 +79,9 @@ The link between the concept table and the concept_metadata table is carried out
    </td>
    <td>Yes
    </td>
-   <td>NULL, A, SA, SC, M, J
+   <td>NULL, A, SA, SC, M, V
 <p>
-A – attribute of a clinical event rather than event itself (e.g. Dose Form, Brand Name) in a reference terminology (e.g., RxNorm Extension). Non-standard by design.
+A – attribute of a clinical event rather than the event itself (e.g., Dose Form, Brand Name) in a reference terminology (e.g., RxNorm Extension). Non-standard by design.
 <p>
 SA – attribute of a clinical event in a source vocabulary. Should be mapped to A in the reference terminology.
 <p>
@@ -89,9 +89,9 @@ SC – source classification term in traditionally non-standard vocabularies.
 <p>
 M – metadata (e.g. SNOMED relationships and models).
 <p>
-J – junk codes (cannot be mapped due to incompatibility with OMOP model). Include flavors of NULL, codes not in scope, etc.
+V – void (formerly 'junk') codes (cannot be mapped due to incompatibility with OMOP model). Include flavors of NULL, codes not in scope, etc.
    </td>
-   <td>If the concept can be mapped and is not mapped, it SHOULD be mapped. Otherwise it is a junk (non-mappable) and SHOULD NOT be mapped
+   <td>If the concept can be mapped and is not mapped, it SHOULD be mapped. Otherwise, it is a void (non-mappable) and SHOULD NOT be mapped
    </td>
   </tr>
   <tr>
@@ -182,11 +182,11 @@ Table 2. Structure of the concept_relationship_metadata table
    </td>
    <td>Yes
    </td>
-   <td>eq - equivalent [exactMatch],
+   <td>exactMatch,
 <p>
-up-  uphill [broadMatch]
+broadMatch
 <p>
-down - downhill [narrowMatch]
+narrowMatch
    </td>
    <td>measure of mapping precision
    </td>
@@ -204,7 +204,7 @@ Indicator of logical group of relationships designed to minimize unnecessary Var
    </td>
    <td>1, 2, 3, NULL
 <p>
-Indicator of logical group of relationships designed to minimize unnecessary Variabe-Value permutations or strictly link several Variables(Events);
+An indicator of a logical group of relationships designed to minimize unnecessary Variable-Value permutations or strictly link several Variables(Events);
    </td>
   </tr>
   <tr>
@@ -214,7 +214,7 @@ Indicator of logical group of relationships designed to minimize unnecessary Var
    </td>
    <td>Yes
    </td>
-   <td>Libraries and referense sets: UMLS, MEDDRA - SNOMED, OHDSI; etc
+   <td>Libraries and reference sets: UMLS, MEDDRA - SNOMED, OHDSI; etc
 <p>
 Tools: USAGI, BuilderRxE, LLM; etc
    </td>
