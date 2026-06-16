@@ -4,8 +4,9 @@ The contributions will be incorporated in the next release if they are submitted
 
 ## Part 1: simple use-cases
 
-[Update]: please see Directions in Part I on guidance for using validation templates to check your content.
-\n[Part I](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Community-contribution.-Non%E2%80%90drug-vocabularies-p.I) guidance covers:
+**[Update]**: please see Directions in Part I on guidance for using validation templates to check your content.
+
+[Part I](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Community-contribution.-Non%E2%80%90drug-vocabularies-p.I) guidance covers:
 
 1. adding new simple non-standard vocabulary with mappings but no other internal relationships
 1. adding new non-standard concept(s) to vocabularies in Athena
