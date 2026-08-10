@@ -61,7 +61,6 @@
       <td>NAACCR</td>
       <td>NAACCR v26</td>
     </tr>
-
     <tr>
       <td>RxNorm</td>
       <td>2026-06-01</td>
@@ -110,6 +109,8 @@
   <li>We introduce replacement links (<em>Concept replaced by</em>) from temporary Category III codes to their permanent Category I equivalents.</li>
 </ul>
  
+<img width="442" height="252" alt="cpt1 drawio" src="https://github.com/user-attachments/assets/53b29dad-c443-44c4-be12-da755d92ce1c" />
+
 
 <h2>CVX</h2>
 <ul>
