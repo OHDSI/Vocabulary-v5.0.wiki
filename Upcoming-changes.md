@@ -1,3 +1,286 @@
+<h1><strong>2026 August Release</strong></h1>
+ 
+<h2>New content addition</h2>
+<p>In August 2026 release we add the following content:</p>
+<ul>
+  <li>Two new vocabularies for rare diseases: ORPHAcode and Mondo.</li>
+  <li>A standard Episode concept for Pregnancy.</li>
+  <li>Two UCUM units for audiology measures.</li>
+</ul>
+ 
+<h2>Vocabulary version refresh</h2>
+<table>
+  <thead>
+    <tr>
+      <th><strong>Vocabulary</strong></th>
+      <th><strong>Version</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Cancer Modifier</td>
+      <td>2026-07-22</td>
+    </tr>
+    <tr>
+      <td>CPT4</td>
+      <td>2026 AA UMLS</td>
+    </tr>
+    <tr>
+      <td>CVX</td>
+      <td>2025-04-09</td>
+    </tr>
+    <tr>
+      <td>HCPCS</td>
+      <td>2026-07-01</td>
+    </tr>
+    <tr>
+      <td>HPO</td>
+      <td>2026-06-23</td>
+    </tr>
+    <tr>
+      <td>ICD10CM</td>
+      <td>FY2027</td>
+    </tr>
+    <tr>
+      <td>ICD10GM</td>
+      <td>2026</td>
+    </tr>
+    <tr>
+      <td>ICD10PCS</td>
+      <td>FY2027</td>
+    </tr>
+    <tr>
+      <td>LOINC</td>
+      <td>LOINC 2.82</td>
+    </tr>
+    <tr>
+      <td>MedDRA</td>
+      <td>2026-05-25</td>
+    </tr>
+    <tr>
+      <td>NAACCR</td>
+      <td>NAACCR v26</td>
+    </tr>
+    <tr>
+      <td>OMOP Genomic</td>
+      <td>2024-02-16</td>
+    </tr>
+    <tr>
+      <td>RxNorm</td>
+      <td>2026-06-01</td>
+    </tr>
+    <tr>
+      <td>RxNorm Extension</td>
+      <td>2026-06-05</td>
+    </tr>
+    <tr>
+      <td>SNOMED</td>
+      <td>2026-02-01 SNOMED CT International; 2026-03-01 SNOMED CT US; 2026-04-08 SNOMED CT UK</td>
+    </tr>
+    <tr>
+      <td>SNOMED Veterinary</td>
+      <td>2026-03-31</td>
+    </tr>
+    <tr>
+      <td>VANDF/VA Class</td>
+      <td>RxNorm 2026-06-01</td>
+    </tr>
+  </tbody>
+</table>
+ 
+<h2>Concept-level changes</h2>
+<ul>
+  <li>We destandardize and deprecate Nebraska Lexicon vocabulary and map it to SNOMED.</li>
+</ul>
+ 
+<h2>Relationship-level changes</h2>
+<ul>
+  <li>As a part of RxNorm Extension cleanup more than 1k concepts will be destandardized and mapped to their duplicates.</li>
+  <li>We introduced replacement links (<em>Concept replaced by</em>) in CPT4 (<em>see details below in the vocabulary-centric version</em>).</li>
+  <li>As a part of complex community contribution by the Oncology WG, a significant remodelling of onco-related SNOMED and LOINC content is expected (<em>see details below in the vocabulary-centric version</em>)</li>
+</ul>
+
+<h3> For more advanced users, we have created a more detailed, vocabulary-focused version of the upcoming changes. Please find it below:</h3>
+
+<details>
+<summary>Click here to expand</summary>
+ 
+<h1><strong>2026 August Release. Vocabulary-centric version</strong></h1>
+ 
+<h2>CPT4</h2>
+<ul>
+  <li>CPT4 will be updated according to the <strong>2026 AA</strong> version of UMLS and include 335 new concepts.</li>
+  <li>We introduce replacement links (<em>Concept replaced by</em>) from temporary Category III codes to their permanent Category I equivalents.</li>
+</ul>
+ 
+
+<h2>CVX</h2>
+<ul>
+  <li>CVX vocabulary will be updated with the <strong>2025-04-09 version</strong>: 1 new concept will be added.</li>
+</ul>
+ 
+<h2>Episode</h2>
+<p>Following the Community's request we add a new Episode concept for Pregnancy:</p>
+<table>
+  <thead>
+    <tr>
+      <th><strong>concept_id</strong></th>
+      <th><strong>concept_code</strong></th>
+      <th><strong>concept_name</strong></th>
+      <th><strong>domain_id</strong></th>
+      <th><strong>concept_class_id</strong></th>
+      <th><strong>vocabulary_id</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>33164</td>
+      <td>OMOP5584952</td>
+      <td>Pregnancy</td>
+      <td>Episode</td>
+      <td>Episode of Care</td>
+      <td>Episode</td>
+    </tr>
+  </tbody>
+</table>
+ 
+<h2>HCPCS</h2>
+<ul>
+  <li>HCPCS will be updated to the <strong>July 2026</strong> version of the source. 104 new concepts will be added. No major changes are expected.</li>
+  <li>No code reuse has been detected</li>
+</ul>
+ 
+<h2>ICD10PCS</h2>
+<ul>
+  <li>ICD10PCS has been updated to the <strong>2027</strong> version of the source. No major changes are expected.</li>
+</ul>
+ 
+<h2>ICD Family</h2>
+<ul>
+  <li><strong>ICD10CM</strong> will be updated to the 2027 version.</li>
+  <li><strong>ICD10GM</strong> will be updated to the 2026 version of the source.</li>
+</ul>
+<p>Existing mappings for the following ICD vocabularies will be updated and improved:</p>
+<ul>
+  <li><strong>ICD10</strong></li>
+  <li><strong>ICD9CM</strong></li>
+  <li><strong>ICD10CN</strong></li>
+  <li><strong>KCD7</strong></li>
+  <li><strong>CIM10</strong></li>
+</ul>
+ 
+<h2>LOINC</h2>
+<ul>
+  <li>LOINC will be updated to the <strong>2.82</strong> version of the source. No major changes are expected.</li>
+  <li>441 LOINC question-answer pairs are introduced to represent oncology findings where the complete clinical meaning is carried by the combination of a LOINC question and its answer rather than by either component alone.</li>
+  <li>399 LOINC - Cancer Modifier and 25 LOINC - OMOP Genomic mappings are added as a part of oncology data remodelling.</li>
+</ul>
+ 
+<h2>MedDRA</h2>
+<ul>
+  <li>MedDRA will be updated to the <strong>29.0</strong> version of the source. No major changes are expected.</li>
+</ul>
+ 
+<h2>RxNorm and RxNorm Extension</h2>
+<ul>
+  <li>RxNorm will be updated to the <strong>June 2026</strong> version of the source.</li>
+  <li>As a part of RxNorm Extension cleanup more than 1k concepts will be destandardized and mapped to their duplicates.</li>
+</ul>
+ 
+<h2>SNOMED</h2>
+<ul>
+  <li>SNOMED will be updated according to the following versions of its modules:</li>
+</ul>
+<p>2026-02-01 SNOMED CT International<br/>
+2026-03-01 SNOMED CT US Edition<br/>
+2026-04-08 SNOMED CT UK Edition</p>
+<ul>
+  <li>About 3,5k mappings to Cancer Modifier, OMOP Genomic, Episode will be added as a part of oncology data remodelling.</li>
+</ul>
+
+<h2>UCUM</h2>
+<ul>
+  <li>Two new units will be added on the community's request:</li>
+</ul>
+<table>
+  <thead>
+    <tr>
+      <th><strong>concept_id</strong></th>
+      <th><strong>concept_code</strong></th>
+      <th><strong>concept_name</strong></th>
+      <th><strong>domain_id</strong></th>
+      <th><strong>concept_class_id</strong></th>
+      <th><strong>vocabulary_id</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>33165</td>
+      <td>daPa</td>
+      <td>decapascal</td>
+      <td>Unit</td>
+      <td>Unit</td>
+      <td>UCUM</td>
+    </tr>
+    <tr>
+      <td>33166</td>
+      <td>mS</td>
+      <td>millisiemens</td>
+      <td>Unit</td>
+      <td>Unit</td>
+      <td>UCUM</td>
+    </tr>
+  </tbody>
+</table>
+ 
+<h2>VANDF/VA Class</h2>
+<ul>
+  <li>VANDF and VA Class vocabularies will be updated to their <strong>June 2026</strong> version. No major changes are expected.</li>
+</ul>
+ 
+<h2>Source vocabularies</h2>
+<p>Mapping of the following source vocabularies will be propagated:</p>
+<ul>
+  <li>AMT</li>
+  <li>ATC</li>
+  <li>CIEL</li>
+  <li>CDISC</li>
+  <li>CTD</li>
+  <li>DA_France</li>
+  <li>EDI</li>
+  <li>GGR</li>
+  <li>GRR</li>
+  <li>Gemscript</li>
+  <li>HemOnc</li>
+  <li>ICD9Proc</li>
+  <li>ICD9ProcCN</li>
+  <li>ICDO3</li>
+  <li>LPD_Australia</li>
+  <li>MeSH</li>
+  <li>NCCD</li>
+  <li>OMOP Invest Drugs</li>
+  <li>OPCS4</li>
+  <li>OPS</li>
+  <li>OXMIS</li>
+  <li>OncoTree</li>
+  <li>Read</li>
+  <li>SUS</li>
+  <li>UK Biobank</li>
+  <li>dm+d</li>
+</ul>
+<p>All vocabularies will include mapping improvements.</p>
+</details>
+ 
+<h2>Community Contribution</h2>
+<p>In August 2026, we expect the following Contributions to be implemented:</p>
+<ul>
+  <li><strong>Complex contribution by Oncology WG</strong>, which will include updates of Cancer Modifier, OMOP Genomic and NAACCR vocabularies and refresh of cancer-related vocabulary content and mappings.</li>
+  <li><strong>SNOMED Veterinary</strong> refresh by Loyd Wayde Shipman.</li>
+  <li>A new <strong>Mondo</strong> vocabulary will be introduced by the Monarch Initiative / TISLab team at the University of North Carolina at Chapel Hill team in collaboration with the Rare Disease WG and Thesaurus Health team.</li>
+  <li>A new <strong>ORPHAcode</strong> vocabulary will be introduced by the Inserm US14, Orphanet team.</li>
+  <li><strong>Simple community contribution</strong> will include mapping improvements for the ICD vocabularies.</li>
+</ul>
+
 <h1>2026 February release</h1>
 <h2>New content addition</h2>
 
