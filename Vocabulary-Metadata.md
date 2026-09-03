@@ -4,10 +4,7 @@
 <a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocabulary-Metadata/#description">Description</a>
 </p>
 <p>
-<a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocabulary-Metadata/#concept_metadata-table">concept metadata table</a>
-</p>
-<p>
-<a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocabulary-Metadata/#concept_relationship_metadata-table">concept_relationship metadata table</a>
+<a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocabulary-Metadata/#metadata-tables">Metadata tables</a>
 </p>
 <p>
 <a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocabulary-Metadata/#visualized-metadata">Visualized metadata</a>
@@ -18,11 +15,14 @@
 <p>
 <a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocabulary-Metadata/#download-metadata">Download Metadata</a>
 </p>
+<p>
+<a href="https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocabulary-Metadata/#references">References</a>
+</p>
 <h1>Description</h1>
 
 
 <p>
-For Vocabularies, additional metadata is introduced, which is stored in two tables:
+Additional metadata for the Vocabularies is stored in two tables:
 </p>
 <ul>
 
@@ -302,22 +302,38 @@ NULL- mapping approach is not specified, likely manual;
 
 
 <p>
-The DDL script to create concept_metadata and concept_relationship metadata tables can be found in the GitHub repository:
+The DDL scripts for the <code>concept_metadata</code> and <code>concept_relationship_metadata</code> tables are included in the official OMOP CDM v5.5 DDL:
 </p>
 <p>
-<a href="https://github.com/OHDSI/Vocabulary-v5.0/blob/master/working/DevV5_Metadata_DDL.sql">DevV5_Metadata_DDL.sql at OHDSI/Vocabulary-v5.0</a>
+<a href="https://github.com/OHDSI/CommonDataModel/tree/main/inst/ddl/5.5">OMOP CDM v5.5 DDL scripts at OHDSI/CommonDataModel</a>
 </p>
 <h1>Download Metadata</h1>
 
 
 <p>
-Metadata can be downloaded from the release page in the assets section: 
+Starting with the <a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20260829_1787988737.000000">v20260829 release</a>, the <code>concept_metadata</code> and <code>concept_relationship_metadata</code> tables are distributed through <a href="https://athena.ohdsi.org/vocabulary/list">Athena</a> as part of the Standardized Vocabularies download.
+</p>
+<p>
+Before v20260829, metadata was distributed in the assets of the following GitHub releases:
 </p>
 <ul>
 
-<li><a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20240830_1725004358.000000#assets">Release notes v20240830</a>
+<li><a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/expanded_assets/v20240830_1725004358.000000">Metadata assets for v20240830</a>
+</li>
+<li><a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/expanded_assets/v20250227_1740652703.000000">Metadata assets for v20250227</a>
+</li>
+<li><a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/expanded_assets/v20250827_1756288395.000000">Metadata assets for v20250827</a>
+</li>
+<li><a href="https://github.com/OHDSI/Vocabulary-v5.0/releases/expanded_assets/v20260227_1772176757.000000">Metadata assets for v20260227</a>
 </li>
 </ul>
 <p>
-Metadata is in the form of CSV files that can be imported into a database.
+Metadata is provided in CSV files that can be imported into a database.
+</p>
+
+<h1>References</h1>
+
+
+<p>
+The attributes in the <code>CONCEPT_RELATIONSHIP_METADATA</code> table have been developed with members of the <a href="https://monarchinitiative.org/">Monarch Initiative</a> and are based on the <a href="https://mapping-commons.github.io/sssom/">Simple Standard for Sharing Ontological Mappings (SSSOM)</a>.
 </p>
