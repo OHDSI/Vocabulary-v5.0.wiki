@@ -95,6 +95,7 @@ There are several categories of status:
 | [MeSH](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-MeSH) | Medical Subject Headings (NLM) | Active | Last refresh 2023 |  |  |
 | [\*Metadata](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Metadata) | OMOP Metadata | Administrative vocabulary |  |  | Aliaksei Katyshou |
 | [\*MMI](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-MMI) | Modernizing Medicine (MMI) | Abandoned | Last refresh 2017 |  |  |
+| [Mondo](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Mondo) | Mondo Disease Ontology (Monarch Initiative) | Active | Last refresh 2026 |  | Monarch Initiative / TISLab (University of North Carolina at Chapel Hill) |
 | [\*Multilex](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Multilex) | Multilex (FDB) | Abandoned | Last refresh 2013 |  |  |
 | [\*Multum](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-Multum) | Cerner Multum (Cerner) | Abandoned | Last refresh 2013 |  |  |
 | [NAACCR](https://github.com/OHDSI/Vocabulary-v5.0/wiki/Vocab.-NAACCR) | Data Standards & Data Dictionary Volume II (NAACCR) | Active | Last refresh 2026 |  | Oncology WG (Vlad Korsik) |
