@@ -2,7 +2,7 @@
 
 The **Mondo Disease Ontology** harmonizes disease concepts and identifiers across clinical and research resources. It covers **rare and common diseases**, including genetic and non-genetic disorders. Mondo is coordinated by the Monarch Initiative community.
 
-Mondo is [available in Athena](https://athena.ohdsi.org/search-terms/terms?vocabulary=Mondo&page=1&pageSize=15&query=) as a **non-Standard source vocabulary** (`vocabulary_id = 'Mondo'`). It enables recognition and preservation of Mondo-coded source data and evaluation of disease specificity in OMOP. The released vocabulary contains Condition and Observation concepts and has **no Mondo-to-Standard mappings**. See the [OHDSI release notes](https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20260829_1787988737.000000).
+Mondo is [available in Athena](https://athena.ohdsi.org/search-terms/terms?vocabulary=Mondo&page=1&pageSize=15&query=) as a **non-Standard source vocabulary** (`vocabulary_id = 'Mondo'`). It enables recognition and preservation of Mondo-coded source data and evaluation of disease specificity in OMOP. The released vocabulary contains Condition and Observation concepts and has **no Mondo-to-Standard mappings**. See the [Vocabularies release notes](https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20260829_1787988737.000000).
 
 ## Sources
 
@@ -47,7 +47,7 @@ The August 2026 OHDSI vocabulary release contains the following Mondo concepts:
 | Observation | 4,529 |
 | **Total** | **27,753** |
 
-Source: [OHDSI release notes](https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20260829_1787988737.000000). These figures describe the released OMOP vocabulary, not the native Mondo rare disease subset.
+Source: [Vocabularies release notes](https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20260829_1787988737.000000). These figures describe the released OMOP vocabulary, not the native Mondo rare disease subset.
 
 Use the `domain_id` and `concept_class_id` of each released `CONCEPT` record. Mondo concepts must not all be treated as Condition concepts.
 
