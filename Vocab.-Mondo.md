@@ -2,7 +2,7 @@
 
 The **Mondo Disease Ontology** harmonizes disease concepts and identifiers across clinical and research resources. It covers **rare and common diseases**, including genetic and non-genetic disorders. Mondo is coordinated by the Monarch Initiative community.
 
-Mondo is [available in Athena](https://athena.ohdsi.org/search-terms/terms?vocabulary=Mondo&page=1&pageSize=15&query=) as a **non-Standard source vocabulary** (`vocabulary_id = 'Mondo'`). It enables recognition and preservation of Mondo-coded source data and evaluation of disease specificity in OMOP. The released vocabulary contains Condition and Observation concepts and has **no Mondo-to-Standard mappings**. See the [OHDSI release notes](https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20260829_1787988737.000000) and [Vocabulary team confirmation](https://github.com/OHDSI/Vocabulary-v5.0/issues/1266).
+Mondo is [available in Athena](https://athena.ohdsi.org/search-terms/terms?vocabulary=Mondo&page=1&pageSize=15&query=) as a **non-Standard source vocabulary** (`vocabulary_id = 'Mondo'`). It enables recognition and preservation of Mondo-coded source data and evaluation of disease specificity in OMOP. The released vocabulary contains Condition and Observation concepts and has **no Mondo-to-Standard mappings**. See the [OHDSI release notes](https://github.com/OHDSI/Vocabulary-v5.0/releases/tag/v20260829_1787988737.000000).
 
 ## Sources
 
