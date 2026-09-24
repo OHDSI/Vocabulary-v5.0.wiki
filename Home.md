@@ -1,4 +1,4 @@
-# ![OHDSI logo](https://ohdsi.github.io/CommonDataModel/ohdsi40x40.png)  OHDSI Standardized Vocabularies
+# ![OHDSI logo](images/ohdsi40x40.png)  OHDSI Standardized Vocabularies
 The Standardized Vocabularies contain all of the code sets, terminologies, vocabularies, nomenclatures, lexicons, thesauri, ontologies, taxonomies, classifications, abstractions, and other such data that are needed for:
 * Generation of the transformed (i.e., standardized) data from the raw source dataset into the OMOP CDM,
 * Searching, querying, and extraction of the transformed data, browsing and navigating the hierarchies of classes and abstractions inherent in the transformed data, and 
