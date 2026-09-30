@@ -1,7 +1,5 @@
 
-This document is intended to be used for contributing content to the OHDSI Standardized Vocabularies excluding drug vocabularies.
-
-[UPDATE] NEW Validation templates to check your contribution are available [here](https://drive.google.com/drive/folders/1D7hSGKQkWgJCAKXDNOjfoFcnRca0-57w).
+## **[UPDATE] NEW Validation templates to check your contribution are available [here](https://drive.google.com/drive/folders/1D7hSGKQkWgJCAKXDNOjfoFcnRca0-57w).**
 
 _Authors:_ Anna Ostropolets, Alexander Davydov, Oleg Zhuk, Vlad Korsik, Timur Vakhitov, Christian Reich
 
