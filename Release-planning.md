@@ -51,7 +51,7 @@ The roadmap is made publicly available.
 </p>
 <h2><strong>Activities per releases</strong></h2>
 <p>
-<h3><strong>Roadmap 2025 Q</strong>4<strong> - 2026 Q3:</strong></h3>
+<h3><strong>Roadmap 2026 Q</strong>4<strong> - 2027 Q3:</strong></h3>
 </p>
 
 <p>
