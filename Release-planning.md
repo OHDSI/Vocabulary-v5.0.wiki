@@ -50,6 +50,344 @@ The roadmap is based on a continuous need assessment of the community, both in t
 The roadmap is made publicly available.
 </p>
 <h2><strong>Activities per releases</strong></h2>
+<p>
+<h3><strong>Roadmap 2025 Q</strong>4<strong> - 2026 Q3:</strong></h3>
+</p>
+
+<p>
+
+![Roadmap 2027](https://github.com/OHDSI/Vocabulary-v5.0/blob/roadmap_2026-2027/roadmap_imgs/OHDSI-Vocabs-roadmap2027.png)
+
+</p>
+<p>
+The plan for 2026 Q4 - 2027 Q3 includes the refreshes of the following vocabularies: SNOMED, MedDRA, ICD family, RxNorm/RxNorm Extension, ATC, CVX, VANDF/VA Class, NDC, SPL, LOINC, CPT4, HCPCS, ICD10PCS.
+</p>
+<p>
+The following table outlines the vocabularies included in each release as per the roadmap above.
+</p>
+<p>
+<strong>Note:</strong> <strong><em>mapping curation</em></strong> assumes a review of the mappings to ensure quality and precision. <strong><em>Mapping propagation</em></strong> assumes automatically following mapping links in the instance of target term update by the source without curating the links.
+</p>
+
+<table>
+  <tr>
+   <td><strong>Activity</strong>
+   </td>
+   <td><strong>Vocabulary version and modification</strong>
+   </td>
+  </tr>
+  <tr>
+   <td colspan="2" ><strong>Winter release, February 2027</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>CPT4
+   </td>
+   <td>refresh (UMLS 2026AB version)
+   </td>
+  </tr>
+  <tr>
+   <td>HCPCS
+   </td>
+   <td>refresh (January 2027 version)
+   </td>
+  </tr>
+   <tr>
+   <td>VANDF/VA class
+   </td>
+   <td>refresh (November 2026 version)
+   </td>
+  </tr>
+  <tr>
+   <td>RxNorm
+   </td>
+   <td>Refresh (December 2026 version)
+   </td>
+  </tr>
+  <tr>
+   <td>RxNorm Extension
+   </td>
+   <td>Refresh (December 2026 version)
+   </td>
+  </tr>
+  <tr>
+   <td>CVX
+   </td>
+   <td>Refresh (January 2027 version) + mapping curation
+   </td>
+  </tr>
+  <tr>
+   <td>NDC
+   </td>
+   <td>Refresh (February 2027 version)
+   </td>
+  </tr>
+  <tr>
+   <td>SPL
+   </td>
+   <td>Refresh (February 2027 version)
+   </td>
+  </tr>
+  <tr>
+   <td>ATC
+   </td>
+   <td>Refresh (2027 version)
+   </td>
+  </tr>
+  <tr>
+   <td>ICD Family
+   </td>
+   <td>mapping propagation
+   </td>
+  </tr>
+  <tr>
+   <td>Mesh
+   </td>
+   <td>mapping propagation
+   </td>
+  </tr>
+  <tr>
+   <td>CIEL
+   </td>
+   <td>mapping propagation
+   </td>
+  </tr>
+  <tr>
+   <td>OPCS4
+   </td>
+   <td>mapping propagation
+   </td>
+  </tr>
+  <tr>
+   <td>CO-CONNECT
+   </td>
+   <td>mapping propagation
+   </td>
+  </tr>
+  <tr>
+   <td>UK Biobank
+   </td>
+   <td>mapping propagation
+   </td>
+  </tr>
+  <tr>
+   <td>ICD9Proc
+   </td>
+   <td>mapping propagation
+   </td>
+  </tr>
+  <tr>
+  <tr>
+   <td>OMOP Invest Drug
+   </td>
+   <td>mapping propagation
+   </td>
+  </tr>
+  <tr>
+   <td>Read
+   </td>
+   <td>mapping curation
+   </td>
+  </tr>
+  <tr>
+   <td>Community contribution
+   </td>
+   <td><i>coming soon<i>
+   </td>
+  </tr>
+  <tr>
+   <td colspan="2" ><strong>Summer release, August 2027</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>SNOMED Int
+   </td>
+   <td>Refresh (February 2027 version)
+   </td>
+  </tr>
+  <tr>
+   <td>SNOMED US
+   </td>
+   <td>Refresh (March 2027 version)
+   </td>
+  </tr>
+  <tr>
+   <td>SNOMED UK
+   </td>
+   <td>Refresh (April 2027 version)
+   </td>
+  </tr>
+  <tr>
+   <td>MedDRA
+   </td>
+   <td>Refresh (March 2027 version)
+   </td>
+  </tr>
+  <tr>
+   <td>ICD9CM
+   </td>
+   <td>mapping curation
+   </td>
+  </tr>
+  <tr>
+   <td>ICD10CM (US)
+   </td>
+   <td>Refresh (FY2028 version) + mapping curation
+   </td>
+  </tr>
+  <tr>
+   <td>ICD10 (int)
+   </td>
+   <td>mapping curation
+   </td>
+  </tr>
+  <tr>
+   <td>ICD10CN (China)
+   </td>
+   <td>mapping propagation
+   </td>
+  </tr>
+  <tr>
+   <td>ICD10GM (Germany)
+   </td>
+   <td>Refresh (2027 version) + mapping propagation
+   </td>
+  </tr>
+  <tr>
+   <td>CIM10 (France)
+   </td>
+   <td>mapping propagation
+   </td>
+  </tr>
+  <tr>
+   <td>KCD7 (Korea)
+   </td>
+   <td>mapping propagation
+   </td>
+  </tr>
+  </tr>
+  <tr>
+   <td>RxNorm
+   </td>
+   <td>Refresh (June 2027 version)
+   </td>
+  </tr>
+  <tr>
+   <td>RxNorm Extension
+   </td>
+   <td>Refresh (July 2027 version)
+   </td>
+  </tr>
+  <tr>
+   <td>CVX
+   </td>
+   <td>Refresh (July 2027 version) + mapping curation
+   </td>
+  </tr>
+  <tr>
+   <td>VANDF
+   </td>
+   <td>Refresh (April 2027) + mapping propagation
+   </td>
+  </tr>
+   <td>NDC
+   </td>
+   <td>Refresh (August 2027 version) + mapping propagation
+   </td>
+  </tr>
+  <tr>
+   <td>SPL
+   </td>
+   <td>Refresh (August 2027 version)
+   </td>
+  </tr>
+  <tr>
+   <td>ATC
+   </td>
+   <td>mapping propagation
+   </td>
+  </tr>
+  <tr>
+   <td>LOINC
+   </td>
+   <td>Refresh (February 2027 version)
+   </td>
+  </tr>
+  <tr>
+   <td>ICD10PCS
+   </td>
+   <td>Refresh (FY2028 version) mapping curation
+   </td>
+  </tr>
+  <tr>
+   <td>CPT4
+   </td>
+   <td>Refresh (UMLS 2027AA version)
+   </td>
+  </tr>
+  <tr>
+   <td>HCPCS
+   </td>
+   <td>Refresh (July 2027 version)
+   </td>
+  </tr>
+  <tr>
+   <td>Mesh
+   </td>
+   <td>mapping propagation
+   </td>
+  </tr>
+  <tr>
+   <td>CIEL
+   </td>
+   <td>mapping propagation
+   </td>
+  </tr>
+  <tr>
+   <td>Read
+   </td>
+   <td>mapping curation
+   </td>
+  </tr>
+  <tr>
+   <td>OPCS4
+   </td>
+   <td>mapping propagation
+   </td>
+  </tr>
+  <tr>
+   <td>CO-CONNECT
+   </td>
+   <td>mapping propagation
+   </td>
+  </tr>
+  <tr>
+   <td>UK Biobank
+   </td>
+   <td>mapping propagation
+   </td>
+  </tr>
+  <tr>
+   <td>ICD9Proc
+   </td>
+   <td>mapping propagation
+   </td>
+  </tr>
+  <tr>
+   <td>OMOP Invest Drug
+   </td>
+   <td>mapping propagation
+   </td>
+  </tr>
+  <tr>
+  <tr>
+   <td>Community contribution
+   </td>
+   <td><i>coming soon<i>
+   </td>
+  </tr>
+
+</table>
 
 <p>
 <h3><strong>Roadmap 2025 Q</strong>4<strong> - 2026 Q3:</strong></h3>
