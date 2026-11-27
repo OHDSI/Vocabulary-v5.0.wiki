@@ -1,5 +1,6 @@
 Here you can find information about how to contribute your content to the OHDSI Vocabularies.
-The contributions will be incorporated in the next release if they are **submitted and approved** at least 2 months before the target release date: December 23rd for February release and June 30th for August release.
+The contributions will be incorporated in the next release if they are **submitted and approved** at least 2 months before the target release date: **December 23rd** for February release and **June 30th** for August release.
+
 Note that the submissions have to be finalized and QA/QCed by the Vocabulary Team before the target dates above. For complex contributions, please allow 2-4 weeks of additional time for review and iterations depending on submission complexity. We recommend submitting your initial contribution by November 30/May 30 for smooth process.
 
 
